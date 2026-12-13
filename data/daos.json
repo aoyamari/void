@@ -1,12 +1,12 @@
 {
  "entities": [
   {
-   "id": "genesis.sputnik-dao.near",
-   "birth": "2021-07-07",
-   "last": "2022-09-02",
-   "activity": 32,
-   "proposers": 27,
-   "approved": 0
+   "id": "codame.sputnik-dao.near",
+   "birth": "2021-06-03",
+   "last": "2026-10-26",
+   "activity": 91,
+   "proposers": 23,
+   "approved": 54
   },
   {
    "id": "jascha.sputnik-dao.near",
@@ -17,14 +17,6 @@
    "approved": 0
   },
   {
-   "id": "peter.sputnik-dao.near",
-   "birth": "2021-06-08",
-   "last": "2021-09-27",
-   "activity": 4,
-   "proposers": 4,
-   "approved": 1
-  },
-  {
    "id": "pulse.sputnik-dao.near",
    "birth": "2021-07-28",
    "last": "2021-09-26",
@@ -33,12 +25,12 @@
    "approved": 1
   },
   {
-   "id": "codame.sputnik-dao.near",
-   "birth": "2021-06-03",
-   "last": "2026-10-26",
-   "activity": 91,
-   "proposers": 23,
-   "approved": 54
+   "id": "peter.sputnik-dao.near",
+   "birth": "2021-06-08",
+   "last": "2021-09-27",
+   "activity": 4,
+   "proposers": 4,
+   "approved": 1
   },
   {
    "id": "maximum-viable-potential.sputnik-dao.near",
@@ -49,12 +41,12 @@
    "approved": 10
   },
   {
-   "id": "hak.sputnik-dao.near",
-   "birth": "2021-06-30",
-   "last": "2023-04-15",
-   "activity": 956,
-   "proposers": 766,
-   "approved": 682
+   "id": "genesis.sputnik-dao.near",
+   "birth": "2021-07-07",
+   "last": "2022-09-02",
+   "activity": 32,
+   "proposers": 27,
+   "approved": 0
   },
   {
    "id": "ref-finance.sputnik-dao.near",
@@ -73,14 +65,6 @@
    "approved": 47
   },
   {
-   "id": "hype.sputnik-dao.near",
-   "birth": "2021-07-09",
-   "last": "2022-06-22",
-   "activity": 179,
-   "proposers": 29,
-   "approved": 162
-  },
-  {
    "id": "nft.sputnik-dao.near",
    "birth": "2021-07-09",
    "last": "2021-08-31",
@@ -89,12 +73,12 @@
    "approved": 3
   },
   {
-   "id": "marmaj.sputnik-dao.near",
-   "birth": "2021-07-14",
-   "last": "2025-03-18",
-   "activity": 1628,
-   "proposers": 176,
-   "approved": 1377
+   "id": "hype.sputnik-dao.near",
+   "birth": "2021-07-09",
+   "last": "2022-06-22",
+   "activity": 179,
+   "proposers": 29,
+   "approved": 162
   },
   {
    "id": "flymoon.sputnik-dao.near",
@@ -103,6 +87,22 @@
    "activity": 4,
    "proposers": 3,
    "approved": 2
+  },
+  {
+   "id": "hak.sputnik-dao.near",
+   "birth": "2021-06-30",
+   "last": "2023-04-15",
+   "activity": 956,
+   "proposers": 766,
+   "approved": 682
+  },
+  {
+   "id": "marmaj.sputnik-dao.near",
+   "birth": "2021-07-14",
+   "last": "2025-03-18",
+   "activity": 1628,
+   "proposers": 176,
+   "approved": 1377
   },
   {
    "id": "nearweek.sputnik-dao.near",
@@ -145,6 +145,14 @@
    "approved": 1
   },
   {
+   "id": "prod_dev.sputnik-dao.near",
+   "birth": "2021-08-09",
+   "last": "2022-05-14",
+   "activity": 14,
+   "proposers": 5,
+   "approved": 12
+  },
+  {
    "id": "swarming.sputnik-dao.near",
    "birth": "2021-08-02",
    "last": "2021-08-02",
@@ -161,36 +169,12 @@
    "approved": 1
   },
   {
-   "id": "prod_dev.sputnik-dao.near",
-   "birth": "2021-08-09",
-   "last": "2022-05-14",
-   "activity": 14,
-   "proposers": 5,
-   "approved": 12
-  },
-  {
    "id": "news.sputnik-dao.near",
    "birth": "2021-08-16",
    "last": "2023-10-12",
    "activity": 5419,
    "proposers": 130,
    "approved": 1745
-  },
-  {
-   "id": "aurora.sputnik-dao.near",
-   "birth": "2021-08-09",
-   "last": "2023-01-17",
-   "activity": 14,
-   "proposers": 4,
-   "approved": 10
-  },
-  {
-   "id": "curators.sputnik-dao.near",
-   "birth": "2021-08-07",
-   "last": "2022-05-31",
-   "activity": 220,
-   "proposers": 16,
-   "approved": 201
   },
   {
    "id": "metapool.sputnik-dao.near",
@@ -201,6 +185,22 @@
    "approved": 51
   },
   {
+   "id": "curators.sputnik-dao.near",
+   "birth": "2021-08-07",
+   "last": "2022-05-31",
+   "activity": 220,
+   "proposers": 16,
+   "approved": 201
+  },
+  {
+   "id": "aurora.sputnik-dao.near",
+   "birth": "2021-08-09",
+   "last": "2023-01-17",
+   "activity": 14,
+   "proposers": 4,
+   "approved": 10
+  },
+  {
    "id": "transform.sputnik-dao.near",
    "birth": "2021-08-09",
    "last": "2022-02-15",
@@ -209,20 +209,20 @@
    "approved": 31
   },
   {
-   "id": "openshards.sputnik-dao.near",
-   "birth": "2021-08-09",
-   "last": "2024-07-14",
-   "activity": 385,
-   "proposers": 6,
-   "approved": 317
-  },
-  {
    "id": "art.sputnik-dao.near",
    "birth": "2021-09-16",
    "last": "2022-04-20",
    "activity": 19,
    "proposers": 2,
    "approved": 19
+  },
+  {
+   "id": "openshards.sputnik-dao.near",
+   "birth": "2021-08-09",
+   "last": "2024-07-14",
+   "activity": 385,
+   "proposers": 6,
+   "approved": 317
   },
   {
    "id": "wiki.sputnik-dao.near",
@@ -249,12 +249,12 @@
    "approved": 30
   },
   {
-   "id": "cheddar.sputnik-dao.near",
-   "birth": "2021-09-09",
-   "last": "2022-09-28",
-   "activity": 104,
-   "proposers": 2,
-   "approved": 99
+   "id": "collabs.sputnik-dao.near",
+   "birth": "2023-05-31",
+   "last": "2023-05-31",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "metabuild.sputnik-dao.near",
@@ -273,20 +273,20 @@
    "approved": 6
   },
   {
-   "id": "collabs.sputnik-dao.near",
-   "birth": "2023-05-31",
-   "last": "2023-05-31",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "nyc-sports.sputnik-dao.near",
    "birth": "2021-08-28",
    "last": "2021-08-28",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "cheddar.sputnik-dao.near",
+   "birth": "2021-09-09",
+   "last": "2022-09-28",
+   "activity": 104,
+   "proposers": 2,
+   "approved": 99
   },
   {
    "id": "shrm.sputnik-dao.near",
@@ -305,28 +305,20 @@
    "approved": 3
   },
   {
+   "id": "agency.sputnik-dao.near",
+   "birth": "2021-09-02",
+   "last": "2021-09-02",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "cpgtest.sputnik-dao.near",
    "birth": "2021-09-15",
    "last": "2022-05-24",
    "activity": 11,
    "proposers": 3,
    "approved": 10
-  },
-  {
-   "id": "raritydao.sputnik-dao.near",
-   "birth": "2021-09-22",
-   "last": "2021-09-22",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
-   "id": "grain-lang.sputnik-dao.near",
-   "birth": "2021-09-16",
-   "last": "2021-09-20",
-   "activity": 8,
-   "proposers": 3,
-   "approved": 5
   },
   {
    "id": "millionaire-raccoons-dao.sputnik-dao.near",
@@ -337,12 +329,20 @@
    "approved": 4
   },
   {
-   "id": "agency.sputnik-dao.near",
-   "birth": "2021-09-02",
-   "last": "2021-09-02",
-   "activity": 1,
+   "id": "grain-lang.sputnik-dao.near",
+   "birth": "2021-09-16",
+   "last": "2021-09-20",
+   "activity": 8,
+   "proposers": 3,
+   "approved": 5
+  },
+  {
+   "id": "raritydao.sputnik-dao.near",
+   "birth": "2021-09-22",
+   "last": "2021-09-22",
+   "activity": 3,
    "proposers": 1,
-   "approved": 1
+   "approved": 3
   },
   {
    "id": "rucommunity.sputnik-dao.near",
@@ -361,14 +361,6 @@
    "approved": 0
   },
   {
-   "id": "pixeltoken.sputnik-dao.near",
-   "birth": "2021-09-26",
-   "last": "2022-05-30",
-   "activity": 23,
-   "proposers": 5,
-   "approved": 21
-  },
-  {
    "id": "wyosky.sputnik-dao.near",
    "birth": "2021-10-11",
    "last": "2022-07-19",
@@ -377,12 +369,20 @@
    "approved": 9
   },
   {
-   "id": "club-magic-power.sputnik-dao.near",
-   "birth": "2021-10-04",
-   "last": "2022-02-01",
-   "activity": 37,
-   "proposers": 2,
-   "approved": 25
+   "id": "pixeltoken.sputnik-dao.near",
+   "birth": "2021-09-26",
+   "last": "2022-05-30",
+   "activity": 23,
+   "proposers": 5,
+   "approved": 21
+  },
+  {
+   "id": "magic-powered.sputnik-dao.near",
+   "birth": "2021-10-03",
+   "last": "2022-01-14",
+   "activity": 34,
+   "proposers": 4,
+   "approved": 33
   },
   {
    "id": "croncat.sputnik-dao.near",
@@ -393,12 +393,12 @@
    "approved": 329
   },
   {
-   "id": "magic-powered.sputnik-dao.near",
-   "birth": "2021-10-03",
-   "last": "2022-01-14",
-   "activity": 34,
-   "proposers": 4,
-   "approved": 33
+   "id": "club-magic-power.sputnik-dao.near",
+   "birth": "2021-10-04",
+   "last": "2022-02-01",
+   "activity": 37,
+   "proposers": 2,
+   "approved": 25
   },
   {
    "id": "dev.sputnik-dao.near",
@@ -425,12 +425,12 @@
    "approved": 413
   },
   {
-   "id": "startuped.sputnik-dao.near",
-   "birth": "2021-11-12",
-   "last": "2026-05-23",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
+   "id": "marketing.sputnik-dao.near",
+   "birth": "2021-11-02",
+   "last": "2024-06-26",
+   "activity": 1059,
+   "proposers": 271,
+   "approved": 776
   },
   {
    "id": "daorecords.sputnik-dao.near",
@@ -441,20 +441,20 @@
    "approved": 156
   },
   {
+   "id": "startuped.sputnik-dao.near",
+   "birth": "2021-11-12",
+   "last": "2026-05-23",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "nearprotocoltamil.sputnik-dao.near",
    "birth": "2021-10-06",
    "last": "2021-10-06",
    "activity": 4,
    "proposers": 4,
    "approved": 4
-  },
-  {
-   "id": "marketing.sputnik-dao.near",
-   "birth": "2021-11-02",
-   "last": "2024-06-26",
-   "activity": 1059,
-   "proposers": 271,
-   "approved": 776
   },
   {
    "id": "daocubator.sputnik-dao.near",
@@ -465,14 +465,6 @@
    "approved": 134
   },
   {
-   "id": "curator-cn.sputnik-dao.near",
-   "birth": "2021-10-14",
-   "last": "2022-08-09",
-   "activity": 12,
-   "proposers": 2,
-   "approved": 12
-  },
-  {
    "id": "auroradao.sputnik-dao.near",
    "birth": "2021-10-11",
    "last": "2026-05-07",
@@ -481,20 +473,12 @@
    "approved": 58
   },
   {
-   "id": "corporate-magic.sputnik-dao.near",
-   "birth": "2021-10-08",
-   "last": "2022-07-30",
-   "activity": 25,
-   "proposers": 1,
-   "approved": 16
-  },
-  {
-   "id": "afrikaburn.sputnik-dao.near",
-   "birth": "2021-11-02",
-   "last": "2022-02-22",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
+   "id": "curator-cn.sputnik-dao.near",
+   "birth": "2021-10-14",
+   "last": "2022-08-09",
+   "activity": 12,
+   "proposers": 2,
+   "approved": 12
   },
   {
    "id": "inna-dominus.sputnik-dao.near",
@@ -505,6 +489,14 @@
    "approved": 5
   },
   {
+   "id": "afrikaburn.sputnik-dao.near",
+   "birth": "2021-11-02",
+   "last": "2022-02-22",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "raging-vandal.sputnik-dao.near",
    "birth": "2021-10-08",
    "last": "2024-09-04",
@@ -513,12 +505,12 @@
    "approved": 7
   },
   {
-   "id": "testing-magic.sputnik-dao.near",
-   "birth": "2021-10-11",
-   "last": "2022-08-03",
-   "activity": 91,
-   "proposers": 3,
-   "approved": 58
+   "id": "corporate-magic.sputnik-dao.near",
+   "birth": "2021-10-08",
+   "last": "2022-07-30",
+   "activity": 25,
+   "proposers": 1,
+   "approved": 16
   },
   {
    "id": "onboarding-dao.sputnik-dao.near",
@@ -527,22 +519,6 @@
    "activity": 243,
    "proposers": 89,
    "approved": 109
-  },
-  {
-   "id": "nearchan.sputnik-dao.near",
-   "birth": "2021-10-11",
-   "last": "2024-02-15",
-   "activity": 31,
-   "proposers": 2,
-   "approved": 30
-  },
-  {
-   "id": "nxm.sputnik-dao.near",
-   "birth": "2021-10-11",
-   "last": "2023-07-22",
-   "activity": 774,
-   "proposers": 151,
-   "approved": 559
   },
   {
    "id": "thekindao.sputnik-dao.near",
@@ -561,6 +537,22 @@
    "approved": 3
   },
   {
+   "id": "testing-magic.sputnik-dao.near",
+   "birth": "2021-10-11",
+   "last": "2022-08-03",
+   "activity": 91,
+   "proposers": 3,
+   "approved": 58
+  },
+  {
+   "id": "nxm.sputnik-dao.near",
+   "birth": "2021-10-11",
+   "last": "2023-07-22",
+   "activity": 774,
+   "proposers": 151,
+   "approved": 559
+  },
+  {
    "id": "continent-dao.sputnik-dao.near",
    "birth": "2021-10-14",
    "last": "2022-03-08",
@@ -569,12 +561,28 @@
    "approved": 6
   },
   {
+   "id": "nearchan.sputnik-dao.near",
+   "birth": "2021-10-11",
+   "last": "2024-02-15",
+   "activity": 31,
+   "proposers": 2,
+   "approved": 30
+  },
+  {
    "id": "rarity.sputnik-dao.near",
    "birth": "2021-10-25",
    "last": "2021-10-25",
    "activity": 1,
    "proposers": 1,
    "approved": 0
+  },
+  {
+   "id": "growth-guild.sputnik-dao.near",
+   "birth": "2021-10-14",
+   "last": "2024-07-15",
+   "activity": 25,
+   "proposers": 7,
+   "approved": 15
   },
   {
    "id": "roketo.sputnik-dao.near",
@@ -591,14 +599,6 @@
    "activity": 26,
    "proposers": 5,
    "approved": 24
-  },
-  {
-   "id": "growth-guild.sputnik-dao.near",
-   "birth": "2021-10-14",
-   "last": "2024-07-15",
-   "activity": 25,
-   "proposers": 7,
-   "approved": 15
   },
   {
    "id": "risengrind.sputnik-dao.near",
@@ -649,20 +649,20 @@
    "approved": 0
   },
   {
-   "id": "silicon-testers.sputnik-dao.near",
-   "birth": "2021-10-25",
-   "last": "2021-10-28",
-   "activity": 17,
-   "proposers": 16,
-   "approved": 13
-  },
-  {
    "id": "auroralabs.sputnik-dao.near",
    "birth": "2021-10-26",
    "last": "2026-05-02",
    "activity": 62,
    "proposers": 10,
    "approved": 53
+  },
+  {
+   "id": "silicon-testers.sputnik-dao.near",
+   "birth": "2021-10-25",
+   "last": "2021-10-28",
+   "activity": 17,
+   "proposers": 16,
+   "approved": 13
   },
   {
    "id": "blacklove-dao.sputnik-dao.near",
@@ -713,12 +713,12 @@
    "approved": 1
   },
   {
-   "id": "allanondao.sputnik-dao.near",
-   "birth": "2021-10-28",
-   "last": "2022-01-07",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
+   "id": "nyc.sputnik-dao.near",
+   "birth": "2021-11-04",
+   "last": "2026-11-30",
+   "activity": 10,
+   "proposers": 5,
+   "approved": 6
   },
   {
    "id": "realitychain.sputnik-dao.near",
@@ -729,20 +729,12 @@
    "approved": 11
   },
   {
-   "id": "nyc.sputnik-dao.near",
-   "birth": "2021-11-04",
-   "last": "2026-11-30",
-   "activity": 10,
-   "proposers": 5,
-   "approved": 6
-  },
-  {
-   "id": "vrdao.sputnik-dao.near",
+   "id": "allanondao.sputnik-dao.near",
    "birth": "2021-10-28",
-   "last": "2022-03-07",
-   "activity": 35,
-   "proposers": 2,
-   "approved": 27
+   "last": "2022-01-07",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "reddao.sputnik-dao.near",
@@ -753,12 +745,12 @@
    "approved": 0
   },
   {
-   "id": "graate.sputnik-dao.near",
-   "birth": "2021-10-29",
-   "last": "2022-02-09",
-   "activity": 16,
-   "proposers": 3,
-   "approved": 12
+   "id": "vrdao.sputnik-dao.near",
+   "birth": "2021-10-28",
+   "last": "2022-03-07",
+   "activity": 35,
+   "proposers": 2,
+   "approved": 27
   },
   {
    "id": "pulse-dao.sputnik-dao.near",
@@ -767,6 +759,14 @@
    "activity": 168,
    "proposers": 10,
    "approved": 143
+  },
+  {
+   "id": "graate.sputnik-dao.near",
+   "birth": "2021-10-29",
+   "last": "2022-02-09",
+   "activity": 16,
+   "proposers": 3,
+   "approved": 12
   },
   {
    "id": "cura.sputnik-dao.near",
@@ -849,6 +849,14 @@
    "approved": 877
   },
   {
+   "id": "gov.sputnik-dao.near",
+   "birth": "2021-11-03",
+   "last": "2022-02-16",
+   "activity": 5,
+   "proposers": 5,
+   "approved": 3
+  },
+  {
    "id": "near-my-city.sputnik-dao.near",
    "birth": "2022-01-05",
    "last": "2022-01-05",
@@ -871,14 +879,6 @@
    "activity": 95,
    "proposers": 34,
    "approved": 50
-  },
-  {
-   "id": "gov.sputnik-dao.near",
-   "birth": "2021-11-03",
-   "last": "2022-02-16",
-   "activity": 5,
-   "proposers": 5,
-   "approved": 3
   },
   {
    "id": "stardust.sputnik-dao.near",
@@ -905,14 +905,6 @@
    "approved": 5
   },
   {
-   "id": "ctc-dao.sputnik-dao.near",
-   "birth": "2022-01-12",
-   "last": "2022-11-17",
-   "activity": 38,
-   "proposers": 2,
-   "approved": 32
-  },
-  {
    "id": "daolex.sputnik-dao.near",
    "birth": "2021-11-04",
    "last": "2023-03-23",
@@ -927,6 +919,22 @@
    "activity": 30,
    "proposers": 4,
    "approved": 27
+  },
+  {
+   "id": "ctc-dao.sputnik-dao.near",
+   "birth": "2022-01-12",
+   "last": "2022-11-17",
+   "activity": 38,
+   "proposers": 2,
+   "approved": 32
+  },
+  {
+   "id": "cudo.sputnik-dao.near",
+   "birth": "2021-11-06",
+   "last": "2023-04-24",
+   "activity": 1110,
+   "proposers": 176,
+   "approved": 994
   },
   {
    "id": "hakdao.sputnik-dao.near",
@@ -945,20 +953,12 @@
    "approved": 1
   },
   {
-   "id": "cudo.sputnik-dao.near",
-   "birth": "2021-11-06",
-   "last": "2023-04-24",
-   "activity": 1110,
-   "proposers": 176,
-   "approved": 994
-  },
-  {
-   "id": "the-studio.sputnik-dao.near",
-   "birth": "2021-11-10",
-   "last": "2021-11-10",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
+   "id": "bsc.sputnik-dao.near",
+   "birth": "2021-11-13",
+   "last": "2022-04-17",
+   "activity": 17,
+   "proposers": 7,
+   "approved": 14
   },
   {
    "id": "dragon.sputnik-dao.near",
@@ -969,20 +969,12 @@
    "approved": 123
   },
   {
-   "id": "bsc.sputnik-dao.near",
-   "birth": "2021-11-13",
-   "last": "2022-04-17",
-   "activity": 17,
-   "proposers": 7,
-   "approved": 14
-  },
-  {
-   "id": "legalguild.sputnik-dao.near",
-   "birth": "2021-11-09",
-   "last": "2022-05-19",
-   "activity": 11,
-   "proposers": 2,
-   "approved": 8
+   "id": "the-studio.sputnik-dao.near",
+   "birth": "2021-11-10",
+   "last": "2021-11-10",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "gruta.sputnik-dao.near",
@@ -991,6 +983,14 @@
    "activity": 74,
    "proposers": 11,
    "approved": 70
+  },
+  {
+   "id": "legalguild.sputnik-dao.near",
+   "birth": "2021-11-09",
+   "last": "2022-05-19",
+   "activity": 11,
+   "proposers": 2,
+   "approved": 8
   },
   {
    "id": "bcuganda.sputnik-dao.near",
@@ -1017,14 +1017,6 @@
    "approved": 885
   },
   {
-   "id": "degens.sputnik-dao.near",
-   "birth": "2021-11-09",
-   "last": "2022-04-14",
-   "activity": 132,
-   "proposers": 4,
-   "approved": 123
-  },
-  {
    "id": "sankore-2.sputnik-dao.near",
    "birth": "2021-11-10",
    "last": "2022-03-13",
@@ -1033,20 +1025,20 @@
    "approved": 9
   },
   {
+   "id": "degens.sputnik-dao.near",
+   "birth": "2021-11-09",
+   "last": "2022-04-14",
+   "activity": 132,
+   "proposers": 4,
+   "approved": 123
+  },
+  {
    "id": "nearpunk.sputnik-dao.near",
    "birth": "2021-11-10",
    "last": "2024-04-14",
    "activity": 8,
    "proposers": 1,
    "approved": 7
-  },
-  {
-   "id": "nearkat.sputnik-dao.near",
-   "birth": "2021-11-10",
-   "last": "2024-04-14",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
   },
   {
    "id": "neardog.sputnik-dao.near",
@@ -1065,6 +1057,14 @@
    "approved": 1
   },
   {
+   "id": "nearkat.sputnik-dao.near",
+   "birth": "2021-11-10",
+   "last": "2024-04-14",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
+  },
+  {
    "id": "near-reddit-ops.sputnik-dao.near",
    "birth": "2021-12-11",
    "last": "2022-01-08",
@@ -1079,6 +1079,14 @@
    "activity": 14,
    "proposers": 6,
    "approved": 9
+  },
+  {
+   "id": "beat-dao.sputnik-dao.near",
+   "birth": "2021-11-10",
+   "last": "2024-11-24",
+   "activity": 1079,
+   "proposers": 139,
+   "approved": 963
   },
   {
    "id": "multidaomo.sputnik-dao.near",
@@ -1105,14 +1113,6 @@
    "approved": 1
   },
   {
-   "id": "beat-dao.sputnik-dao.near",
-   "birth": "2021-11-10",
-   "last": "2024-11-24",
-   "activity": 1079,
-   "proposers": 139,
-   "approved": 963
-  },
-  {
    "id": "propertydealer.sputnik-dao.near",
    "birth": "2021-12-07",
    "last": "2023-07-11",
@@ -1129,20 +1129,20 @@
    "approved": 5
   },
   {
-   "id": "fradao.sputnik-dao.near",
-   "birth": "2021-11-21",
-   "last": "2025-01-08",
-   "activity": 449,
-   "proposers": 16,
-   "approved": 390
-  },
-  {
    "id": "brazildao.sputnik-dao.near",
    "birth": "2021-11-13",
    "last": "2023-07-17",
    "activity": 14,
    "proposers": 3,
    "approved": 13
+  },
+  {
+   "id": "fradao.sputnik-dao.near",
+   "birth": "2021-11-21",
+   "last": "2025-01-08",
+   "activity": 449,
+   "proposers": 16,
+   "approved": 390
   },
   {
    "id": "crypto-beer.sputnik-dao.near",
@@ -1161,12 +1161,12 @@
    "approved": 6
   },
   {
-   "id": "wegetpaid.sputnik-dao.near",
-   "birth": "2021-11-15",
-   "last": "2022-04-07",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 0
+   "id": "near-venezuela.sputnik-dao.near",
+   "birth": "2021-11-14",
+   "last": "2023-08-25",
+   "activity": 231,
+   "proposers": 49,
+   "approved": 201
   },
   {
    "id": "kitchenguildastro.sputnik-dao.near",
@@ -1185,20 +1185,12 @@
    "approved": 5
   },
   {
-   "id": "near-venezuela.sputnik-dao.near",
-   "birth": "2021-11-14",
-   "last": "2023-08-25",
-   "activity": 231,
-   "proposers": 49,
-   "approved": 201
-  },
-  {
-   "id": "data.sputnik-dao.near",
+   "id": "wegetpaid.sputnik-dao.near",
    "birth": "2021-11-15",
-   "last": "2023-01-09",
-   "activity": 10,
-   "proposers": 7,
-   "approved": 5
+   "last": "2022-04-07",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "cheddarcatz.sputnik-dao.near",
@@ -1207,6 +1199,14 @@
    "activity": 30,
    "proposers": 2,
    "approved": 30
+  },
+  {
+   "id": "data.sputnik-dao.near",
+   "birth": "2021-11-15",
+   "last": "2023-01-09",
+   "activity": 10,
+   "proposers": 7,
+   "approved": 5
   },
   {
    "id": "near-philippines.sputnik-dao.near",
@@ -1249,28 +1249,20 @@
    "approved": 0
   },
   {
-   "id": "mag-pow-dao.sputnik-dao.near",
-   "birth": "2021-12-07",
-   "last": "2022-02-23",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
-   "id": "whalehat.sputnik-dao.near",
-   "birth": "2021-11-25",
-   "last": "2021-11-25",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "mpo.sputnik-dao.near",
    "birth": "2021-12-07",
    "last": "2021-12-09",
    "activity": 13,
    "proposers": 1,
    "approved": 11
+  },
+  {
+   "id": "mag-pow-dao.sputnik-dao.near",
+   "birth": "2021-12-07",
+   "last": "2022-02-23",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "mintbase.sputnik-dao.near",
@@ -1281,12 +1273,12 @@
    "approved": 290
   },
   {
-   "id": "near-nft-club.sputnik-dao.near",
-   "birth": "2021-12-04",
-   "last": "2022-05-19",
-   "activity": 21,
-   "proposers": 4,
-   "approved": 20
+   "id": "whalehat.sputnik-dao.near",
+   "birth": "2021-11-25",
+   "last": "2021-11-25",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "rim-simps.sputnik-dao.near",
@@ -1297,12 +1289,12 @@
    "approved": 4
   },
   {
-   "id": "forests.sputnik-dao.near",
-   "birth": "2021-11-19",
-   "last": "2024-03-12",
-   "activity": 63,
+   "id": "near-nft-club.sputnik-dao.near",
+   "birth": "2021-12-04",
+   "last": "2022-05-19",
+   "activity": 21,
    "proposers": 4,
-   "approved": 36
+   "approved": 20
   },
   {
    "id": "applesandoranges.sputnik-dao.near",
@@ -1313,20 +1305,20 @@
    "approved": 13
   },
   {
+   "id": "forests.sputnik-dao.near",
+   "birth": "2021-11-19",
+   "last": "2024-03-12",
+   "activity": 63,
+   "proposers": 4,
+   "approved": 36
+  },
+  {
    "id": "nearverse-dao.sputnik-dao.near",
    "birth": "2022-01-08",
    "last": "2022-01-19",
    "activity": 2,
    "proposers": 1,
    "approved": 2
-  },
-  {
-   "id": "meme.sputnik-dao.near",
-   "birth": "2021-11-22",
-   "last": "2021-11-22",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "metaverse-dao.sputnik-dao.near",
@@ -1337,28 +1329,20 @@
    "approved": 624
   },
   {
+   "id": "meme.sputnik-dao.near",
+   "birth": "2021-11-22",
+   "last": "2021-11-22",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "arrozcriativo.sputnik-dao.near",
    "birth": "2021-11-20",
    "last": "2023-02-05",
    "activity": 448,
    "proposers": 113,
    "approved": 325
-  },
-  {
-   "id": "swine-dao.sputnik-dao.near",
-   "birth": "2021-11-23",
-   "last": "2022-01-13",
-   "activity": 32,
-   "proposers": 6,
-   "approved": 27
-  },
-  {
-   "id": "dotdot.sputnik-dao.near",
-   "birth": "2021-11-25",
-   "last": "2021-12-01",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 6
   },
   {
    "id": "visionarydao.sputnik-dao.near",
@@ -1369,20 +1353,28 @@
    "approved": 2
   },
   {
+   "id": "dotdot.sputnik-dao.near",
+   "birth": "2021-11-25",
+   "last": "2021-12-01",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 6
+  },
+  {
+   "id": "swine-dao.sputnik-dao.near",
+   "birth": "2021-11-23",
+   "last": "2022-01-13",
+   "activity": 32,
+   "proposers": 6,
+   "approved": 27
+  },
+  {
    "id": "emerging-technology-solutions.sputnik-dao.near",
    "birth": "2021-11-26",
    "last": "2022-04-18",
    "activity": 12,
    "proposers": 2,
    "approved": 7
-  },
-  {
-   "id": "kalakendradao.sputnik-dao.near",
-   "birth": "2021-11-25",
-   "last": "2024-10-08",
-   "activity": 465,
-   "proposers": 109,
-   "approved": 314
   },
   {
    "id": "flux-oracle.sputnik-dao.near",
@@ -1409,28 +1401,20 @@
    "approved": 2
   },
   {
+   "id": "kalakendradao.sputnik-dao.near",
+   "birth": "2021-11-25",
+   "last": "2024-10-08",
+   "activity": 465,
+   "proposers": 109,
+   "approved": 314
+  },
+  {
    "id": "misfits-beard-club.sputnik-dao.near",
    "birth": "2021-11-27",
    "last": "2021-12-01",
    "activity": 8,
    "proposers": 7,
    "approved": 6
-  },
-  {
-   "id": "i-o-t.sputnik-dao.near",
-   "birth": "2021-11-28",
-   "last": "2024-07-29",
-   "activity": 27,
-   "proposers": 2,
-   "approved": 10
-  },
-  {
-   "id": "motiondao.sputnik-dao.near",
-   "birth": "2021-11-28",
-   "last": "2022-09-28",
-   "activity": 159,
-   "proposers": 21,
-   "approved": 132
   },
   {
    "id": "temachtiloyan-learning-institute.sputnik-dao.near",
@@ -1441,12 +1425,20 @@
    "approved": 2
   },
   {
-   "id": "test-dao-2-0-1-rc1.sputnik-dao.near",
-   "birth": "2021-11-29",
-   "last": "2022-02-01",
-   "activity": 11,
-   "proposers": 1,
-   "approved": 5
+   "id": "motiondao.sputnik-dao.near",
+   "birth": "2021-11-28",
+   "last": "2022-09-28",
+   "activity": 159,
+   "proposers": 21,
+   "approved": 132
+  },
+  {
+   "id": "i-o-t.sputnik-dao.near",
+   "birth": "2021-11-28",
+   "last": "2024-07-29",
+   "activity": 27,
+   "proposers": 2,
+   "approved": 10
   },
   {
    "id": "luckydao.sputnik-dao.near",
@@ -1457,12 +1449,12 @@
    "approved": 0
   },
   {
-   "id": "indic-dao.sputnik-dao.near",
-   "birth": "2021-12-01",
-   "last": "2022-01-08",
-   "activity": 2,
+   "id": "test-dao-2-0-1-rc1.sputnik-dao.near",
+   "birth": "2021-11-29",
+   "last": "2022-02-01",
+   "activity": 11,
    "proposers": 1,
-   "approved": 2
+   "approved": 5
   },
   {
    "id": "subcult.sputnik-dao.near",
@@ -1473,36 +1465,20 @@
    "approved": 3
   },
   {
+   "id": "indic-dao.sputnik-dao.near",
+   "birth": "2021-12-01",
+   "last": "2022-01-08",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
+  },
+  {
    "id": "divedao.sputnik-dao.near",
    "birth": "2021-12-01",
    "last": "2022-04-18",
    "activity": 15,
    "proposers": 3,
    "approved": 7
-  },
-  {
-   "id": "learnwith.sputnik-dao.near",
-   "birth": "2021-12-07",
-   "last": "2022-04-22",
-   "activity": 23,
-   "proposers": 5,
-   "approved": 16
-  },
-  {
-   "id": "hapi-protocol.sputnik-dao.near",
-   "birth": "2021-12-02",
-   "last": "2021-12-02",
-   "activity": 2,
-   "proposers": 2,
-   "approved": 2
-  },
-  {
-   "id": "vandao.sputnik-dao.near",
-   "birth": "2021-12-10",
-   "last": "2025-09-25",
-   "activity": 103,
-   "proposers": 9,
-   "approved": 98
   },
   {
    "id": "merchants-of-near.sputnik-dao.near",
@@ -1513,12 +1489,28 @@
    "approved": 3
   },
   {
-   "id": "goa-dao.sputnik-dao.near",
+   "id": "hapi-protocol.sputnik-dao.near",
+   "birth": "2021-12-02",
+   "last": "2021-12-02",
+   "activity": 2,
+   "proposers": 2,
+   "approved": 2
+  },
+  {
+   "id": "learnwith.sputnik-dao.near",
+   "birth": "2021-12-07",
+   "last": "2022-04-22",
+   "activity": 23,
+   "proposers": 5,
+   "approved": 16
+  },
+  {
+   "id": "vandao.sputnik-dao.near",
    "birth": "2021-12-10",
-   "last": "2022-11-28",
-   "activity": 301,
-   "proposers": 94,
-   "approved": 174
+   "last": "2025-09-25",
+   "activity": 103,
+   "proposers": 9,
+   "approved": 98
   },
   {
    "id": "test-dao-2-0-3-rc1.sputnik-dao.near",
@@ -1529,12 +1521,12 @@
    "approved": 26
   },
   {
-   "id": "tibira.sputnik-dao.near",
-   "birth": "2021-12-08",
-   "last": "2022-06-16",
-   "activity": 23,
-   "proposers": 1,
-   "approved": 18
+   "id": "goa-dao.sputnik-dao.near",
+   "birth": "2021-12-10",
+   "last": "2022-11-28",
+   "activity": 301,
+   "proposers": 94,
+   "approved": 174
   },
   {
    "id": "power-cricket.sputnik-dao.near",
@@ -1545,9 +1537,33 @@
    "approved": 12
   },
   {
+   "id": "tibira.sputnik-dao.near",
+   "birth": "2021-12-08",
+   "last": "2022-06-16",
+   "activity": 23,
+   "proposers": 1,
+   "approved": 18
+  },
+  {
    "id": "pollit.sputnik-dao.near",
    "birth": "2021-12-09",
    "last": "2021-12-09",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "burrow.sputnik-dao.near",
+   "birth": "2021-12-08",
+   "last": "2026-12-03",
+   "activity": 1754,
+   "proposers": 8,
+   "approved": 1689
+  },
+  {
+   "id": "near-nature.sputnik-dao.near",
+   "birth": "2021-12-12",
+   "last": "2021-12-12",
    "activity": 1,
    "proposers": 1,
    "approved": 1
@@ -1569,28 +1585,12 @@
    "approved": 22
   },
   {
-   "id": "near-nature.sputnik-dao.near",
-   "birth": "2021-12-12",
-   "last": "2021-12-12",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "kfcdao.sputnik-dao.near",
    "birth": "2021-12-12",
    "last": "2022-01-05",
    "activity": 11,
    "proposers": 2,
    "approved": 5
-  },
-  {
-   "id": "burrow.sputnik-dao.near",
-   "birth": "2021-12-08",
-   "last": "2026-12-03",
-   "activity": 1754,
-   "proposers": 8,
-   "approved": 1689
   },
   {
    "id": "the-nannerz.sputnik-dao.near",
@@ -1609,20 +1609,20 @@
    "approved": 50
   },
   {
-   "id": "electricneon.sputnik-dao.near",
-   "birth": "2022-02-09",
-   "last": "2022-02-09",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "ref-community-board.sputnik-dao.near",
    "birth": "2021-12-13",
    "last": "2024-09-27",
    "activity": 183,
    "proposers": 17,
    "approved": 127
+  },
+  {
+   "id": "electricneon.sputnik-dao.near",
+   "birth": "2022-02-09",
+   "last": "2022-02-09",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "qualdao.sputnik-dao.near",
@@ -1641,12 +1641,12 @@
    "approved": 81
   },
   {
-   "id": "theworkship.sputnik-dao.near",
-   "birth": "2021-12-16",
-   "last": "2023-03-16",
-   "activity": 13,
+   "id": "magic.sputnik-dao.near",
+   "birth": "2021-12-15",
+   "last": "2021-12-17",
+   "activity": 2,
    "proposers": 2,
-   "approved": 7
+   "approved": 2
   },
   {
    "id": "human.sputnik-dao.near",
@@ -1657,6 +1657,14 @@
    "approved": 152
   },
   {
+   "id": "theworkship.sputnik-dao.near",
+   "birth": "2021-12-16",
+   "last": "2023-03-16",
+   "activity": 13,
+   "proposers": 2,
+   "approved": 7
+  },
+  {
    "id": "xpdao.sputnik-dao.near",
    "birth": "2022-01-24",
    "last": "2023-10-20",
@@ -1665,12 +1673,20 @@
    "approved": 8
   },
   {
-   "id": "magic.sputnik-dao.near",
-   "birth": "2021-12-15",
-   "last": "2021-12-17",
-   "activity": 2,
-   "proposers": 2,
-   "approved": 2
+   "id": "children-of-the-dao.sputnik-dao.near",
+   "birth": "2022-01-23",
+   "last": "2024-02-12",
+   "activity": 70,
+   "proposers": 9,
+   "approved": 56
+  },
+  {
+   "id": "organize-agile-dao.sputnik-dao.near",
+   "birth": "2021-12-20",
+   "last": "2023-08-30",
+   "activity": 24,
+   "proposers": 4,
+   "approved": 23
   },
   {
    "id": "paralect-grants.sputnik-dao.near",
@@ -1689,28 +1705,20 @@
    "approved": 0
   },
   {
-   "id": "organize-agile-dao.sputnik-dao.near",
-   "birth": "2021-12-20",
-   "last": "2023-08-30",
-   "activity": 24,
-   "proposers": 4,
-   "approved": 23
-  },
-  {
-   "id": "children-of-the-dao.sputnik-dao.near",
-   "birth": "2022-01-23",
-   "last": "2024-02-12",
-   "activity": 70,
-   "proposers": 9,
-   "approved": 56
-  },
-  {
    "id": "meet.sputnik-dao.near",
    "birth": "2021-12-19",
    "last": "2022-03-20",
    "activity": 8,
    "proposers": 4,
    "approved": 6
+  },
+  {
+   "id": "afrostar.sputnik-dao.near",
+   "birth": "2021-12-20",
+   "last": "2023-05-24",
+   "activity": 334,
+   "proposers": 80,
+   "approved": 270
   },
   {
    "id": "near-hispano.sputnik-dao.near",
@@ -1729,6 +1737,22 @@
    "approved": 35
   },
   {
+   "id": "atelier-techne-studio-guild.sputnik-dao.near",
+   "birth": "2022-01-24",
+   "last": "2023-10-29",
+   "activity": 21,
+   "proposers": 2,
+   "approved": 20
+  },
+  {
+   "id": "nta.sputnik-dao.near",
+   "birth": "2022-04-08",
+   "last": "2024-12-10",
+   "activity": 9,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "near-protocol-lgbt-community.sputnik-dao.near",
    "birth": "2021-12-21",
    "last": "2022-01-20",
@@ -1745,30 +1769,6 @@
    "approved": 2
   },
   {
-   "id": "afrostar.sputnik-dao.near",
-   "birth": "2021-12-20",
-   "last": "2023-05-24",
-   "activity": 334,
-   "proposers": 80,
-   "approved": 270
-  },
-  {
-   "id": "nta.sputnik-dao.near",
-   "birth": "2022-04-08",
-   "last": "2024-12-10",
-   "activity": 9,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
-   "id": "atelier-techne-studio-guild.sputnik-dao.near",
-   "birth": "2022-01-24",
-   "last": "2023-10-29",
-   "activity": 21,
-   "proposers": 2,
-   "approved": 20
-  },
-  {
    "id": "rez-gauche.sputnik-dao.near",
    "birth": "2021-12-21",
    "last": "2022-04-10",
@@ -1777,12 +1777,12 @@
    "approved": 7
   },
   {
-   "id": "ca2079.sputnik-dao.near",
-   "birth": "2021-12-27",
-   "last": "2022-03-23",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 3
+   "id": "mintickt.sputnik-dao.near",
+   "birth": "2021-12-28",
+   "last": "2024-08-05",
+   "activity": 34,
+   "proposers": 3,
+   "approved": 31
   },
   {
    "id": "delbird.sputnik-dao.near",
@@ -1793,12 +1793,12 @@
    "approved": 1
   },
   {
-   "id": "mintickt.sputnik-dao.near",
-   "birth": "2021-12-28",
-   "last": "2024-08-05",
-   "activity": 34,
-   "proposers": 3,
-   "approved": 31
+   "id": "ca2079.sputnik-dao.near",
+   "birth": "2021-12-27",
+   "last": "2022-03-23",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "wizar.sputnik-dao.near",
@@ -1825,6 +1825,14 @@
    "approved": 4
   },
   {
+   "id": "test-empty-dao.sputnik-dao.near",
+   "birth": "2022-03-13",
+   "last": "2022-03-13",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "nearmun.sputnik-dao.near",
    "birth": "2021-12-27",
    "last": "2022-06-22",
@@ -1833,12 +1841,12 @@
    "approved": 9
   },
   {
-   "id": "test-empty-dao.sputnik-dao.near",
-   "birth": "2022-03-13",
-   "last": "2022-03-13",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
+   "id": "near-insider.sputnik-dao.near",
+   "birth": "2022-01-12",
+   "last": "2022-03-16",
+   "activity": 6,
+   "proposers": 2,
+   "approved": 6
   },
   {
    "id": "merchant-guild-ttrg09.sputnik-dao.near",
@@ -1857,27 +1865,11 @@
    "approved": 9
   },
   {
-   "id": "near-insider.sputnik-dao.near",
-   "birth": "2022-01-12",
-   "last": "2022-03-16",
-   "activity": 6,
-   "proposers": 2,
-   "approved": 6
-  },
-  {
    "id": "dec-ventures.sputnik-dao.near",
    "birth": "2022-01-01",
    "last": "2022-02-27",
    "activity": 6,
    "proposers": 1,
-   "approved": 3
-  },
-  {
-   "id": "the-gatherings.sputnik-dao.near",
-   "birth": "2022-01-02",
-   "last": "2022-01-04",
-   "activity": 3,
-   "proposers": 2,
    "approved": 3
   },
   {
@@ -1889,12 +1881,12 @@
    "approved": 286
   },
   {
-   "id": "it-for-everyone-foundation.sputnik-dao.near",
-   "birth": "2022-01-17",
-   "last": "2022-01-17",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
+   "id": "the-gatherings.sputnik-dao.near",
+   "birth": "2022-01-02",
+   "last": "2022-01-04",
+   "activity": 3,
+   "proposers": 2,
+   "approved": 3
   },
   {
    "id": "gov-dao.sputnik-dao.near",
@@ -1903,6 +1895,22 @@
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "it-for-everyone-foundation.sputnik-dao.near",
+   "birth": "2022-01-17",
+   "last": "2022-01-17",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "radio-ophelia.sputnik-dao.near",
+   "birth": "2022-01-04",
+   "last": "2022-01-04",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "aurorafinance.sputnik-dao.near",
@@ -1921,19 +1929,19 @@
    "approved": 1
   },
   {
-   "id": "radio-ophelia.sputnik-dao.near",
-   "birth": "2022-01-04",
-   "last": "2022-01-04",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "rbkd.sputnik-dao.near",
    "birth": "2023-12-22",
    "last": "2023-12-22",
    "activity": 2,
    "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "real-estate.sputnik-dao.near",
+   "birth": "2022-01-06",
+   "last": "2022-01-06",
+   "activity": 2,
+   "proposers": 2,
    "approved": 1
   },
   {
@@ -1945,12 +1953,12 @@
    "approved": 12
   },
   {
-   "id": "real-estate.sputnik-dao.near",
+   "id": "demonstra.sputnik-dao.near",
    "birth": "2022-01-06",
-   "last": "2022-01-06",
-   "activity": 2,
-   "proposers": 2,
-   "approved": 1
+   "last": "2023-01-28",
+   "activity": 376,
+   "proposers": 89,
+   "approved": 249
   },
   {
    "id": "dcdresearch.sputnik-dao.near",
@@ -1969,30 +1977,6 @@
    "approved": 1
   },
   {
-   "id": "w3f.sputnik-dao.near",
-   "birth": "2022-01-10",
-   "last": "2023-03-21",
-   "activity": 12,
-   "proposers": 3,
-   "approved": 8
-  },
-  {
-   "id": "easy.sputnik-dao.near",
-   "birth": "2022-01-10",
-   "last": "2024-04-02",
-   "activity": 17,
-   "proposers": 3,
-   "approved": 12
-  },
-  {
-   "id": "demonstra.sputnik-dao.near",
-   "birth": "2022-01-06",
-   "last": "2023-01-28",
-   "activity": 376,
-   "proposers": 89,
-   "approved": 249
-  },
-  {
    "id": "qaa02.sputnik-dao.near",
    "birth": "2022-10-16",
    "last": "2022-10-17",
@@ -2001,12 +1985,28 @@
    "approved": 0
   },
   {
+   "id": "w3f.sputnik-dao.near",
+   "birth": "2022-01-10",
+   "last": "2023-03-21",
+   "activity": 12,
+   "proposers": 3,
+   "approved": 8
+  },
+  {
    "id": "cavenwell.sputnik-dao.near",
    "birth": "2022-01-10",
    "last": "2022-01-10",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "easy.sputnik-dao.near",
+   "birth": "2022-01-10",
+   "last": "2024-04-02",
+   "activity": 17,
+   "proposers": 3,
+   "approved": 12
   },
   {
    "id": "samya.sputnik-dao.near",
@@ -2033,14 +2033,6 @@
    "approved": 5
   },
   {
-   "id": "ukraine.sputnik-dao.near",
-   "birth": "2022-01-13",
-   "last": "2022-01-18",
-   "activity": 3,
-   "proposers": 2,
-   "approved": 3
-  },
-  {
    "id": "cariometer.sputnik-dao.near",
    "birth": "2022-03-24",
    "last": "2026-05-23",
@@ -2049,12 +2041,12 @@
    "approved": 2
   },
   {
-   "id": "eda-dao.sputnik-dao.near",
-   "birth": "2022-01-18",
-   "last": "2022-02-06",
-   "activity": 12,
+   "id": "ukraine.sputnik-dao.near",
+   "birth": "2022-01-13",
+   "last": "2022-01-18",
+   "activity": 3,
    "proposers": 2,
-   "approved": 11
+   "approved": 3
   },
   {
    "id": "gambiarra-dao.sputnik-dao.near",
@@ -2073,44 +2065,20 @@
    "approved": 40
   },
   {
+   "id": "eda-dao.sputnik-dao.near",
+   "birth": "2022-01-18",
+   "last": "2022-02-06",
+   "activity": 12,
+   "proposers": 2,
+   "approved": 11
+  },
+  {
    "id": "spiritual-dao.sputnik-dao.near",
    "birth": "2022-01-16",
    "last": "2023-02-05",
    "activity": 218,
    "proposers": 62,
    "approved": 150
-  },
-  {
-   "id": "blah.sputnik-dao.near",
-   "birth": "2022-05-03",
-   "last": "2022-05-19",
-   "activity": 13,
-   "proposers": 4,
-   "approved": 13
-  },
-  {
-   "id": "penrosedao.sputnik-dao.near",
-   "birth": "2022-01-18",
-   "last": "2022-01-20",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 6
-  },
-  {
-   "id": "minorityprogrammers.sputnik-dao.near",
-   "birth": "2022-02-12",
-   "last": "2022-06-10",
-   "activity": 6,
-   "proposers": 3,
-   "approved": 2
-  },
-  {
-   "id": "kupchanko-stanislav.sputnik-dao.near",
-   "birth": "2022-01-18",
-   "last": "2022-01-18",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "holistic-pilgrim.sputnik-dao.near",
@@ -2121,20 +2089,52 @@
    "approved": 7
   },
   {
-   "id": "ofpnft.sputnik-dao.near",
-   "birth": "2022-01-18",
-   "last": "2024-03-12",
-   "activity": 18,
-   "proposers": 3,
-   "approved": 13
-  },
-  {
    "id": "sankore-bounty-ecosystem.sputnik-dao.near",
    "birth": "2022-01-22",
    "last": "2024-05-02",
    "activity": 433,
    "proposers": 64,
    "approved": 349
+  },
+  {
+   "id": "blah.sputnik-dao.near",
+   "birth": "2022-05-03",
+   "last": "2022-05-19",
+   "activity": 13,
+   "proposers": 4,
+   "approved": 13
+  },
+  {
+   "id": "minorityprogrammers.sputnik-dao.near",
+   "birth": "2022-02-12",
+   "last": "2022-06-10",
+   "activity": 6,
+   "proposers": 3,
+   "approved": 2
+  },
+  {
+   "id": "penrosedao.sputnik-dao.near",
+   "birth": "2022-01-18",
+   "last": "2022-01-20",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 6
+  },
+  {
+   "id": "kupchanko-stanislav.sputnik-dao.near",
+   "birth": "2022-01-18",
+   "last": "2022-01-18",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "ofpnft.sputnik-dao.near",
+   "birth": "2022-01-18",
+   "last": "2024-03-12",
+   "activity": 18,
+   "proposers": 3,
+   "approved": 13
   },
   {
    "id": "telesto.sputnik-dao.near",
@@ -2145,18 +2145,18 @@
    "approved": 7
   },
   {
-   "id": "pangolin.sputnik-dao.near",
-   "birth": "2022-02-06",
-   "last": "2022-12-07",
-   "activity": 23,
-   "proposers": 2,
-   "approved": 12
-  },
-  {
    "id": "cryptonativedao.sputnik-dao.near",
    "birth": "2022-01-19",
    "last": "2022-04-11",
    "activity": 13,
+   "proposers": 2,
+   "approved": 12
+  },
+  {
+   "id": "pangolin.sputnik-dao.near",
+   "birth": "2022-02-06",
+   "last": "2022-12-07",
+   "activity": 23,
    "proposers": 2,
    "approved": 12
   },
@@ -2169,20 +2169,20 @@
    "approved": 1
   },
   {
-   "id": "near-writers-collective.sputnik-dao.near",
-   "birth": "2022-03-04",
-   "last": "2023-09-27",
-   "activity": 286,
-   "proposers": 97,
-   "approved": 249
-  },
-  {
    "id": "near-italia.sputnik-dao.near",
    "birth": "2022-02-09",
    "last": "2022-11-21",
    "activity": 16,
    "proposers": 2,
    "approved": 6
+  },
+  {
+   "id": "near-writers-collective.sputnik-dao.near",
+   "birth": "2022-03-04",
+   "last": "2023-09-27",
+   "activity": 286,
+   "proposers": 97,
+   "approved": 249
   },
   {
    "id": "auroraliquid.sputnik-dao.near",
@@ -2201,36 +2201,20 @@
    "approved": 2
   },
   {
+   "id": "friendlyseacreatures.sputnik-dao.near",
+   "birth": "2022-01-22",
+   "last": "2022-06-03",
+   "activity": 143,
+   "proposers": 7,
+   "approved": 136
+  },
+  {
    "id": "croffeedao.sputnik-dao.near",
    "birth": "2023-09-27",
    "last": "2023-09-27",
    "activity": 1,
    "proposers": 1,
    "approved": 1
-  },
-  {
-   "id": "thefanstogether.sputnik-dao.near",
-   "birth": "2022-01-25",
-   "last": "2022-01-25",
-   "activity": 10,
-   "proposers": 2,
-   "approved": 10
-  },
-  {
-   "id": "meekdao.sputnik-dao.near",
-   "birth": "2022-01-25",
-   "last": "2022-04-12",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 5
-  },
-  {
-   "id": "krisullis.sputnik-dao.near",
-   "birth": "2022-02-03",
-   "last": "2022-12-06",
-   "activity": 101,
-   "proposers": 10,
-   "approved": 86
   },
   {
    "id": "boo-monstersnear.sputnik-dao.near",
@@ -2241,12 +2225,28 @@
    "approved": 93
   },
   {
-   "id": "friendlyseacreatures.sputnik-dao.near",
-   "birth": "2022-01-22",
-   "last": "2022-06-03",
-   "activity": 143,
-   "proposers": 7,
-   "approved": 136
+   "id": "meekdao.sputnik-dao.near",
+   "birth": "2022-01-25",
+   "last": "2022-04-12",
+   "activity": 5,
+   "proposers": 2,
+   "approved": 5
+  },
+  {
+   "id": "thefanstogether.sputnik-dao.near",
+   "birth": "2022-01-25",
+   "last": "2022-01-25",
+   "activity": 10,
+   "proposers": 2,
+   "approved": 10
+  },
+  {
+   "id": "krisullis.sputnik-dao.near",
+   "birth": "2022-02-03",
+   "last": "2022-12-06",
+   "activity": 101,
+   "proposers": 10,
+   "approved": 86
   },
   {
    "id": "kuutamo.sputnik-dao.near",
@@ -2257,14 +2257,6 @@
    "approved": 1
   },
   {
-   "id": "graffiti.sputnik-dao.near",
-   "birth": "2022-01-28",
-   "last": "2024-08-18",
-   "activity": 117,
-   "proposers": 33,
-   "approved": 100
-  },
-  {
    "id": "guilds-platform-advisory-group.sputnik-dao.near",
    "birth": "2022-01-31",
    "last": "2022-01-31",
@@ -2273,12 +2265,28 @@
    "approved": 4
   },
   {
+   "id": "graffiti.sputnik-dao.near",
+   "birth": "2022-01-28",
+   "last": "2024-08-18",
+   "activity": 117,
+   "proposers": 33,
+   "approved": 100
+  },
+  {
    "id": "near-nft-dao.sputnik-dao.near",
    "birth": "2022-01-31",
    "last": "2023-02-02",
    "activity": 101,
    "proposers": 1,
    "approved": 86
+  },
+  {
+   "id": "filipino-artist-guild.sputnik-dao.near",
+   "birth": "2022-01-29",
+   "last": "2024-02-19",
+   "activity": 505,
+   "proposers": 90,
+   "approved": 394
   },
   {
    "id": "philippinehurricanefund.sputnik-dao.near",
@@ -2305,22 +2313,6 @@
    "approved": 83
   },
   {
-   "id": "filipino-artist-guild.sputnik-dao.near",
-   "birth": "2022-01-29",
-   "last": "2024-02-19",
-   "activity": 505,
-   "proposers": 90,
-   "approved": 394
-  },
-  {
-   "id": "xchc.sputnik-dao.near",
-   "birth": "2022-02-01",
-   "last": "2022-02-13",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "questdao.sputnik-dao.near",
    "birth": "2022-02-27",
    "last": "2022-10-14",
@@ -2329,20 +2321,12 @@
    "approved": 3
   },
   {
-   "id": "ape-near-club.sputnik-dao.near",
-   "birth": "2022-02-01",
-   "last": "2022-02-01",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
-   "id": "syzygy-guild.sputnik-dao.near",
+   "id": "adam-dao.sputnik-dao.near",
    "birth": "2022-02-02",
-   "last": "2023-04-30",
-   "activity": 23,
-   "proposers": 5,
-   "approved": 18
+   "last": "2022-09-25",
+   "activity": 13,
+   "proposers": 2,
+   "approved": 13
   },
   {
    "id": "efam.sputnik-dao.near",
@@ -2353,6 +2337,14 @@
    "approved": 13
   },
   {
+   "id": "syzygy-guild.sputnik-dao.near",
+   "birth": "2022-02-02",
+   "last": "2023-04-30",
+   "activity": 23,
+   "proposers": 5,
+   "approved": 18
+  },
+  {
    "id": "mafia.sputnik-dao.near",
    "birth": "2022-02-03",
    "last": "2022-04-04",
@@ -2361,44 +2353,52 @@
    "approved": 3
   },
   {
-   "id": "tamaisland.sputnik-dao.near",
-   "birth": "2022-02-09",
-   "last": "2022-04-08",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 4
-  },
-  {
-   "id": "defix3.sputnik-dao.near",
-   "birth": "2022-02-10",
-   "last": "2023-01-20",
-   "activity": 14,
-   "proposers": 5,
-   "approved": 12
-  },
-  {
-   "id": "the-house-of-zul-nft-auctions.sputnik-dao.near",
-   "birth": "2022-02-16",
-   "last": "2023-12-26",
-   "activity": 10,
-   "proposers": 2,
-   "approved": 10
-  },
-  {
-   "id": "grindery.sputnik-dao.near",
-   "birth": "2022-02-10",
-   "last": "2022-08-25",
-   "activity": 21,
-   "proposers": 2,
+   "id": "near-canada.sputnik-dao.near",
+   "birth": "2022-02-04",
+   "last": "2022-02-04",
+   "activity": 3,
+   "proposers": 1,
    "approved": 3
   },
   {
-   "id": "primordia.sputnik-dao.near",
-   "birth": "2022-04-06",
-   "last": "2022-10-30",
-   "activity": 27,
+   "id": "kings-of-empire.sputnik-dao.near",
+   "birth": "2022-02-05",
+   "last": "2022-03-20",
+   "activity": 9,
+   "proposers": 7,
+   "approved": 7
+  },
+  {
+   "id": "tan.sputnik-dao.near",
+   "birth": "2022-02-07",
+   "last": "2025-06-30",
+   "activity": 215,
+   "proposers": 11,
+   "approved": 182
+  },
+  {
+   "id": "tamatoken.sputnik-dao.near",
+   "birth": "2022-02-07",
+   "last": "2023-05-13",
+   "activity": 253,
+   "proposers": 2,
+   "approved": 236
+  },
+  {
+   "id": "the-future-is-near.sputnik-dao.near",
+   "birth": "2022-02-01",
+   "last": "2023-01-27",
+   "activity": 11,
+   "proposers": 2,
+   "approved": 8
+  },
+  {
+   "id": "ape-near-club.sputnik-dao.near",
+   "birth": "2022-02-01",
+   "last": "2022-02-01",
+   "activity": 1,
    "proposers": 1,
-   "approved": 22
+   "approved": 1
   },
   {
    "id": "nearweek-content.sputnik-dao.near",
@@ -2433,6 +2433,22 @@
    "approved": 56
   },
   {
+   "id": "usn.sputnik-dao.near",
+   "birth": "2022-02-15",
+   "last": "2022-09-29",
+   "activity": 23,
+   "proposers": 4,
+   "approved": 21
+  },
+  {
+   "id": "primordia.sputnik-dao.near",
+   "birth": "2022-04-06",
+   "last": "2022-10-30",
+   "activity": 27,
+   "proposers": 1,
+   "approved": 22
+  },
+  {
    "id": "near-education-dao.sputnik-dao.near",
    "birth": "2022-02-17",
    "last": "2022-02-17",
@@ -2447,14 +2463,6 @@
    "activity": 4,
    "proposers": 1,
    "approved": 4
-  },
-  {
-   "id": "usn.sputnik-dao.near",
-   "birth": "2022-02-15",
-   "last": "2022-09-29",
-   "activity": 23,
-   "proposers": 4,
-   "approved": 21
   },
   {
    "id": "sports-health-and-fitness-dao.sputnik-dao.near",
@@ -2473,20 +2481,20 @@
    "approved": 3
   },
   {
-   "id": "c1foundation.sputnik-dao.near",
-   "birth": "2022-02-16",
-   "last": "2023-12-11",
-   "activity": 105,
-   "proposers": 19,
-   "approved": 77
-  },
-  {
    "id": "kaizo-fighters.sputnik-dao.near",
    "birth": "2022-02-16",
    "last": "2022-10-28",
    "activity": 11,
    "proposers": 3,
    "approved": 10
+  },
+  {
+   "id": "c1foundation.sputnik-dao.near",
+   "birth": "2022-02-16",
+   "last": "2023-12-11",
+   "activity": 105,
+   "proposers": 19,
+   "approved": 77
   },
   {
    "id": "nearswarm.sputnik-dao.near",
@@ -2497,14 +2505,6 @@
    "approved": 2
   },
   {
-   "id": "kokumokongz.sputnik-dao.near",
-   "birth": "2022-02-23",
-   "last": "2022-02-23",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "zon-verse.sputnik-dao.near",
    "birth": "2022-04-01",
    "last": "2022-07-03",
@@ -2513,10 +2513,10 @@
    "approved": 14
   },
   {
-   "id": "abuela-dao.sputnik-dao.near",
-   "birth": "2022-02-18",
-   "last": "2022-02-18",
-   "activity": 2,
+   "id": "kokumokongz.sputnik-dao.near",
+   "birth": "2022-02-23",
+   "last": "2022-02-23",
+   "activity": 1,
    "proposers": 1,
    "approved": 1
   },
@@ -2527,6 +2527,14 @@
    "activity": 13,
    "proposers": 3,
    "approved": 9
+  },
+  {
+   "id": "abuela-dao.sputnik-dao.near",
+   "birth": "2022-02-18",
+   "last": "2022-02-18",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "beetogether.sputnik-dao.near",
@@ -2569,20 +2577,20 @@
    "approved": 31
   },
   {
-   "id": "bullishbullsdao.sputnik-dao.near",
-   "birth": "2022-03-05",
-   "last": "2023-11-10",
-   "activity": 5,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "mineria-virtual-guild.sputnik-dao.near",
    "birth": "2022-02-21",
    "last": "2022-10-25",
    "activity": 13,
    "proposers": 1,
    "approved": 7
+  },
+  {
+   "id": "bullishbullsdao.sputnik-dao.near",
+   "birth": "2022-03-05",
+   "last": "2023-11-10",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "sparqdao.sputnik-dao.near",
@@ -2609,12 +2617,28 @@
    "approved": 6
   },
   {
+   "id": "dadao.sputnik-dao.near",
+   "birth": "2022-02-23",
+   "last": "2022-12-29",
+   "activity": 172,
+   "proposers": 8,
+   "approved": 98
+  },
+  {
    "id": "near-peru.sputnik-dao.near",
    "birth": "2022-02-23",
    "last": "2022-02-23",
    "activity": 2,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "tulumcoin.sputnik-dao.near",
+   "birth": "2022-02-24",
+   "last": "2024-08-20",
+   "activity": 73,
+   "proposers": 9,
+   "approved": 57
   },
   {
    "id": "dramadao.sputnik-dao.near",
@@ -2633,12 +2657,12 @@
    "approved": 11
   },
   {
-   "id": "tulumcoin.sputnik-dao.near",
-   "birth": "2022-02-24",
-   "last": "2024-08-20",
-   "activity": 73,
-   "proposers": 9,
-   "approved": 57
+   "id": "unchain-fund.sputnik-dao.near",
+   "birth": "2022-02-25",
+   "last": "2024-07-14",
+   "activity": 43,
+   "proposers": 8,
+   "approved": 30
   },
   {
    "id": "africa-blockchain-developers-dao.sputnik-dao.near",
@@ -2649,12 +2673,12 @@
    "approved": 3
   },
   {
-   "id": "dadao.sputnik-dao.near",
-   "birth": "2022-02-23",
-   "last": "2022-12-29",
-   "activity": 172,
-   "proposers": 8,
-   "approved": 98
+   "id": "web3-community-support-dao.sputnik-dao.near",
+   "birth": "2022-02-26",
+   "last": "2022-02-26",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "nomadelabel.sputnik-dao.near",
@@ -2665,22 +2689,6 @@
    "approved": 413
   },
   {
-   "id": "web3-community-support-dao.sputnik-dao.near",
-   "birth": "2022-02-26",
-   "last": "2022-02-26",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
-   "id": "nearnews.sputnik-dao.near",
-   "birth": "2022-06-01",
-   "last": "2022-06-01",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "baf.sputnik-dao.near",
    "birth": "2022-03-02",
    "last": "2024-01-09",
@@ -2689,12 +2697,12 @@
    "approved": 96
   },
   {
-   "id": "unchain-fund.sputnik-dao.near",
-   "birth": "2022-02-25",
-   "last": "2024-07-14",
-   "activity": 43,
-   "proposers": 8,
-   "approved": 30
+   "id": "nearnews.sputnik-dao.near",
+   "birth": "2022-06-01",
+   "last": "2022-06-01",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "change-gamer.sputnik-dao.near",
@@ -2753,20 +2761,20 @@
    "approved": 26
   },
   {
-   "id": "near-nigeria.sputnik-dao.near",
-   "birth": "2022-03-03",
-   "last": "2022-07-15",
-   "activity": 7,
-   "proposers": 2,
-   "approved": 6
-  },
-  {
    "id": "earthchange.sputnik-dao.near",
    "birth": "2022-03-02",
    "last": "2022-03-02",
    "activity": 8,
    "proposers": 1,
    "approved": 7
+  },
+  {
+   "id": "near-nigeria.sputnik-dao.near",
+   "birth": "2022-03-03",
+   "last": "2022-07-15",
+   "activity": 7,
+   "proposers": 2,
+   "approved": 6
   },
   {
    "id": "nrj.sputnik-dao.near",
@@ -2801,20 +2809,20 @@
    "approved": 1
   },
   {
-   "id": "pcp.sputnik-dao.near",
-   "birth": "2022-03-08",
-   "last": "2022-03-08",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "octopode-dao.sputnik-dao.near",
    "birth": "2022-03-08",
    "last": "2024-11-04",
    "activity": 141,
    "proposers": 5,
    "approved": 131
+  },
+  {
+   "id": "pcp.sputnik-dao.near",
+   "birth": "2022-03-08",
+   "last": "2022-03-08",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "blaqkstereo.sputnik-dao.near",
@@ -2865,20 +2873,20 @@
    "approved": 8
   },
   {
+   "id": "feminu-dao.sputnik-dao.near",
+   "birth": "2022-03-11",
+   "last": "2023-08-26",
+   "activity": 181,
+   "proposers": 7,
+   "approved": 171
+  },
+  {
    "id": "ddm.sputnik-dao.near",
    "birth": "2022-03-12",
    "last": "2023-02-06",
    "activity": 26,
    "proposers": 3,
    "approved": 16
-  },
-  {
-   "id": "pacha-dao.sputnik-dao.near",
-   "birth": "2022-03-12",
-   "last": "2022-07-31",
-   "activity": 20,
-   "proposers": 2,
-   "approved": 14
   },
   {
    "id": "tokodao.sputnik-dao.near",
@@ -2889,20 +2897,12 @@
    "approved": 100
   },
   {
-   "id": "feminu-dao.sputnik-dao.near",
-   "birth": "2022-03-11",
-   "last": "2023-08-26",
-   "activity": 181,
-   "proposers": 7,
-   "approved": 171
-  },
-  {
-   "id": "the-philosophers-dao.sputnik-dao.near",
-   "birth": "2022-03-13",
-   "last": "2023-03-17",
-   "activity": 218,
-   "proposers": 49,
-   "approved": 201
+   "id": "pacha-dao.sputnik-dao.near",
+   "birth": "2022-03-12",
+   "last": "2022-07-31",
+   "activity": 20,
+   "proposers": 2,
+   "approved": 14
   },
   {
    "id": "onenone.sputnik-dao.near",
@@ -2911,6 +2911,14 @@
    "activity": 9,
    "proposers": 2,
    "approved": 9
+  },
+  {
+   "id": "the-philosophers-dao.sputnik-dao.near",
+   "birth": "2022-03-13",
+   "last": "2023-03-17",
+   "activity": 218,
+   "proposers": 49,
+   "approved": 201
   },
   {
    "id": "betranchorses.sputnik-dao.near",
@@ -2929,14 +2937,6 @@
    "approved": 2
   },
   {
-   "id": "dj-dao.sputnik-dao.near",
-   "birth": "2022-03-15",
-   "last": "2022-07-08",
-   "activity": 13,
-   "proposers": 3,
-   "approved": 10
-  },
-  {
    "id": "black-cat-cinema.sputnik-dao.near",
    "birth": "2022-03-14",
    "last": "2023-01-25",
@@ -2953,20 +2953,20 @@
    "approved": 67
   },
   {
+   "id": "dj-dao.sputnik-dao.near",
+   "birth": "2022-03-15",
+   "last": "2022-07-08",
+   "activity": 13,
+   "proposers": 3,
+   "approved": 10
+  },
+  {
    "id": "comics.sputnik-dao.near",
    "birth": "2022-03-16",
    "last": "2023-03-16",
    "activity": 32,
    "proposers": 2,
    "approved": 24
-  },
-  {
-   "id": "nature-and-tourism.sputnik-dao.near",
-   "birth": "2022-03-16",
-   "last": "2023-05-13",
-   "activity": 7,
-   "proposers": 3,
-   "approved": 6
   },
   {
    "id": "harmonic-guild-v1.sputnik-dao.near",
@@ -2977,14 +2977,6 @@
    "approved": 92
   },
   {
-   "id": "culinary-dao.sputnik-dao.near",
-   "birth": "2022-03-16",
-   "last": "2024-07-26",
-   "activity": 32,
-   "proposers": 4,
-   "approved": 25
-  },
-  {
    "id": "vn-artists-dao.sputnik-dao.near",
    "birth": "2022-03-16",
    "last": "2025-11-07",
@@ -2993,12 +2985,20 @@
    "approved": 287
   },
   {
-   "id": "aurora-foundation.sputnik-dao.near",
-   "birth": "2022-04-04",
-   "last": "2023-03-03",
-   "activity": 25,
+   "id": "nature-and-tourism.sputnik-dao.near",
+   "birth": "2022-03-16",
+   "last": "2023-05-13",
+   "activity": 7,
    "proposers": 3,
-   "approved": 22
+   "approved": 6
+  },
+  {
+   "id": "culinary-dao.sputnik-dao.near",
+   "birth": "2022-03-16",
+   "last": "2024-07-26",
+   "activity": 32,
+   "proposers": 4,
+   "approved": 25
   },
   {
    "id": "dance-dao.sputnik-dao.near",
@@ -3009,12 +3009,12 @@
    "approved": 44
   },
   {
-   "id": "mynear.sputnik-dao.near",
-   "birth": "2022-10-25",
-   "last": "2022-10-25",
-   "activity": 3,
-   "proposers": 2,
-   "approved": 3
+   "id": "aurora-foundation.sputnik-dao.near",
+   "birth": "2022-04-04",
+   "last": "2023-03-03",
+   "activity": 25,
+   "proposers": 3,
+   "approved": 22
   },
   {
    "id": "aurora-dao-bvi.sputnik-dao.near",
@@ -3025,6 +3025,14 @@
    "approved": 573
   },
   {
+   "id": "mynear.sputnik-dao.near",
+   "birth": "2022-10-25",
+   "last": "2022-10-25",
+   "activity": 3,
+   "proposers": 2,
+   "approved": 3
+  },
+  {
    "id": "nativo-dao.sputnik-dao.near",
    "birth": "2022-03-16",
    "last": "2023-08-08",
@@ -3033,20 +3041,20 @@
    "approved": 151
   },
   {
-   "id": "priceoracle.sputnik-dao.near",
-   "birth": "2022-03-17",
-   "last": "2024-02-29",
-   "activity": 29,
-   "proposers": 3,
-   "approved": 26
-  },
-  {
    "id": "garden-collective.sputnik-dao.near",
    "birth": "2022-03-16",
    "last": "2023-04-24",
    "activity": 135,
    "proposers": 31,
    "approved": 125
+  },
+  {
+   "id": "priceoracle.sputnik-dao.near",
+   "birth": "2022-03-17",
+   "last": "2024-02-29",
+   "activity": 29,
+   "proposers": 3,
+   "approved": 26
   },
   {
    "id": "hemp-dao.sputnik-dao.near",
@@ -3121,20 +3129,20 @@
    "approved": 1
   },
   {
-   "id": "enrollmint-v1.sputnik-dao.near",
-   "birth": "2022-03-23",
-   "last": "2023-02-10",
-   "activity": 17,
-   "proposers": 3,
-   "approved": 8
-  },
-  {
    "id": "nearinsider.sputnik-dao.near",
    "birth": "2022-07-01",
    "last": "2022-07-01",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "enrollmint-v1.sputnik-dao.near",
+   "birth": "2022-03-23",
+   "last": "2023-02-10",
+   "activity": 17,
+   "proposers": 3,
+   "approved": 8
   },
   {
    "id": "evie.sputnik-dao.near",
@@ -3145,20 +3153,20 @@
    "approved": 16
   },
   {
-   "id": "haute-gang.sputnik-dao.near",
-   "birth": "2022-04-10",
-   "last": "2022-06-15",
-   "activity": 18,
-   "proposers": 3,
-   "approved": 17
-  },
-  {
    "id": "naksh.sputnik-dao.near",
    "birth": "2022-03-28",
    "last": "2023-07-25",
    "activity": 14,
    "proposers": 6,
    "approved": 7
+  },
+  {
+   "id": "haute-gang.sputnik-dao.near",
+   "birth": "2022-04-10",
+   "last": "2022-06-15",
+   "activity": 18,
+   "proposers": 3,
+   "approved": 17
   },
   {
    "id": "near-ig.sputnik-dao.near",
@@ -3177,20 +3185,20 @@
    "approved": 12
   },
   {
-   "id": "haven.sputnik-dao.near",
-   "birth": "2022-03-29",
-   "last": "2022-07-04",
-   "activity": 65,
-   "proposers": 3,
-   "approved": 37
-  },
-  {
    "id": "meritocracy.sputnik-dao.near",
    "birth": "2023-09-25",
    "last": "2023-09-26",
    "activity": 3,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "haven.sputnik-dao.near",
+   "birth": "2022-03-29",
+   "last": "2022-07-04",
+   "activity": 65,
+   "proposers": 3,
+   "approved": 37
   },
   {
    "id": "deitydao.sputnik-dao.near",
@@ -3225,6 +3233,14 @@
    "approved": 2
   },
   {
+   "id": "the-auction.sputnik-dao.near",
+   "birth": "2022-04-01",
+   "last": "2022-10-17",
+   "activity": 186,
+   "proposers": 98,
+   "approved": 114
+  },
+  {
    "id": "reggae-is-bigga-than-music.sputnik-dao.near",
    "birth": "2022-04-03",
    "last": "2022-05-21",
@@ -3239,14 +3255,6 @@
    "activity": 2,
    "proposers": 1,
    "approved": 2
-  },
-  {
-   "id": "the-auction.sputnik-dao.near",
-   "birth": "2022-04-01",
-   "last": "2022-10-17",
-   "activity": 186,
-   "proposers": 98,
-   "approved": 114
   },
   {
    "id": "grandeur.sputnik-dao.near",
@@ -3289,20 +3297,20 @@
    "approved": 19
   },
   {
+   "id": "55sp.sputnik-dao.near",
+   "birth": "2022-04-06",
+   "last": "2023-08-10",
+   "activity": 164,
+   "proposers": 45,
+   "approved": 136
+  },
+  {
    "id": "sacred-waters.sputnik-dao.near",
    "birth": "2022-04-06",
    "last": "2022-09-09",
    "activity": 28,
    "proposers": 3,
    "approved": 26
-  },
-  {
-   "id": "release-3-0-5.sputnik-dao.near",
-   "birth": "2022-04-06",
-   "last": "2022-05-23",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 4
   },
   {
    "id": "arc.sputnik-dao.near",
@@ -3313,6 +3321,14 @@
    "approved": 19
   },
   {
+   "id": "release-3-0-5.sputnik-dao.near",
+   "birth": "2022-04-06",
+   "last": "2022-05-23",
+   "activity": 5,
+   "proposers": 2,
+   "approved": 4
+  },
+  {
    "id": "founders-to-founders.sputnik-dao.near",
    "birth": "2022-04-06",
    "last": "2022-04-06",
@@ -3321,12 +3337,12 @@
    "approved": 1
   },
   {
-   "id": "55sp.sputnik-dao.near",
+   "id": "korii-dao.sputnik-dao.near",
    "birth": "2022-04-06",
-   "last": "2023-08-10",
-   "activity": 164,
-   "proposers": 45,
-   "approved": 136
+   "last": "2022-05-18",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "lens.sputnik-dao.near",
@@ -3343,14 +3359,6 @@
    "activity": 64,
    "proposers": 12,
    "approved": 53
-  },
-  {
-   "id": "korii-dao.sputnik-dao.near",
-   "birth": "2022-04-06",
-   "last": "2022-05-18",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
   },
   {
    "id": "4myfutureapp.sputnik-dao.near",
@@ -3393,28 +3401,20 @@
    "approved": 287
   },
   {
-   "id": "zendao.sputnik-dao.near",
-   "birth": "2022-04-10",
-   "last": "2022-04-10",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
-   "id": "wagner-hermanos.sputnik-dao.near",
-   "birth": "2022-04-09",
-   "last": "2023-08-01",
-   "activity": 20,
-   "proposers": 1,
-   "approved": 18
-  },
-  {
    "id": "fundjinn.sputnik-dao.near",
    "birth": "2022-05-03",
    "last": "2022-06-10",
    "activity": 7,
    "proposers": 3,
    "approved": 6
+  },
+  {
+   "id": "alienbearcrew.sputnik-dao.near",
+   "birth": "2022-05-05",
+   "last": "2023-01-14",
+   "activity": 12,
+   "proposers": 1,
+   "approved": 12
   },
   {
    "id": "near-p2p.sputnik-dao.near",
@@ -3425,12 +3425,20 @@
    "approved": 34
   },
   {
-   "id": "alienbearcrew.sputnik-dao.near",
-   "birth": "2022-05-05",
-   "last": "2023-01-14",
-   "activity": 12,
+   "id": "wagner-hermanos.sputnik-dao.near",
+   "birth": "2022-04-09",
+   "last": "2023-08-01",
+   "activity": 20,
    "proposers": 1,
-   "approved": 12
+   "approved": 18
+  },
+  {
+   "id": "zendao.sputnik-dao.near",
+   "birth": "2022-04-10",
+   "last": "2022-04-10",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "developer-docs-translation.sputnik-dao.near",
@@ -3505,14 +3513,6 @@
    "approved": 1
   },
   {
-   "id": "nearprotocolkoreadao.sputnik-dao.near",
-   "birth": "2022-04-25",
-   "last": "2023-03-29",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "9ines.sputnik-dao.near",
    "birth": "2022-04-22",
    "last": "2023-04-16",
@@ -3527,6 +3527,14 @@
    "activity": 25,
    "proposers": 3,
    "approved": 18
+  },
+  {
+   "id": "nearprotocolkoreadao.sputnik-dao.near",
+   "birth": "2022-04-25",
+   "last": "2023-03-29",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "nearnut.sputnik-dao.near",
@@ -3553,14 +3561,6 @@
    "approved": 10
   },
   {
-   "id": "release-3-0-6.sputnik-dao.near",
-   "birth": "2022-05-23",
-   "last": "2022-05-23",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "rekt.sputnik-dao.near",
    "birth": "2022-04-15",
    "last": "2022-12-10",
@@ -3569,12 +3569,12 @@
    "approved": 32
   },
   {
-   "id": "deip-creator-economy-accelerator-grants.sputnik-dao.near",
-   "birth": "2022-04-18",
-   "last": "2022-04-18",
-   "activity": 4,
+   "id": "release-3-0-6.sputnik-dao.near",
+   "birth": "2022-05-23",
+   "last": "2022-05-23",
+   "activity": 1,
    "proposers": 1,
-   "approved": 2
+   "approved": 1
   },
   {
    "id": "playfulenvironments.sputnik-dao.near",
@@ -3582,6 +3582,14 @@
    "last": "2022-06-01",
    "activity": 5,
    "proposers": 3,
+   "approved": 2
+  },
+  {
+   "id": "deip-creator-economy-accelerator-grants.sputnik-dao.near",
+   "birth": "2022-04-18",
+   "last": "2022-04-18",
+   "activity": 4,
+   "proposers": 1,
    "approved": 2
   },
   {
@@ -3601,20 +3609,20 @@
    "approved": 7
   },
   {
-   "id": "revolution-dao.sputnik-dao.near",
-   "birth": "2022-05-24",
-   "last": "2023-04-18",
-   "activity": 11,
-   "proposers": 3,
-   "approved": 6
-  },
-  {
    "id": "reggaedaoout.sputnik-dao.near",
    "birth": "2022-04-19",
    "last": "2024-03-26",
    "activity": 172,
    "proposers": 17,
    "approved": 96
+  },
+  {
+   "id": "revolution-dao.sputnik-dao.near",
+   "birth": "2022-05-24",
+   "last": "2023-04-18",
+   "activity": 11,
+   "proposers": 3,
+   "approved": 6
   },
   {
    "id": "nearhubcomics.sputnik-dao.near",
@@ -3633,14 +3641,6 @@
    "approved": 14
   },
   {
-   "id": "ready-layer-one.sputnik-dao.near",
-   "birth": "2022-07-06",
-   "last": "2022-07-06",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "goldenblue.sputnik-dao.near",
    "birth": "2022-04-20",
    "last": "2022-07-20",
@@ -3649,12 +3649,28 @@
    "approved": 29
   },
   {
+   "id": "ready-layer-one.sputnik-dao.near",
+   "birth": "2022-07-06",
+   "last": "2022-07-06",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "launchpad.sputnik-dao.near",
    "birth": "2022-04-21",
    "last": "2022-04-21",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "svara.sputnik-dao.near",
+   "birth": "2022-04-22",
+   "last": "2024-06-19",
+   "activity": 324,
+   "proposers": 6,
+   "approved": 254
   },
   {
    "id": "decentralbank.sputnik-dao.near",
@@ -3671,14 +3687,6 @@
    "activity": 3,
    "proposers": 1,
    "approved": 3
-  },
-  {
-   "id": "svara.sputnik-dao.near",
-   "birth": "2022-04-22",
-   "last": "2024-06-19",
-   "activity": 324,
-   "proposers": 6,
-   "approved": 254
   },
   {
    "id": "rebel-wise.sputnik-dao.near",
@@ -3737,14 +3745,6 @@
    "approved": 6
   },
   {
-   "id": "sporeverse.sputnik-dao.near",
-   "birth": "2022-04-27",
-   "last": "2022-05-13",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 2
-  },
-  {
    "id": "wotaverse.sputnik-dao.near",
    "birth": "2022-08-09",
    "last": "2024-06-12",
@@ -3761,12 +3761,28 @@
    "approved": 2
   },
   {
+   "id": "sporeverse.sputnik-dao.near",
+   "birth": "2022-04-27",
+   "last": "2022-05-13",
+   "activity": 4,
+   "proposers": 2,
+   "approved": 2
+  },
+  {
    "id": "owc.sputnik-dao.near",
    "birth": "2022-04-27",
    "last": "2022-04-27",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "kapusta.sputnik-dao.near",
+   "birth": "2022-04-28",
+   "last": "2022-04-28",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "criaturaberi.sputnik-dao.near",
@@ -3785,12 +3801,12 @@
    "approved": 15
   },
   {
-   "id": "kapusta.sputnik-dao.near",
-   "birth": "2022-04-28",
-   "last": "2022-04-28",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
+   "id": "lightency.sputnik-dao.near",
+   "birth": "2022-06-14",
+   "last": "2022-06-14",
+   "activity": 2,
+   "proposers": 2,
+   "approved": 2
   },
   {
    "id": "loto.sputnik-dao.near",
@@ -3801,17 +3817,17 @@
    "approved": 3
   },
   {
-   "id": "lightency.sputnik-dao.near",
-   "birth": "2022-06-14",
-   "last": "2022-06-14",
-   "activity": 2,
-   "proposers": 2,
-   "approved": 2
-  },
-  {
    "id": "ancestralalchemyacademy.sputnik-dao.near",
    "birth": "2022-04-30",
    "last": "2022-04-30",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "near-zoo.sputnik-dao.near",
+   "birth": "2022-05-03",
+   "last": "2022-05-03",
    "activity": 1,
    "proposers": 1,
    "approved": 1
@@ -3825,12 +3841,12 @@
    "approved": 9
   },
   {
-   "id": "near-zoo.sputnik-dao.near",
+   "id": "fanstroke-dao.sputnik-dao.near",
    "birth": "2022-05-03",
-   "last": "2022-05-03",
-   "activity": 1,
+   "last": "2023-06-29",
+   "activity": 7,
    "proposers": 1,
-   "approved": 1
+   "approved": 6
   },
   {
    "id": "3xr.sputnik-dao.near",
@@ -3841,12 +3857,12 @@
    "approved": 133
   },
   {
-   "id": "fanstroke-dao.sputnik-dao.near",
-   "birth": "2022-05-03",
-   "last": "2023-06-29",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 6
+   "id": "doidoi.sputnik-dao.near",
+   "birth": "2022-05-15",
+   "last": "2022-11-05",
+   "activity": 33,
+   "proposers": 4,
+   "approved": 30
   },
   {
    "id": "underhill-studio.sputnik-dao.near",
@@ -3855,14 +3871,6 @@
    "activity": 3,
    "proposers": 1,
    "approved": 1
-  },
-  {
-   "id": "doidoi.sputnik-dao.near",
-   "birth": "2022-05-15",
-   "last": "2022-11-05",
-   "activity": 33,
-   "proposers": 4,
-   "approved": 30
   },
   {
    "id": "nearxart.sputnik-dao.near",
@@ -3913,14 +3921,6 @@
    "approved": 0
   },
   {
-   "id": "test-version-update.sputnik-dao.near",
-   "birth": "2022-06-08",
-   "last": "2022-06-08",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "pets.sputnik-dao.near",
    "birth": "2022-05-16",
    "last": "2023-02-28",
@@ -3929,12 +3929,12 @@
    "approved": 23
   },
   {
-   "id": "limoeiro-studio-dao.sputnik-dao.near",
-   "birth": "2022-05-18",
-   "last": "2023-02-08",
-   "activity": 24,
+   "id": "test-version-update.sputnik-dao.near",
+   "birth": "2022-06-08",
+   "last": "2022-06-08",
+   "activity": 1,
    "proposers": 1,
-   "approved": 11
+   "approved": 0
   },
   {
    "id": "paras.sputnik-dao.near",
@@ -3945,20 +3945,20 @@
    "approved": 30
   },
   {
+   "id": "limoeiro-studio-dao.sputnik-dao.near",
+   "birth": "2022-05-18",
+   "last": "2023-02-08",
+   "activity": 24,
+   "proposers": 1,
+   "approved": 11
+  },
+  {
    "id": "umbra-industries.sputnik-dao.near",
    "birth": "2022-05-12",
    "last": "2022-05-18",
    "activity": 11,
    "proposers": 1,
    "approved": 9
-  },
-  {
-   "id": "spirityut.sputnik-dao.near",
-   "birth": "2022-06-10",
-   "last": "2024-10-25",
-   "activity": 104,
-   "proposers": 20,
-   "approved": 68
   },
   {
    "id": "9jamusicaldao.sputnik-dao.near",
@@ -3969,12 +3969,12 @@
    "approved": 3
   },
   {
-   "id": "thespians.sputnik-dao.near",
-   "birth": "2022-05-21",
-   "last": "2024-08-07",
-   "activity": 110,
-   "proposers": 42,
-   "approved": 93
+   "id": "spirityut.sputnik-dao.near",
+   "birth": "2022-06-10",
+   "last": "2024-10-25",
+   "activity": 104,
+   "proposers": 20,
+   "approved": 68
   },
   {
    "id": "upgrade-v3-test.sputnik-dao.near",
@@ -3983,6 +3983,14 @@
    "activity": 4,
    "proposers": 2,
    "approved": 4
+  },
+  {
+   "id": "thespians.sputnik-dao.near",
+   "birth": "2022-05-21",
+   "last": "2024-08-07",
+   "activity": 110,
+   "proposers": 42,
+   "approved": 93
   },
   {
    "id": "stable-rug.sputnik-dao.near",
@@ -4001,20 +4009,20 @@
    "approved": 0
   },
   {
-   "id": "free-horses.sputnik-dao.near",
-   "birth": "2022-05-23",
-   "last": "2023-03-07",
-   "activity": 85,
-   "proposers": 20,
-   "approved": 72
-  },
-  {
    "id": "creative-motion-dao.sputnik-dao.near",
    "birth": "2022-05-31",
    "last": "2022-12-04",
    "activity": 15,
    "proposers": 3,
    "approved": 9
+  },
+  {
+   "id": "free-horses.sputnik-dao.near",
+   "birth": "2022-05-23",
+   "last": "2023-03-07",
+   "activity": 85,
+   "proposers": 20,
+   "approved": 72
   },
   {
    "id": "daollywood.sputnik-dao.near",
@@ -4033,20 +4041,20 @@
    "approved": 3
   },
   {
-   "id": "bsdao.sputnik-dao.near",
-   "birth": "2022-05-19",
-   "last": "2022-06-28",
-   "activity": 11,
-   "proposers": 3,
-   "approved": 3
-  },
-  {
    "id": "nearboard.sputnik-dao.near",
    "birth": "2022-05-19",
    "last": "2022-05-19",
    "activity": 1,
    "proposers": 1,
    "approved": 0
+  },
+  {
+   "id": "bsdao.sputnik-dao.near",
+   "birth": "2022-05-19",
+   "last": "2022-06-28",
+   "activity": 11,
+   "proposers": 3,
+   "approved": 3
   },
   {
    "id": "lpdao.sputnik-dao.near",
@@ -4073,12 +4081,12 @@
    "approved": 2
   },
   {
-   "id": "block-imperium-games.sputnik-dao.near",
-   "birth": "2022-06-04",
-   "last": "2022-06-04",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
+   "id": "filmesdeinfiltracao.sputnik-dao.near",
+   "birth": "2022-05-21",
+   "last": "2023-12-07",
+   "activity": 49,
+   "proposers": 8,
+   "approved": 43
   },
   {
    "id": "atocha-game-guild.sputnik-dao.near",
@@ -4097,12 +4105,12 @@
    "approved": 7
   },
   {
-   "id": "filmesdeinfiltracao.sputnik-dao.near",
-   "birth": "2022-05-21",
-   "last": "2023-12-07",
-   "activity": 49,
-   "proposers": 8,
-   "approved": 43
+   "id": "block-imperium-games.sputnik-dao.near",
+   "birth": "2022-06-04",
+   "last": "2022-06-04",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "mint.sputnik-dao.near",
@@ -4161,20 +4169,20 @@
    "approved": 2
   },
   {
-   "id": "youngfresh.sputnik-dao.near",
-   "birth": "2022-06-05",
-   "last": "2024-05-18",
-   "activity": 347,
-   "proposers": 65,
-   "approved": 264
-  },
-  {
    "id": "nearhacks.sputnik-dao.near",
    "birth": "2022-08-17",
    "last": "2022-11-21",
    "activity": 3,
    "proposers": 2,
    "approved": 2
+  },
+  {
+   "id": "youngfresh.sputnik-dao.near",
+   "birth": "2022-06-05",
+   "last": "2024-05-18",
+   "activity": 347,
+   "proposers": 65,
+   "approved": 264
   },
   {
    "id": "hacks.sputnik-dao.near",
@@ -4201,14 +4209,6 @@
    "approved": 5
   },
   {
-   "id": "shardeez.sputnik-dao.near",
-   "birth": "2022-06-09",
-   "last": "2022-06-09",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "neosoul-dao.sputnik-dao.near",
    "birth": "2022-06-05",
    "last": "2023-02-08",
@@ -4225,6 +4225,14 @@
    "approved": 1
   },
   {
+   "id": "shardeez.sputnik-dao.near",
+   "birth": "2022-06-09",
+   "last": "2022-06-09",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "defioursdao.sputnik-dao.near",
    "birth": "2022-06-04",
    "last": "2022-08-24",
@@ -4233,20 +4241,20 @@
    "approved": 2
   },
   {
-   "id": "nearocean.sputnik-dao.near",
-   "birth": "2022-06-04",
-   "last": "2023-08-22",
-   "activity": 289,
-   "proposers": 2,
-   "approved": 263
-  },
-  {
    "id": "ajodao.sputnik-dao.near",
    "birth": "2022-06-03",
    "last": "2024-07-28",
    "activity": 28,
    "proposers": 4,
    "approved": 15
+  },
+  {
+   "id": "nearocean.sputnik-dao.near",
+   "birth": "2022-06-04",
+   "last": "2023-08-22",
+   "activity": 289,
+   "proposers": 2,
+   "approved": 263
   },
   {
    "id": "cafethic.sputnik-dao.near",
@@ -4281,14 +4289,6 @@
    "approved": 1
   },
   {
-   "id": "nothin-but-hits.sputnik-dao.near",
-   "birth": "2022-08-25",
-   "last": "2022-09-07",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "nothin-but-hits-media.sputnik-dao.near",
    "birth": "2022-08-25",
    "last": "2022-09-07",
@@ -4305,12 +4305,12 @@
    "approved": 22
   },
   {
-   "id": "captalguild.sputnik-dao.near",
-   "birth": "2022-06-07",
-   "last": "2023-03-18",
-   "activity": 38,
-   "proposers": 6,
-   "approved": 30
+   "id": "nothin-but-hits.sputnik-dao.near",
+   "birth": "2022-08-25",
+   "last": "2022-09-07",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "edu-creatives.sputnik-dao.near",
@@ -4319,6 +4319,14 @@
    "activity": 4,
    "proposers": 2,
    "approved": 0
+  },
+  {
+   "id": "captalguild.sputnik-dao.near",
+   "birth": "2022-06-07",
+   "last": "2023-03-18",
+   "activity": 38,
+   "proposers": 6,
+   "approved": 30
   },
   {
    "id": "jazzdao.sputnik-dao.near",
@@ -4337,20 +4345,20 @@
    "approved": 15
   },
   {
-   "id": "mvc.sputnik-dao.near",
-   "birth": "2022-06-10",
-   "last": "2023-12-20",
-   "activity": 30,
-   "proposers": 3,
-   "approved": 17
-  },
-  {
    "id": "d-layer.sputnik-dao.near",
    "birth": "2022-06-08",
    "last": "2023-03-15",
    "activity": 32,
    "proposers": 5,
    "approved": 29
+  },
+  {
+   "id": "mvc.sputnik-dao.near",
+   "birth": "2022-06-10",
+   "last": "2023-12-20",
+   "activity": 30,
+   "proposers": 3,
+   "approved": 17
   },
   {
    "id": "test-multicall.sputnik-dao.near",
@@ -4401,6 +4409,14 @@
    "approved": 5
   },
   {
+   "id": "notifi.sputnik-dao.near",
+   "birth": "2022-06-17",
+   "last": "2022-06-17",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "cfc-vn-atists-dao.sputnik-dao.near",
    "birth": "2022-06-15",
    "last": "2022-06-22",
@@ -4417,14 +4433,6 @@
    "approved": 1
   },
   {
-   "id": "notifi.sputnik-dao.near",
-   "birth": "2022-06-17",
-   "last": "2022-06-17",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "ctrl.sputnik-dao.near",
    "birth": "2022-06-17",
    "last": "2022-07-06",
@@ -4433,18 +4441,18 @@
    "approved": 4
   },
   {
-   "id": "paras-plus.sputnik-dao.near",
-   "birth": "2023-02-13",
-   "last": "2023-02-13",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "euroc.sputnik-dao.near",
    "birth": "2022-06-19",
    "last": "2022-06-19",
    "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "paras-plus.sputnik-dao.near",
+   "birth": "2023-02-13",
+   "last": "2023-02-13",
+   "activity": 2,
    "proposers": 1,
    "approved": 0
   },
@@ -4465,6 +4473,14 @@
    "approved": 0
   },
   {
+   "id": "black-history-dao-committee.sputnik-dao.near",
+   "birth": "2022-06-24",
+   "last": "2023-01-18",
+   "activity": 47,
+   "proposers": 5,
+   "approved": 31
+  },
+  {
    "id": "hypedao.sputnik-dao.near",
    "birth": "2022-06-27",
    "last": "2024-06-15",
@@ -4473,12 +4489,12 @@
    "approved": 81
   },
   {
-   "id": "black-history-dao-committee.sputnik-dao.near",
-   "birth": "2022-06-24",
-   "last": "2023-01-18",
-   "activity": 47,
-   "proposers": 5,
-   "approved": 31
+   "id": "blu-fund.sputnik-dao.near",
+   "birth": "2022-06-26",
+   "last": "2022-08-25",
+   "activity": 14,
+   "proposers": 3,
+   "approved": 7
   },
   {
    "id": "myriad-user-dao.sputnik-dao.near",
@@ -4497,22 +4513,6 @@
    "approved": 23
   },
   {
-   "id": "blu-fund.sputnik-dao.near",
-   "birth": "2022-06-26",
-   "last": "2022-08-25",
-   "activity": 14,
-   "proposers": 3,
-   "approved": 7
-  },
-  {
-   "id": "test-bharath.sputnik-dao.near",
-   "birth": "2022-06-29",
-   "last": "2022-07-06",
-   "activity": 2,
-   "proposers": 2,
-   "approved": 0
-  },
-  {
    "id": "test-bharath-again.sputnik-dao.near",
    "birth": "2022-07-05",
    "last": "2023-08-31",
@@ -4527,6 +4527,14 @@
    "activity": 6,
    "proposers": 3,
    "approved": 5
+  },
+  {
+   "id": "test-bharath.sputnik-dao.near",
+   "birth": "2022-06-29",
+   "last": "2022-07-06",
+   "activity": 2,
+   "proposers": 2,
+   "approved": 0
   },
   {
    "id": "hamster-village.sputnik-dao.near",
@@ -4553,28 +4561,12 @@
    "approved": 7
   },
   {
-   "id": "creatives-dao.sputnik-dao.near",
-   "birth": "2022-07-02",
-   "last": "2023-02-03",
-   "activity": 41,
-   "proposers": 28,
-   "approved": 7
-  },
-  {
    "id": "zon-verse-plus.sputnik-dao.near",
    "birth": "2022-07-22",
    "last": "2022-12-12",
    "activity": 21,
    "proposers": 4,
    "approved": 18
-  },
-  {
-   "id": "molehill.sputnik-dao.near",
-   "birth": "2022-07-03",
-   "last": "2023-03-01",
-   "activity": 13,
-   "proposers": 3,
-   "approved": 13
   },
   {
    "id": "betterblockchain.sputnik-dao.near",
@@ -4585,6 +4577,22 @@
    "approved": 1
   },
   {
+   "id": "molehill.sputnik-dao.near",
+   "birth": "2022-07-03",
+   "last": "2023-03-01",
+   "activity": 13,
+   "proposers": 3,
+   "approved": 13
+  },
+  {
+   "id": "creatives-dao.sputnik-dao.near",
+   "birth": "2022-07-02",
+   "last": "2023-02-03",
+   "activity": 41,
+   "proposers": 28,
+   "approved": 7
+  },
+  {
    "id": "hempdao.sputnik-dao.near",
    "birth": "2022-07-05",
    "last": "2022-09-08",
@@ -4593,20 +4601,20 @@
    "approved": 3
   },
   {
-   "id": "nearstyleandmerch.sputnik-dao.near",
-   "birth": "2022-09-15",
-   "last": "2023-04-18",
-   "activity": 20,
-   "proposers": 7,
-   "approved": 17
-  },
-  {
    "id": "the-auction-plus.sputnik-dao.near",
    "birth": "2022-08-25",
    "last": "2023-06-29",
    "activity": 111,
    "proposers": 68,
    "approved": 76
+  },
+  {
+   "id": "nearstyleandmerch.sputnik-dao.near",
+   "birth": "2022-09-15",
+   "last": "2023-04-18",
+   "activity": 20,
+   "proposers": 7,
+   "approved": 17
   },
   {
    "id": "team-testing.sputnik-dao.near",
@@ -4625,14 +4633,6 @@
    "approved": 45
   },
   {
-   "id": "kikimora.sputnik-dao.near",
-   "birth": "2022-11-05",
-   "last": "2022-11-05",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "everything.sputnik-dao.near",
    "birth": "2025-08-08",
    "last": "2025-08-09",
@@ -4641,12 +4641,12 @@
    "approved": 2
   },
   {
-   "id": "charm3d.sputnik-dao.near",
-   "birth": "2022-07-11",
-   "last": "2022-07-15",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 1
+   "id": "kikimora.sputnik-dao.near",
+   "birth": "2022-11-05",
+   "last": "2022-11-05",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "procd.sputnik-dao.near",
@@ -4657,12 +4657,12 @@
    "approved": 49
   },
   {
-   "id": "5evo-arts.sputnik-dao.near",
-   "birth": "2022-07-21",
-   "last": "2022-11-09",
-   "activity": 20,
-   "proposers": 3,
-   "approved": 19
+   "id": "charm3d.sputnik-dao.near",
+   "birth": "2022-07-11",
+   "last": "2022-07-15",
+   "activity": 5,
+   "proposers": 2,
+   "approved": 1
   },
   {
    "id": "marmaj-research.sputnik-dao.near",
@@ -4673,6 +4673,30 @@
    "approved": 280
   },
   {
+   "id": "5evo-arts.sputnik-dao.near",
+   "birth": "2022-07-21",
+   "last": "2022-11-09",
+   "activity": 20,
+   "proposers": 3,
+   "approved": 19
+  },
+  {
+   "id": "web3thamizhadao.sputnik-dao.near",
+   "birth": "2022-07-15",
+   "last": "2023-03-03",
+   "activity": 19,
+   "proposers": 10,
+   "approved": 15
+  },
+  {
+   "id": "near-nigeria-plus.sputnik-dao.near",
+   "birth": "2022-07-16",
+   "last": "2023-07-06",
+   "activity": 41,
+   "proposers": 6,
+   "approved": 37
+  },
+  {
    "id": "kedos.sputnik-dao.near",
    "birth": "2022-07-18",
    "last": "2022-11-17",
@@ -4681,19 +4705,19 @@
    "approved": 16
   },
   {
-   "id": "women-in-web3-changemakers-2022.sputnik-dao.near",
-   "birth": "2022-08-08",
-   "last": "2022-08-23",
-   "activity": 28,
-   "proposers": 2,
-   "approved": 4
-  },
-  {
    "id": "wyosky-dao.sputnik-dao.near",
    "birth": "2022-07-19",
    "last": "2022-10-01",
    "activity": 6,
    "proposers": 1,
+   "approved": 4
+  },
+  {
+   "id": "women-in-web3-changemakers-2022.sputnik-dao.near",
+   "birth": "2022-08-08",
+   "last": "2022-08-23",
+   "activity": 28,
+   "proposers": 2,
    "approved": 4
   },
   {
@@ -4705,6 +4729,14 @@
    "approved": 129
   },
   {
+   "id": "cura-v3.sputnik-dao.near",
+   "birth": "2022-07-26",
+   "last": "2026-06-30",
+   "activity": 3,
+   "proposers": 2,
+   "approved": 0
+  },
+  {
    "id": "tulum-vegan-dao.sputnik-dao.near",
    "birth": "2022-08-30",
    "last": "2022-09-01",
@@ -4713,20 +4745,28 @@
    "approved": 3
   },
   {
-   "id": "web3thamizhadao.sputnik-dao.near",
-   "birth": "2022-07-15",
-   "last": "2023-03-03",
-   "activity": 19,
-   "proposers": 10,
-   "approved": 15
+   "id": "iimg.sputnik-dao.near",
+   "birth": "2022-07-29",
+   "last": "2023-07-28",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
-   "id": "cura-v3.sputnik-dao.near",
-   "birth": "2022-07-26",
-   "last": "2026-06-30",
-   "activity": 3,
-   "proposers": 2,
-   "approved": 0
+   "id": "burrito-battle.sputnik-dao.near",
+   "birth": "2022-08-03",
+   "last": "2023-03-16",
+   "activity": 163,
+   "proposers": 8,
+   "approved": 133
+  },
+  {
+   "id": "fungible-strategy.sputnik-dao.near",
+   "birth": "2022-07-29",
+   "last": "2024-03-04",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "digitalfashion.sputnik-dao.near",
@@ -4745,20 +4785,28 @@
    "approved": 57
   },
   {
-   "id": "brains-dao.sputnik-dao.near",
-   "birth": "2022-08-08",
-   "last": "2022-11-04",
-   "activity": 7,
-   "proposers": 3,
-   "approved": 1
-  },
-  {
    "id": "code-black.sputnik-dao.near",
    "birth": "2022-08-04",
    "last": "2024-02-14",
    "activity": 18,
    "proposers": 6,
    "approved": 13
+  },
+  {
+   "id": "aurora-india.sputnik-dao.near",
+   "birth": "2022-08-02",
+   "last": "2022-08-02",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "brains-dao.sputnik-dao.near",
+   "birth": "2022-08-08",
+   "last": "2022-11-04",
+   "activity": 7,
+   "proposers": 3,
+   "approved": 1
   },
   {
    "id": "perennis.sputnik-dao.near",
@@ -4793,14 +4841,6 @@
    "approved": 5
   },
   {
-   "id": "blockchain4humanity.sputnik-dao.near",
-   "birth": "2022-08-09",
-   "last": "2022-08-16",
-   "activity": 5,
-   "proposers": 1,
-   "approved": 5
-  },
-  {
    "id": "burlesque.sputnik-dao.near",
    "birth": "2022-08-09",
    "last": "2023-09-03",
@@ -4809,12 +4849,44 @@
    "approved": 87
   },
   {
+   "id": "uniqueonenetwork.sputnik-dao.near",
+   "birth": "2022-09-01",
+   "last": "2022-09-21",
+   "activity": 10,
+   "proposers": 1,
+   "approved": 8
+  },
+  {
+   "id": "onedao1.sputnik-dao.near",
+   "birth": "2022-08-03",
+   "last": "2022-08-03",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "blockchain4humanity.sputnik-dao.near",
+   "birth": "2022-08-09",
+   "last": "2022-08-16",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 5
+  },
+  {
    "id": "stader-treasury.sputnik-dao.near",
    "birth": "2023-08-31",
    "last": "2023-08-31",
    "activity": 2,
    "proposers": 1,
    "approved": 0
+  },
+  {
+   "id": "testing-magic-plus.sputnik-dao.near",
+   "birth": "2022-09-15",
+   "last": "2022-11-22",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "planet-lukukul.sputnik-dao.near",
@@ -4865,14 +4937,6 @@
    "approved": 3
   },
   {
-   "id": "ample-metaverse-genesis.sputnik-dao.near",
-   "birth": "2022-08-23",
-   "last": "2022-09-06",
-   "activity": 3,
-   "proposers": 2,
-   "approved": 1
-  },
-  {
    "id": "ants.sputnik-dao.near",
    "birth": "2022-08-24",
    "last": "2022-08-24",
@@ -4887,6 +4951,14 @@
    "activity": 69,
    "proposers": 14,
    "approved": 63
+  },
+  {
+   "id": "ample-metaverse-genesis.sputnik-dao.near",
+   "birth": "2022-08-23",
+   "last": "2022-09-06",
+   "activity": 3,
+   "proposers": 2,
+   "approved": 1
   },
   {
    "id": "menai-art.sputnik-dao.near",
@@ -4929,14 +5001,6 @@
    "approved": 44
   },
   {
-   "id": "good-gaming-commission.sputnik-dao.near",
-   "birth": "2022-09-02",
-   "last": "2022-09-29",
-   "activity": 9,
-   "proposers": 2,
-   "approved": 9
-  },
-  {
    "id": "mooncake.sputnik-dao.near",
    "birth": "2022-08-28",
    "last": "2022-08-28",
@@ -4945,12 +5009,12 @@
    "approved": 1
   },
   {
-   "id": "open-web-academy.sputnik-dao.near",
-   "birth": "2022-08-31",
-   "last": "2026-11-30",
-   "activity": 823,
-   "proposers": 56,
-   "approved": 693
+   "id": "good-gaming-commission.sputnik-dao.near",
+   "birth": "2022-09-02",
+   "last": "2022-09-29",
+   "activity": 9,
+   "proposers": 2,
+   "approved": 9
   },
   {
    "id": "superfungible.sputnik-dao.near",
@@ -4961,6 +5025,14 @@
    "approved": 6
   },
   {
+   "id": "open-web-academy.sputnik-dao.near",
+   "birth": "2022-08-31",
+   "last": "2026-11-30",
+   "activity": 823,
+   "proposers": 56,
+   "approved": 693
+  },
+  {
    "id": "shelter-dao.sputnik-dao.near",
    "birth": "2022-09-02",
    "last": "2022-09-02",
@@ -4969,20 +5041,20 @@
    "approved": 2
   },
   {
-   "id": "gospel-dao.sputnik-dao.near",
-   "birth": "2022-09-04",
-   "last": "2022-11-11",
-   "activity": 5,
-   "proposers": 1,
-   "approved": 5
-  },
-  {
    "id": "artedao.sputnik-dao.near",
    "birth": "2022-12-24",
    "last": "2022-12-24",
    "activity": 2,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "gospel-dao.sputnik-dao.near",
+   "birth": "2022-09-04",
+   "last": "2022-11-11",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 5
   },
   {
    "id": "ecolizards.sputnik-dao.near",
@@ -5001,20 +5073,20 @@
    "approved": 183
   },
   {
-   "id": "la-zona-tres.sputnik-dao.near",
-   "birth": "2022-09-06",
-   "last": "2023-03-16",
-   "activity": 25,
-   "proposers": 7,
-   "approved": 16
-  },
-  {
    "id": "metarchitect.sputnik-dao.near",
    "birth": "2022-09-07",
    "last": "2022-12-05",
    "activity": 12,
    "proposers": 2,
    "approved": 10
+  },
+  {
+   "id": "la-zona-tres.sputnik-dao.near",
+   "birth": "2022-09-06",
+   "last": "2023-03-16",
+   "activity": 25,
+   "proposers": 7,
+   "approved": 16
   },
   {
    "id": "realbirds.sputnik-dao.near",
@@ -5081,20 +5153,20 @@
    "approved": 1
   },
   {
-   "id": "createdbychaos.sputnik-dao.near",
-   "birth": "2023-03-03",
-   "last": "2023-04-01",
-   "activity": 11,
-   "proposers": 3,
-   "approved": 10
-  },
-  {
    "id": "nearwoman.sputnik-dao.near",
    "birth": "2022-10-05",
    "last": "2023-05-06",
    "activity": 42,
    "proposers": 7,
    "approved": 30
+  },
+  {
+   "id": "createdbychaos.sputnik-dao.near",
+   "birth": "2023-03-03",
+   "last": "2023-04-01",
+   "activity": 11,
+   "proposers": 3,
+   "approved": 10
   },
   {
    "id": "literature.sputnik-dao.near",
@@ -5129,20 +5201,20 @@
    "approved": 2
   },
   {
-   "id": "lunafuzz.sputnik-dao.near",
-   "birth": "2022-09-26",
-   "last": "2022-09-26",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "cross-ubi-dao.sputnik-dao.near",
    "birth": "2022-12-07",
    "last": "2023-02-09",
    "activity": 12,
    "proposers": 6,
    "approved": 6
+  },
+  {
+   "id": "lunafuzz.sputnik-dao.near",
+   "birth": "2022-09-26",
+   "last": "2022-09-26",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "marmajchan.sputnik-dao.near",
@@ -5169,6 +5241,14 @@
    "approved": 30
   },
   {
+   "id": "kkd-gamifi.sputnik-dao.near",
+   "birth": "2022-10-03",
+   "last": "2022-12-12",
+   "activity": 13,
+   "proposers": 2,
+   "approved": 12
+  },
+  {
    "id": "mightydao.sputnik-dao.near",
    "birth": "2022-09-29",
    "last": "2022-09-29",
@@ -5185,14 +5265,6 @@
    "approved": 0
   },
   {
-   "id": "scalenovelty.sputnik-dao.near",
-   "birth": "2022-09-29",
-   "last": "2022-09-30",
-   "activity": 3,
-   "proposers": 2,
-   "approved": 3
-  },
-  {
    "id": "burrow-community.sputnik-dao.near",
    "birth": "2022-10-27",
    "last": "2024-11-05",
@@ -5201,20 +5273,12 @@
    "approved": 195
   },
   {
-   "id": "kkd-gamifi.sputnik-dao.near",
-   "birth": "2022-10-03",
-   "last": "2022-12-12",
-   "activity": 13,
+   "id": "scalenovelty.sputnik-dao.near",
+   "birth": "2022-09-29",
+   "last": "2022-09-30",
+   "activity": 3,
    "proposers": 2,
-   "approved": 12
-  },
-  {
-   "id": "test-dao-3-0-9.sputnik-dao.near",
-   "birth": "2022-10-03",
-   "last": "2022-12-08",
-   "activity": 14,
-   "proposers": 1,
-   "approved": 7
+   "approved": 3
   },
   {
    "id": "misfits-media.sputnik-dao.near",
@@ -5225,12 +5289,12 @@
    "approved": 9
   },
   {
-   "id": "mascotz.sputnik-dao.near",
-   "birth": "2022-10-04",
-   "last": "2023-09-28",
-   "activity": 37,
+   "id": "test-dao-3-0-9.sputnik-dao.near",
+   "birth": "2022-10-03",
+   "last": "2022-12-08",
+   "activity": 14,
    "proposers": 1,
-   "approved": 29
+   "approved": 7
   },
   {
    "id": "40acres.sputnik-dao.near",
@@ -5249,6 +5313,14 @@
    "approved": 1
   },
   {
+   "id": "mascotz.sputnik-dao.near",
+   "birth": "2022-10-04",
+   "last": "2023-09-28",
+   "activity": 37,
+   "proposers": 1,
+   "approved": 29
+  },
+  {
    "id": "orderly-ops.sputnik-dao.near",
    "birth": "2022-10-05",
    "last": "2026-05-30",
@@ -5257,20 +5329,20 @@
    "approved": 887
   },
   {
-   "id": "magicshirts.sputnik-dao.near",
-   "birth": "2022-10-07",
-   "last": "2022-10-10",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "onboarddao.sputnik-dao.near",
    "birth": "2022-10-21",
    "last": "2025-04-10",
    "activity": 346,
    "proposers": 19,
    "approved": 83
+  },
+  {
+   "id": "magicshirts.sputnik-dao.near",
+   "birth": "2022-10-07",
+   "last": "2022-10-10",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "panda1010.sputnik-dao.near",
@@ -5313,20 +5385,20 @@
    "approved": 2
   },
   {
-   "id": "lua.sputnik-dao.near",
-   "birth": "2022-12-02",
-   "last": "2022-12-04",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 3
-  },
-  {
    "id": "apex-trybe.sputnik-dao.near",
    "birth": "2022-10-14",
    "last": "2023-09-02",
    "activity": 56,
    "proposers": 16,
    "approved": 46
+  },
+  {
+   "id": "lua.sputnik-dao.near",
+   "birth": "2022-12-02",
+   "last": "2022-12-04",
+   "activity": 5,
+   "proposers": 2,
+   "approved": 3
   },
   {
    "id": "octopus-dao.sputnik-dao.near",
@@ -5385,6 +5457,14 @@
    "approved": 3
   },
   {
+   "id": "opto.sputnik-dao.near",
+   "birth": "2022-10-25",
+   "last": "2022-10-25",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "flagdao.sputnik-dao.near",
    "birth": "2022-11-03",
    "last": "2022-11-03",
@@ -5399,14 +5479,6 @@
    "activity": 4,
    "proposers": 1,
    "approved": 3
-  },
-  {
-   "id": "opto.sputnik-dao.near",
-   "birth": "2022-10-25",
-   "last": "2022-10-25",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "encouranging-dao-talents.sputnik-dao.near",
@@ -5425,12 +5497,12 @@
    "approved": 25
   },
   {
-   "id": "wht.sputnik-dao.near",
-   "birth": "2022-11-01",
-   "last": "2023-03-21",
-   "activity": 3,
-   "proposers": 2,
-   "approved": 3
+   "id": "test-daocubator-university.sputnik-dao.near",
+   "birth": "2022-10-29",
+   "last": "2022-10-29",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "nearweek-bounty-dao.sputnik-dao.near",
@@ -5441,12 +5513,12 @@
    "approved": 0
   },
   {
-   "id": "test-daocubator-university.sputnik-dao.near",
-   "birth": "2022-10-29",
-   "last": "2022-10-29",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 2
+   "id": "wht.sputnik-dao.near",
+   "birth": "2022-11-01",
+   "last": "2023-03-21",
+   "activity": 3,
+   "proposers": 2,
+   "approved": 3
   },
   {
    "id": "spirityutdao.sputnik-dao.near",
@@ -5481,20 +5553,20 @@
    "approved": 13
   },
   {
-   "id": "woooperator.sputnik-dao.near",
-   "birth": "2022-11-15",
-   "last": "2023-02-09",
-   "activity": 13,
-   "proposers": 1,
-   "approved": 8
-  },
-  {
    "id": "woofidex.sputnik-dao.near",
    "birth": "2022-11-15",
    "last": "2024-01-31",
    "activity": 24,
    "proposers": 1,
    "approved": 11
+  },
+  {
+   "id": "woooperator.sputnik-dao.near",
+   "birth": "2022-11-15",
+   "last": "2023-02-09",
+   "activity": 13,
+   "proposers": 1,
+   "approved": 8
   },
   {
    "id": "roketobiz.sputnik-dao.near",
@@ -5521,20 +5593,20 @@
    "approved": 9
   },
   {
-   "id": "orderly-payments.sputnik-dao.near",
-   "birth": "2022-11-14",
-   "last": "2023-04-26",
-   "activity": 7,
-   "proposers": 4,
-   "approved": 3
-  },
-  {
    "id": "happy-kids.sputnik-dao.near",
    "birth": "2022-11-15",
    "last": "2022-11-15",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "orderly-payments.sputnik-dao.near",
+   "birth": "2022-11-14",
+   "last": "2023-04-26",
+   "activity": 7,
+   "proposers": 4,
+   "approved": 3
   },
   {
    "id": "test-dao-3-0-11.sputnik-dao.near",
@@ -5553,14 +5625,6 @@
    "approved": 5
   },
   {
-   "id": "ready-player-dao.sputnik-dao.near",
-   "birth": "2022-11-16",
-   "last": "2023-02-09",
-   "activity": 5,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "testgreen.sputnik-dao.near",
    "birth": "2022-11-21",
    "last": "2024-01-16",
@@ -5569,12 +5633,12 @@
    "approved": 2
   },
   {
-   "id": "social-good.sputnik-dao.near",
-   "birth": "2022-11-17",
-   "last": "2024-04-08",
-   "activity": 21,
-   "proposers": 2,
-   "approved": 21
+   "id": "ready-player-dao.sputnik-dao.near",
+   "birth": "2022-11-16",
+   "last": "2023-02-09",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "dorg.sputnik-dao.near",
@@ -5583,6 +5647,14 @@
    "activity": 6,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "social-good.sputnik-dao.near",
+   "birth": "2022-11-17",
+   "last": "2024-04-08",
+   "activity": 21,
+   "proposers": 2,
+   "approved": 21
   },
   {
    "id": "near-talent-dao.sputnik-dao.near",
@@ -5617,14 +5689,6 @@
    "approved": 15
   },
   {
-   "id": "deer.sputnik-dao.near",
-   "birth": "2026-09-08",
-   "last": "2026-09-08",
-   "activity": 8,
-   "proposers": 1,
-   "approved": 6
-  },
-  {
    "id": "r3alyf3.sputnik-dao.near",
    "birth": "2022-11-28",
    "last": "2022-12-03",
@@ -5633,12 +5697,28 @@
    "approved": 5
   },
   {
+   "id": "deer.sputnik-dao.near",
+   "birth": "2026-09-08",
+   "last": "2026-09-08",
+   "activity": 8,
+   "proposers": 1,
+   "approved": 6
+  },
+  {
    "id": "neardevgov.sputnik-dao.near",
    "birth": "2022-12-08",
    "last": "2026-12-12",
    "activity": 83,
    "proposers": 3,
    "approved": 82
+  },
+  {
+   "id": "opolis-growth-dao.sputnik-dao.near",
+   "birth": "2022-12-09",
+   "last": "2022-12-09",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "abc.sputnik-dao.near",
@@ -5655,14 +5735,6 @@
    "activity": 1,
    "proposers": 1,
    "approved": 0
-  },
-  {
-   "id": "opolis-growth-dao.sputnik-dao.near",
-   "birth": "2022-12-09",
-   "last": "2022-12-09",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "cntrs-labs-1.sputnik-dao.near",
@@ -5753,20 +5825,20 @@
    "approved": 2
   },
   {
-   "id": "w3-dao.sputnik-dao.near",
-   "birth": "2023-01-12",
-   "last": "2023-03-21",
-   "activity": 8,
-   "proposers": 2,
-   "approved": 5
-  },
-  {
    "id": "time-breachers.sputnik-dao.near",
    "birth": "2023-01-16",
    "last": "2023-01-16",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "w3-dao.sputnik-dao.near",
+   "birth": "2023-01-12",
+   "last": "2023-03-21",
+   "activity": 8,
+   "proposers": 2,
+   "approved": 5
   },
   {
    "id": "nearblockchain.sputnik-dao.near",
@@ -5809,20 +5881,20 @@
    "approved": 3
   },
   {
-   "id": "el-cafe-cartel.sputnik-dao.near",
-   "birth": "2023-04-04",
-   "last": "2023-04-24",
-   "activity": 2,
-   "proposers": 2,
-   "approved": 2
-  },
-  {
    "id": "creativesdao.sputnik-dao.near",
    "birth": "2023-02-27",
    "last": "2024-10-28",
    "activity": 343,
    "proposers": 41,
    "approved": 282
+  },
+  {
+   "id": "el-cafe-cartel.sputnik-dao.near",
+   "birth": "2023-04-04",
+   "last": "2023-04-24",
+   "activity": 2,
+   "proposers": 2,
+   "approved": 2
   },
   {
    "id": "global.sputnik-dao.near",
@@ -5873,22 +5945,6 @@
    "approved": 32
   },
   {
-   "id": "openesg-expert-council.sputnik-dao.near",
-   "birth": "2023-03-03",
-   "last": "2023-04-26",
-   "activity": 62,
-   "proposers": 1,
-   "approved": 59
-  },
-  {
-   "id": "blunt.sputnik-dao.near",
-   "birth": "2023-03-02",
-   "last": "2024-06-22",
-   "activity": 201,
-   "proposers": 48,
-   "approved": 106
-  },
-  {
    "id": "discovery-domain-trust-sputnik-dao-near.sputnik-dao.near",
    "birth": "2023-03-03",
    "last": "2023-03-05",
@@ -5905,12 +5961,36 @@
    "approved": 389
   },
   {
+   "id": "openesg-expert-council.sputnik-dao.near",
+   "birth": "2023-03-03",
+   "last": "2023-04-26",
+   "activity": 62,
+   "proposers": 1,
+   "approved": 59
+  },
+  {
+   "id": "blunt.sputnik-dao.near",
+   "birth": "2023-03-02",
+   "last": "2024-06-22",
+   "activity": 201,
+   "proposers": 48,
+   "approved": 106
+  },
+  {
    "id": "peermind.sputnik-dao.near",
    "birth": "2023-03-07",
    "last": "2023-03-22",
    "activity": 35,
    "proposers": 3,
    "approved": 30
+  },
+  {
+   "id": "0x21.sputnik-dao.near",
+   "birth": "2023-03-07",
+   "last": "2023-03-07",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "the-fashion-dao.sputnik-dao.near",
@@ -5929,36 +6009,12 @@
    "approved": 6
   },
   {
-   "id": "0x21.sputnik-dao.near",
-   "birth": "2023-03-07",
-   "last": "2023-03-07",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "brink.sputnik-dao.near",
    "birth": "2023-03-08",
    "last": "2023-04-24",
    "activity": 3,
    "proposers": 1,
    "approved": 0
-  },
-  {
-   "id": "rc-dao.sputnik-dao.near",
-   "birth": "2023-05-12",
-   "last": "2024-01-08",
-   "activity": 1087,
-   "proposers": 842,
-   "approved": 810
-  },
-  {
-   "id": "buildmaven.sputnik-dao.near",
-   "birth": "2023-03-15",
-   "last": "2023-03-15",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "superconductivity.sputnik-dao.near",
@@ -5969,9 +6025,25 @@
    "approved": 12
   },
   {
+   "id": "rc-dao.sputnik-dao.near",
+   "birth": "2023-05-12",
+   "last": "2024-01-08",
+   "activity": 1087,
+   "proposers": 842,
+   "approved": 810
+  },
+  {
    "id": "indiaverse.sputnik-dao.near",
    "birth": "2023-06-08",
    "last": "2023-06-08",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "buildmaven.sputnik-dao.near",
+   "birth": "2023-03-15",
+   "last": "2023-03-15",
    "activity": 1,
    "proposers": 1,
    "approved": 1
@@ -5993,20 +6065,20 @@
    "approved": 22
   },
   {
-   "id": "keypom-tutorial.sputnik-dao.near",
-   "birth": "2023-03-29",
-   "last": "2023-03-29",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "brave-new-games.sputnik-dao.near",
    "birth": "2023-03-26",
    "last": "2023-05-11",
    "activity": 27,
    "proposers": 2,
    "approved": 1
+  },
+  {
+   "id": "keypom-tutorial.sputnik-dao.near",
+   "birth": "2023-03-29",
+   "last": "2023-03-29",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "the-overweb.sputnik-dao.near",
@@ -6025,6 +6097,14 @@
    "approved": 135
   },
   {
+   "id": "project-freedom.sputnik-dao.near",
+   "birth": "2023-04-03",
+   "last": "2023-04-03",
+   "activity": 9,
+   "proposers": 2,
+   "approved": 9
+  },
+  {
    "id": "pixel.sputnik-dao.near",
    "birth": "2023-04-06",
    "last": "2023-04-06",
@@ -6033,12 +6113,12 @@
    "approved": 1
   },
   {
-   "id": "project-freedom.sputnik-dao.near",
-   "birth": "2023-04-03",
-   "last": "2023-04-03",
-   "activity": 9,
-   "proposers": 2,
-   "approved": 9
+   "id": "aurora-borealis.sputnik-dao.near",
+   "birth": "2023-03-08",
+   "last": "2026-10-07",
+   "activity": 75,
+   "proposers": 10,
+   "approved": 57
   },
   {
    "id": "1-million-nfts.sputnik-dao.near",
@@ -6073,22 +6153,6 @@
    "approved": 14
   },
   {
-   "id": "aurora-borealis.sputnik-dao.near",
-   "birth": "2023-03-08",
-   "last": "2026-10-07",
-   "activity": 75,
-   "proposers": 10,
-   "approved": 57
-  },
-  {
-   "id": "fml.sputnik-dao.near",
-   "birth": "2023-04-20",
-   "last": "2023-04-20",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "loozr-dao.sputnik-dao.near",
    "birth": "2023-05-09",
    "last": "2023-08-27",
@@ -6103,6 +6167,22 @@
    "activity": 22,
    "proposers": 2,
    "approved": 13
+  },
+  {
+   "id": "fml.sputnik-dao.near",
+   "birth": "2023-04-20",
+   "last": "2023-04-20",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "north-african-alliance.sputnik-dao.near",
+   "birth": "2023-04-25",
+   "last": "2023-04-27",
+   "activity": 31,
+   "proposers": 3,
+   "approved": 29
   },
   {
    "id": "near-indonesia.sputnik-dao.near",
@@ -6121,22 +6201,6 @@
    "approved": 39
   },
   {
-   "id": "liberty.sputnik-dao.near",
-   "birth": "2023-04-22",
-   "last": "2023-08-28",
-   "activity": 51,
-   "proposers": 20,
-   "approved": 15
-  },
-  {
-   "id": "north-african-alliance.sputnik-dao.near",
-   "birth": "2023-04-25",
-   "last": "2023-04-27",
-   "activity": 31,
-   "proposers": 3,
-   "approved": 29
-  },
-  {
    "id": "near-dach.sputnik-dao.near",
    "birth": "2023-04-26",
    "last": "2023-04-26",
@@ -6151,6 +6215,14 @@
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "liberty.sputnik-dao.near",
+   "birth": "2023-04-22",
+   "last": "2023-08-28",
+   "activity": 51,
+   "proposers": 20,
+   "approved": 15
   },
   {
    "id": "near-french.sputnik-dao.near",
@@ -6225,6 +6297,14 @@
    "approved": 17
   },
   {
+   "id": "nearkoreadao.sputnik-dao.near",
+   "birth": "2023-05-23",
+   "last": "2023-08-30",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 5
+  },
+  {
    "id": "nearbrasil.sputnik-dao.near",
    "birth": "2023-05-23",
    "last": "2024-01-09",
@@ -6239,14 +6319,6 @@
    "activity": 16,
    "proposers": 2,
    "approved": 6
-  },
-  {
-   "id": "nearkoreadao.sputnik-dao.near",
-   "birth": "2023-05-23",
-   "last": "2023-08-30",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 5
   },
   {
    "id": "keypom-test.sputnik-dao.near",
@@ -6265,14 +6337,6 @@
    "approved": 1
   },
   {
-   "id": "near-brazil-guild.sputnik-dao.near",
-   "birth": "2023-08-10",
-   "last": "2024-02-12",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 2
-  },
-  {
    "id": "aurora-community-dao.sputnik-dao.near",
    "birth": "2023-05-25",
    "last": "2023-05-25",
@@ -6289,11 +6353,11 @@
    "approved": 0
   },
   {
-   "id": "create.sputnik-dao.near",
-   "birth": "2023-06-01",
-   "last": "2023-06-01",
-   "activity": 2,
-   "proposers": 1,
+   "id": "near-brazil-guild.sputnik-dao.near",
+   "birth": "2023-08-10",
+   "last": "2024-02-12",
+   "activity": 5,
+   "proposers": 2,
    "approved": 2
   },
   {
@@ -6303,6 +6367,14 @@
    "activity": 2,
    "proposers": 2,
    "approved": 1
+  },
+  {
+   "id": "create.sputnik-dao.near",
+   "birth": "2023-06-01",
+   "last": "2023-06-01",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "orderly-ops-perp.sputnik-dao.near",
@@ -6337,20 +6409,20 @@
    "approved": 27
   },
   {
-   "id": "og-sbt.sputnik-dao.near",
-   "birth": "2023-06-21",
-   "last": "2023-09-07",
-   "activity": 381,
-   "proposers": 3,
-   "approved": 354
-  },
-  {
    "id": "tum-blockchain-club.sputnik-dao.near",
    "birth": "2023-06-27",
    "last": "2023-09-03",
    "activity": 17,
    "proposers": 1,
    "approved": 16
+  },
+  {
+   "id": "og-sbt.sputnik-dao.near",
+   "birth": "2023-06-21",
+   "last": "2023-09-07",
+   "activity": 381,
+   "proposers": 3,
+   "approved": 354
   },
   {
    "id": "cooperativedao.sputnik-dao.near",
@@ -6369,20 +6441,20 @@
    "approved": 0
   },
   {
-   "id": "test-og-sbt.sputnik-dao.near",
-   "birth": "2023-06-26",
-   "last": "2023-06-30",
-   "activity": 16,
-   "proposers": 1,
-   "approved": 13
-  },
-  {
    "id": "betweencoins-entremonedas.sputnik-dao.near",
    "birth": "2023-06-30",
    "last": "2023-07-13",
    "activity": 9,
    "proposers": 1,
    "approved": 4
+  },
+  {
+   "id": "test-og-sbt.sputnik-dao.near",
+   "birth": "2023-06-26",
+   "last": "2023-06-30",
+   "activity": 16,
+   "proposers": 1,
+   "approved": 13
   },
   {
    "id": "test-tum-blockchain-club.sputnik-dao.near",
@@ -6393,19 +6465,19 @@
    "approved": 3
   },
   {
-   "id": "north-america.sputnik-dao.near",
-   "birth": "2023-07-05",
-   "last": "2023-08-22",
-   "activity": 35,
-   "proposers": 34,
-   "approved": 1
-  },
-  {
    "id": "europe.sputnik-dao.near",
    "birth": "2023-07-06",
    "last": "2023-11-17",
    "activity": 65,
    "proposers": 61,
+   "approved": 1
+  },
+  {
+   "id": "north-america.sputnik-dao.near",
+   "birth": "2023-07-05",
+   "last": "2023-08-22",
+   "activity": 35,
+   "proposers": 34,
    "approved": 1
   },
   {
@@ -6417,19 +6489,19 @@
    "approved": 1
   },
   {
-   "id": "australia.sputnik-dao.near",
-   "birth": "2023-07-06",
-   "last": "2023-07-27",
-   "activity": 4,
-   "proposers": 4,
-   "approved": 1
-  },
-  {
    "id": "south-america.sputnik-dao.near",
    "birth": "2023-07-02",
    "last": "2023-08-13",
    "activity": 189,
    "proposers": 182,
+   "approved": 1
+  },
+  {
+   "id": "australia.sputnik-dao.near",
+   "birth": "2023-07-06",
+   "last": "2023-07-27",
+   "activity": 4,
+   "proposers": 4,
    "approved": 1
   },
   {
@@ -6441,12 +6513,12 @@
    "approved": 1
   },
   {
-   "id": "ndccollective.sputnik-dao.near",
-   "birth": "2023-07-07",
-   "last": "2023-09-01",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 4
+   "id": "research-collective.sputnik-dao.near",
+   "birth": "2023-07-03",
+   "last": "2025-05-02",
+   "activity": 266,
+   "proposers": 59,
+   "approved": 190
   },
   {
    "id": "motusdao.sputnik-dao.near",
@@ -6457,12 +6529,12 @@
    "approved": 10
   },
   {
-   "id": "research-collective.sputnik-dao.near",
-   "birth": "2023-07-03",
-   "last": "2025-05-02",
-   "activity": 266,
-   "proposers": 59,
-   "approved": 190
+   "id": "ndccollective.sputnik-dao.near",
+   "birth": "2023-07-07",
+   "last": "2023-09-01",
+   "activity": 7,
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "regional.sputnik-dao.near",
@@ -6471,14 +6543,6 @@
    "activity": 10,
    "proposers": 4,
    "approved": 5
-  },
-  {
-   "id": "mexicohub.sputnik-dao.near",
-   "birth": "2023-07-10",
-   "last": "2024-06-11",
-   "activity": 26,
-   "proposers": 2,
-   "approved": 8
   },
   {
    "id": "vibes.sputnik-dao.near",
@@ -6521,10 +6585,26 @@
    "approved": 2
   },
   {
+   "id": "mexicohub.sputnik-dao.near",
+   "birth": "2023-07-10",
+   "last": "2024-06-11",
+   "activity": 26,
+   "proposers": 2,
+   "approved": 8
+  },
+  {
    "id": "defi-ndc.sputnik-dao.near",
    "birth": "2023-12-26",
    "last": "2023-12-26",
    "activity": 3,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "one.sputnik-dao.near",
+   "birth": "2023-07-23",
+   "last": "2023-07-23",
+   "activity": 1,
    "proposers": 1,
    "approved": 0
   },
@@ -6535,14 +6615,6 @@
    "activity": 2,
    "proposers": 1,
    "approved": 2
-  },
-  {
-   "id": "one.sputnik-dao.near",
-   "birth": "2023-07-23",
-   "last": "2023-07-23",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
   },
   {
    "id": "near-vietnam-dao.sputnik-dao.near",
@@ -6569,6 +6641,14 @@
    "approved": 0
   },
   {
+   "id": "southwest-near-club-of-nigeria.sputnik-dao.near",
+   "birth": "2024-01-26",
+   "last": "2024-05-20",
+   "activity": 16,
+   "proposers": 5,
+   "approved": 13
+  },
+  {
    "id": "zerolikes.sputnik-dao.near",
    "birth": "2023-07-27",
    "last": "2023-07-27",
@@ -6583,14 +6663,6 @@
    "activity": 30,
    "proposers": 7,
    "approved": 12
-  },
-  {
-   "id": "lldao.sputnik-dao.near",
-   "birth": "2023-08-18",
-   "last": "2023-08-18",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
   },
   {
    "id": "electionintegritycouncil.sputnik-dao.near",
@@ -6609,6 +6681,14 @@
    "approved": 6
   },
   {
+   "id": "lldao.sputnik-dao.near",
+   "birth": "2023-08-18",
+   "last": "2023-08-18",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
    "id": "gwg-stables.sputnik-dao.near",
    "birth": "2023-11-29",
    "last": "2023-11-29",
@@ -6617,12 +6697,12 @@
    "approved": 1
   },
   {
-   "id": "lynkable.sputnik-dao.near",
-   "birth": "2023-08-11",
-   "last": "2023-08-11",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
+   "id": "ndc-degens.sputnik-dao.near",
+   "birth": "2023-08-17",
+   "last": "2024-06-25",
+   "activity": 167,
+   "proposers": 2,
+   "approved": 160
   },
   {
    "id": "freelancerdao.sputnik-dao.near",
@@ -6633,36 +6713,12 @@
    "approved": 369
   },
   {
-   "id": "gloa.sputnik-dao.near",
-   "birth": "2023-08-15",
-   "last": "2024-10-30",
-   "activity": 77,
-   "proposers": 3,
-   "approved": 52
-  },
-  {
    "id": "cinematographersdao.sputnik-dao.near",
    "birth": "2023-08-17",
    "last": "2024-10-19",
    "activity": 24,
    "proposers": 15,
    "approved": 21
-  },
-  {
-   "id": "vegan-friends.sputnik-dao.near",
-   "birth": "2023-08-18",
-   "last": "2025-08-22",
-   "activity": 90,
-   "proposers": 34,
-   "approved": 85
-  },
-  {
-   "id": "web3-griot-dao.sputnik-dao.near",
-   "birth": "2023-08-19",
-   "last": "2023-08-19",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "doodleop.sputnik-dao.near",
@@ -6673,22 +6729,6 @@
    "approved": 2
   },
   {
-   "id": "dapplets.sputnik-dao.near",
-   "birth": "2023-09-08",
-   "last": "2023-12-19",
-   "activity": 20,
-   "proposers": 3,
-   "approved": 9
-  },
-  {
-   "id": "walc.sputnik-dao.near",
-   "birth": "2023-10-02",
-   "last": "2023-10-15",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 6
-  },
-  {
    "id": "nearnftwg.sputnik-dao.near",
    "birth": "2023-09-28",
    "last": "2024-06-14",
@@ -6697,12 +6737,60 @@
    "approved": 43
   },
   {
-   "id": "impact.sputnik-dao.near",
-   "birth": "2023-11-14",
-   "last": "2026-04-14",
-   "activity": 47,
+   "id": "holomidal.sputnik-dao.near",
+   "birth": "2023-08-20",
+   "last": "2023-08-20",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
+  },
+  {
+   "id": "uwi-tradc.sputnik-dao.near",
+   "birth": "2023-10-09",
+   "last": "2023-10-10",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
+  },
+  {
+   "id": "house-of-merit.sputnik-dao.near",
+   "birth": "2023-10-11",
+   "last": "2024-01-30",
+   "activity": 16,
    "proposers": 5,
-   "approved": 42
+   "approved": 13
+  },
+  {
+   "id": "council-of-advisors.sputnik-dao.near",
+   "birth": "2023-10-12",
+   "last": "2023-10-26",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "transparency-commission.sputnik-dao.near",
+   "birth": "2023-10-12",
+   "last": "2024-06-17",
+   "activity": 77,
+   "proposers": 6,
+   "approved": 67
+  },
+  {
+   "id": "latam-dao.sputnik-dao.near",
+   "birth": "2023-10-12",
+   "last": "2023-11-22",
+   "activity": 8,
+   "proposers": 1,
+   "approved": 8
+  },
+  {
+   "id": "eventsdao.sputnik-dao.near",
+   "birth": "2023-12-14",
+   "last": "2023-12-14",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "troubleshooting-dao.sputnik-dao.near",
@@ -6713,12 +6801,12 @@
    "approved": 1
   },
   {
-   "id": "nearglobedao.sputnik-dao.near",
-   "birth": "2024-01-17",
-   "last": "2024-06-16",
-   "activity": 226,
-   "proposers": 29,
-   "approved": 189
+   "id": "impact.sputnik-dao.near",
+   "birth": "2023-11-14",
+   "last": "2026-04-14",
+   "activity": 47,
+   "proposers": 5,
+   "approved": 42
   },
   {
    "id": "otc-clventures.sputnik-dao.near",
@@ -6727,6 +6815,14 @@
    "activity": 38,
    "proposers": 3,
    "approved": 37
+  },
+  {
+   "id": "nearglobedao.sputnik-dao.near",
+   "birth": "2024-01-17",
+   "last": "2024-06-16",
+   "activity": 226,
+   "proposers": 29,
+   "approved": 189
   },
   {
    "id": "gaming-dao.sputnik-dao.near",
@@ -6777,20 +6873,20 @@
    "approved": 1
   },
   {
-   "id": "questverse.sputnik-dao.near",
-   "birth": "2023-12-12",
-   "last": "2023-12-12",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 2
-  },
-  {
    "id": "she-is-near.sputnik-dao.near",
    "birth": "2023-12-02",
    "last": "2025-04-16",
    "activity": 256,
    "proposers": 38,
    "approved": 151
+  },
+  {
+   "id": "questverse.sputnik-dao.near",
+   "birth": "2023-12-12",
+   "last": "2023-12-12",
+   "activity": 4,
+   "proposers": 2,
+   "approved": 2
   },
   {
    "id": "neargenesis.sputnik-dao.near",
@@ -6825,12 +6921,28 @@
    "approved": 46
   },
   {
+   "id": "hom-payment-dao.sputnik-dao.near",
+   "birth": "2023-12-22",
+   "last": "2024-12-15",
+   "activity": 102,
+   "proposers": 3,
+   "approved": 87
+  },
+  {
    "id": "coa-payment-dao.sputnik-dao.near",
    "birth": "2023-12-22",
    "last": "2024-05-31",
    "activity": 16,
    "proposers": 1,
    "approved": 10
+  },
+  {
+   "id": "social-media-dao.sputnik-dao.near",
+   "birth": "2023-12-27",
+   "last": "2024-03-16",
+   "activity": 14,
+   "proposers": 4,
+   "approved": 11
   },
   {
    "id": "shitzu.sputnik-dao.near",
@@ -6847,22 +6959,6 @@
    "activity": 37,
    "proposers": 1,
    "approved": 13
-  },
-  {
-   "id": "social-media-dao.sputnik-dao.near",
-   "birth": "2023-12-27",
-   "last": "2024-03-16",
-   "activity": 14,
-   "proposers": 4,
-   "approved": 11
-  },
-  {
-   "id": "hom-payment-dao.sputnik-dao.near",
-   "birth": "2023-12-22",
-   "last": "2024-12-15",
-   "activity": 102,
-   "proposers": 3,
-   "approved": 87
   },
   {
    "id": "black-dragon-community.sputnik-dao.near",
@@ -6889,14 +6985,6 @@
    "approved": 94
   },
   {
-   "id": "dragonverse.sputnik-dao.near",
-   "birth": "2024-01-19",
-   "last": "2024-07-01",
-   "activity": 12,
-   "proposers": 3,
-   "approved": 9
-  },
-  {
    "id": "ndc-ops.sputnik-dao.near",
    "birth": "2024-01-15",
    "last": "2024-06-06",
@@ -6913,20 +7001,20 @@
    "approved": 0
   },
   {
+   "id": "dragonverse.sputnik-dao.near",
+   "birth": "2024-01-19",
+   "last": "2024-07-01",
+   "activity": 12,
+   "proposers": 3,
+   "approved": 9
+  },
+  {
    "id": "testing.sputnik-dao.near",
    "birth": "2024-01-24",
    "last": "2024-10-10",
    "activity": 34,
    "proposers": 1,
    "approved": 11
-  },
-  {
-   "id": "service-dao.sputnik-dao.near",
-   "birth": "2024-01-19",
-   "last": "2024-06-25",
-   "activity": 73,
-   "proposers": 9,
-   "approved": 62
   },
   {
    "id": "near-malaysia.sputnik-dao.near",
@@ -6937,20 +7025,12 @@
    "approved": 5
   },
   {
-   "id": "near-colombia.sputnik-dao.near",
-   "birth": "2024-03-07",
-   "last": "2024-11-23",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
-   "id": "dao-builders.sputnik-dao.near",
-   "birth": "2024-02-14",
-   "last": "2024-02-15",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 6
+   "id": "service-dao.sputnik-dao.near",
+   "birth": "2024-01-19",
+   "last": "2024-06-25",
+   "activity": 73,
+   "proposers": 9,
+   "approved": 62
   },
   {
    "id": "ndcdefidao.sputnik-dao.near",
@@ -6961,12 +7041,28 @@
    "approved": 2
   },
   {
+   "id": "near-colombia.sputnik-dao.near",
+   "birth": "2024-03-07",
+   "last": "2024-11-23",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
    "id": "nohl-finance.sputnik-dao.near",
    "birth": "2024-02-20",
    "last": "2024-04-09",
    "activity": 14,
    "proposers": 1,
    "approved": 14
+  },
+  {
+   "id": "dao-builders.sputnik-dao.near",
+   "birth": "2024-02-14",
+   "last": "2024-02-15",
+   "activity": 7,
+   "proposers": 1,
+   "approved": 6
   },
   {
    "id": "tygs.sputnik-dao.near",
@@ -6983,14 +7079,6 @@
    "activity": 133,
    "proposers": 45,
    "approved": 98
-  },
-  {
-   "id": "creativesdao-mods.sputnik-dao.near",
-   "birth": "2024-03-08",
-   "last": "2024-03-11",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
   },
   {
    "id": "yancce.sputnik-dao.near",
@@ -7017,12 +7105,12 @@
    "approved": 60
   },
   {
-   "id": "n1-treasury.sputnik-dao.near",
-   "birth": "2024-03-12",
-   "last": "2026-12-11",
-   "activity": 298,
-   "proposers": 4,
-   "approved": 287
+   "id": "creativesdao-mods.sputnik-dao.near",
+   "birth": "2024-03-08",
+   "last": "2024-03-11",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "n1-finance.sputnik-dao.near",
@@ -7033,6 +7121,14 @@
    "approved": 17
   },
   {
+   "id": "n1-treasury.sputnik-dao.near",
+   "birth": "2024-03-12",
+   "last": "2026-12-11",
+   "activity": 298,
+   "proposers": 4,
+   "approved": 287
+  },
+  {
    "id": "ndc-services-inc.sputnik-dao.near",
    "birth": "2024-03-25",
    "last": "2024-03-25",
@@ -7041,12 +7137,12 @@
    "approved": 0
   },
   {
-   "id": "nearkok.sputnik-dao.near",
-   "birth": "2024-03-30",
-   "last": "2024-06-27",
-   "activity": 11,
-   "proposers": 4,
-   "approved": 10
+   "id": "testing-astradao.sputnik-dao.near",
+   "birth": "2024-03-12",
+   "last": "2026-12-08",
+   "activity": 732,
+   "proposers": 19,
+   "approved": 314
   },
   {
    "id": "ndc-smm-v2.sputnik-dao.near",
@@ -7057,12 +7153,12 @@
    "approved": 3
   },
   {
-   "id": "testing-astradao.sputnik-dao.near",
-   "birth": "2024-03-12",
-   "last": "2026-12-08",
-   "activity": 732,
-   "proposers": 19,
-   "approved": 314
+   "id": "nearkok.sputnik-dao.near",
+   "birth": "2024-03-30",
+   "last": "2024-06-27",
+   "activity": 11,
+   "proposers": 4,
+   "approved": 10
   },
   {
    "id": "puppy-passports.sputnik-dao.near",
@@ -7097,12 +7193,12 @@
    "approved": 13
   },
   {
-   "id": "narwallets.sputnik-dao.near",
-   "birth": "2024-04-04",
-   "last": "2024-04-04",
-   "activity": 5,
+   "id": "intear.sputnik-dao.near",
+   "birth": "2024-03-25",
+   "last": "2025-02-14",
+   "activity": 19,
    "proposers": 2,
-   "approved": 4
+   "approved": 15
   },
   {
    "id": "touched.sputnik-dao.near",
@@ -7113,12 +7209,12 @@
    "approved": 8
   },
   {
-   "id": "intear.sputnik-dao.near",
-   "birth": "2024-03-25",
-   "last": "2025-02-14",
-   "activity": 19,
+   "id": "narwallets.sputnik-dao.near",
+   "birth": "2024-04-04",
+   "last": "2024-04-04",
+   "activity": 5,
    "proposers": 2,
-   "approved": 15
+   "approved": 4
   },
   {
    "id": "pussydao.sputnik-dao.near",
@@ -7129,20 +7225,20 @@
    "approved": 4
   },
   {
-   "id": "slush.sputnik-dao.near",
-   "birth": "2024-04-11",
-   "last": "2024-10-30",
-   "activity": 27,
-   "proposers": 3,
-   "approved": 23
-  },
-  {
    "id": "nearvidia.sputnik-dao.near",
    "birth": "2024-04-05",
    "last": "2024-08-29",
    "activity": 75,
    "proposers": 7,
    "approved": 66
+  },
+  {
+   "id": "slush.sputnik-dao.near",
+   "birth": "2024-04-11",
+   "last": "2024-10-30",
+   "activity": 27,
+   "proposers": 3,
+   "approved": 23
   },
   {
    "id": "ac-dao.sputnik-dao.near",
@@ -7153,14 +7249,6 @@
    "approved": 38
   },
   {
-   "id": "non-human.sputnik-dao.near",
-   "birth": "2024-04-22",
-   "last": "2024-04-22",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "prophize-test.sputnik-dao.near",
    "birth": "2024-04-30",
    "last": "2024-04-30",
@@ -7169,12 +7257,12 @@
    "approved": 1
   },
   {
-   "id": "wojak.sputnik-dao.near",
-   "birth": "2024-05-06",
-   "last": "2024-05-21",
-   "activity": 2,
+   "id": "non-human.sputnik-dao.near",
+   "birth": "2024-04-22",
+   "last": "2024-04-22",
+   "activity": 3,
    "proposers": 1,
-   "approved": 1
+   "approved": 3
   },
   {
    "id": "elemgame.sputnik-dao.near",
@@ -7183,6 +7271,14 @@
    "activity": 8,
    "proposers": 3,
    "approved": 7
+  },
+  {
+   "id": "wojak.sputnik-dao.near",
+   "birth": "2024-05-06",
+   "last": "2024-05-21",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "sampledao.sputnik-dao.near",
@@ -7209,6 +7305,14 @@
    "approved": 1
   },
   {
+   "id": "b35a-test.sputnik-dao.near",
+   "birth": "2024-06-03",
+   "last": "2024-06-03",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
    "id": "allstake.sputnik-dao.near",
    "birth": "2024-07-09",
    "last": "2025-04-17",
@@ -7233,14 +7337,6 @@
    "approved": 5
   },
   {
-   "id": "b35a-test.sputnik-dao.near",
-   "birth": "2024-06-03",
-   "last": "2024-06-03",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "warpdrive.sputnik-dao.near",
    "birth": "2024-09-03",
    "last": "2026-11-23",
@@ -7257,20 +7353,20 @@
    "approved": 0
   },
   {
-   "id": "aura.sputnik-dao.near",
-   "birth": "2024-09-10",
-   "last": "2024-09-13",
-   "activity": 18,
-   "proposers": 1,
-   "approved": 6
-  },
-  {
    "id": "o-dao.sputnik-dao.near",
    "birth": "2024-09-24",
    "last": "2024-09-24",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "aura.sputnik-dao.near",
+   "birth": "2024-09-10",
+   "last": "2024-09-13",
+   "activity": 18,
+   "proposers": 1,
+   "approved": 6
   },
   {
    "id": "onsocial.sputnik-dao.near",
@@ -7297,12 +7393,12 @@
    "approved": 45
   },
   {
-   "id": "testing-treasury.sputnik-dao.near",
-   "birth": "2024-10-10",
-   "last": "2026-11-10",
-   "activity": 172,
-   "proposers": 6,
-   "approved": 65
+   "id": "hijack.sputnik-dao.near",
+   "birth": "2024-10-18",
+   "last": "2024-12-23",
+   "activity": 13,
+   "proposers": 2,
+   "approved": 10
   },
   {
    "id": "bitte.sputnik-dao.near",
@@ -7313,14 +7409,6 @@
    "approved": 3
   },
   {
-   "id": "hijack.sputnik-dao.near",
-   "birth": "2024-10-18",
-   "last": "2024-12-23",
-   "activity": 13,
-   "proposers": 2,
-   "approved": 10
-  },
-  {
    "id": "dti-lab-jj.sputnik-dao.near",
    "birth": "2024-12-06",
    "last": "2026-11-16",
@@ -7329,12 +7417,12 @@
    "approved": 54
   },
   {
-   "id": "my-testing-treasury2.sputnik-dao.near",
-   "birth": "2026-04-14",
-   "last": "2026-04-14",
-   "activity": 13,
-   "proposers": 2,
-   "approved": 8
+   "id": "testing-treasury.sputnik-dao.near",
+   "birth": "2024-10-10",
+   "last": "2026-11-10",
+   "activity": 172,
+   "proposers": 6,
+   "approved": 65
   },
   {
    "id": "templar.sputnik-dao.near",
@@ -7345,6 +7433,14 @@
    "approved": 234
   },
   {
+   "id": "my-testing-treasury2.sputnik-dao.near",
+   "birth": "2026-04-14",
+   "last": "2026-04-14",
+   "activity": 13,
+   "proposers": 2,
+   "approved": 8
+  },
+  {
    "id": "duct-community-token.sputnik-dao.near",
    "birth": "2024-12-01",
    "last": "2026-05-18",
@@ -7353,10 +7449,10 @@
    "approved": 13
   },
   {
-   "id": "treasury-team.sputnik-dao.near",
-   "birth": "2026-11-06",
-   "last": "2026-11-06",
-   "activity": 1,
+   "id": "test-self-create.sputnik-dao.near",
+   "birth": "2025-02-01",
+   "last": "2026-04-20",
+   "activity": 3,
    "proposers": 1,
    "approved": 0
   },
@@ -7369,20 +7465,28 @@
    "approved": 10
   },
   {
-   "id": "test-self-create.sputnik-dao.near",
-   "birth": "2025-02-01",
-   "last": "2026-04-20",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "treasury-npndv.sputnik-dao.near",
    "birth": "2025-02-05",
    "last": "2025-02-05",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "treasury-team.sputnik-dao.near",
+   "birth": "2026-11-06",
+   "last": "2026-11-06",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "intents.sputnik-dao.near",
+   "birth": "2024-11-06",
+   "last": "2026-12-05",
+   "activity": 112,
+   "proposers": 9,
+   "approved": 90
   },
   {
    "id": "intellex.sputnik-dao.near",
@@ -7409,12 +7513,12 @@
    "approved": 0
   },
   {
-   "id": "treasury-npnd.sputnik-dao.near",
-   "birth": "2025-02-11",
-   "last": "2026-12-10",
-   "activity": 75,
-   "proposers": 4,
-   "approved": 70
+   "id": "dll-treasury.sputnik-dao.near",
+   "birth": "2025-03-03",
+   "last": "2026-12-02",
+   "activity": 137,
+   "proposers": 2,
+   "approved": 133
   },
   {
    "id": "ziss.sputnik-dao.near",
@@ -7425,12 +7529,12 @@
    "approved": 1
   },
   {
-   "id": "intents.sputnik-dao.near",
-   "birth": "2024-11-06",
-   "last": "2026-12-05",
-   "activity": 112,
-   "proposers": 9,
-   "approved": 90
+   "id": "mgoel.sputnik-dao.near",
+   "birth": "2025-03-21",
+   "last": "2026-04-08",
+   "activity": 20,
+   "proposers": 1,
+   "approved": 13
   },
   {
    "id": "onlyjoe.sputnik-dao.near",
@@ -7441,14 +7545,6 @@
    "approved": 76
   },
   {
-   "id": "dll-treasury.sputnik-dao.near",
-   "birth": "2025-03-03",
-   "last": "2026-12-02",
-   "activity": 137,
-   "proposers": 2,
-   "approved": 133
-  },
-  {
    "id": "yurtur-treasury.sputnik-dao.near",
    "birth": "2025-03-25",
    "last": "2026-10-12",
@@ -7457,20 +7553,12 @@
    "approved": 43
   },
   {
-   "id": "pyre-cache.sputnik-dao.near",
-   "birth": "2025-04-04",
-   "last": "2026-03-30",
-   "activity": 19,
-   "proposers": 1,
-   "approved": 19
-  },
-  {
-   "id": "mgoel.sputnik-dao.near",
-   "birth": "2025-03-21",
-   "last": "2026-04-08",
-   "activity": 20,
-   "proposers": 1,
-   "approved": 13
+   "id": "treasury-npnd.sputnik-dao.near",
+   "birth": "2025-02-11",
+   "last": "2026-12-10",
+   "activity": 75,
+   "proposers": 4,
+   "approved": 70
   },
   {
    "id": "chabak.sputnik-dao.near",
@@ -7481,28 +7569,20 @@
    "approved": 23
   },
   {
+   "id": "pyre-cache.sputnik-dao.near",
+   "birth": "2025-04-04",
+   "last": "2026-03-30",
+   "activity": 19,
+   "proposers": 1,
+   "approved": 19
+  },
+  {
    "id": "test-astradao-02.sputnik-dao.near",
    "birth": "2025-04-25",
    "last": "2025-05-15",
    "activity": 12,
    "proposers": 1,
    "approved": 4
-  },
-  {
-   "id": "veax-test.sputnik-dao.near",
-   "birth": "2025-05-02",
-   "last": "2025-05-05",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 4
-  },
-  {
-   "id": "o_lskik.sputnik-dao.near",
-   "birth": "2025-05-20",
-   "last": "2025-05-20",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 6
   },
   {
    "id": "mark_treasury.sputnik-dao.near",
@@ -7513,12 +7593,28 @@
    "approved": 62
   },
   {
-   "id": "sudostake-dao.sputnik-dao.near",
-   "birth": "2026-09-22",
-   "last": "2026-09-22",
-   "activity": 3,
+   "id": "o_lskik.sputnik-dao.near",
+   "birth": "2025-05-20",
+   "last": "2025-05-20",
+   "activity": 7,
    "proposers": 1,
-   "approved": 1
+   "approved": 6
+  },
+  {
+   "id": "veax-test.sputnik-dao.near",
+   "birth": "2025-05-02",
+   "last": "2025-05-05",
+   "activity": 4,
+   "proposers": 2,
+   "approved": 4
+  },
+  {
+   "id": "ref-labs.sputnik-dao.near",
+   "birth": "2024-08-20",
+   "last": "2026-12-12",
+   "activity": 311,
+   "proposers": 2,
+   "approved": 288
   },
   {
    "id": "runemine-ms.sputnik-dao.near",
@@ -7529,28 +7625,20 @@
    "approved": 5
   },
   {
+   "id": "sudostake-dao.sputnik-dao.near",
+   "birth": "2026-09-22",
+   "last": "2026-09-22",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
    "id": "o_lskik2.sputnik-dao.near",
    "birth": "2025-05-22",
    "last": "2026-10-28",
    "activity": 119,
    "proposers": 1,
    "approved": 66
-  },
-  {
-   "id": "oreotest.sputnik-dao.near",
-   "birth": "2025-07-01",
-   "last": "2026-02-12",
-   "activity": 22,
-   "proposers": 2,
-   "approved": 11
-  },
-  {
-   "id": "hos-bounties.sputnik-dao.near",
-   "birth": "2025-06-24",
-   "last": "2025-10-29",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 4
   },
   {
    "id": "nearn-staging.sputnik-dao.near",
@@ -7561,28 +7649,28 @@
    "approved": 63
   },
   {
+   "id": "hos-bounties.sputnik-dao.near",
+   "birth": "2025-06-24",
+   "last": "2025-10-29",
+   "activity": 4,
+   "proposers": 2,
+   "approved": 4
+  },
+  {
+   "id": "oreotest.sputnik-dao.near",
+   "birth": "2025-07-01",
+   "last": "2026-02-12",
+   "activity": 22,
+   "proposers": 2,
+   "approved": 11
+  },
+  {
    "id": "braindao-test.sputnik-dao.near",
    "birth": "2025-07-06",
    "last": "2025-08-07",
    "activity": 19,
    "proposers": 3,
    "approved": 19
-  },
-  {
-   "id": "firehose-treasury.sputnik-dao.near",
-   "birth": "2025-08-21",
-   "last": "2025-08-21",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
-   "id": "braindao-treasury.sputnik-dao.near",
-   "birth": "2025-07-08",
-   "last": "2026-11-02",
-   "activity": 109,
-   "proposers": 2,
-   "approved": 94
   },
   {
    "id": "test-multisig-tomas.sputnik-dao.near",
@@ -7601,20 +7689,28 @@
    "approved": 5
   },
   {
+   "id": "firehose-treasury.sputnik-dao.near",
+   "birth": "2025-08-21",
+   "last": "2025-08-21",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
+   "id": "braindao-treasury.sputnik-dao.near",
+   "birth": "2025-07-08",
+   "last": "2026-11-02",
+   "activity": 109,
+   "proposers": 2,
+   "approved": 94
+  },
+  {
    "id": "ariz-treasury.sputnik-dao.near",
    "birth": "2025-07-12",
    "last": "2026-10-11",
    "activity": 9,
    "proposers": 3,
    "approved": 8
-  },
-  {
-   "id": "rhea-conversion.sputnik-dao.near",
-   "birth": "2025-08-03",
-   "last": "2026-10-24",
-   "activity": 9,
-   "proposers": 2,
-   "approved": 9
   },
   {
    "id": "rhea-airdrop.sputnik-dao.near",
@@ -7625,20 +7721,20 @@
    "approved": 12
   },
   {
-   "id": "ref-labs.sputnik-dao.near",
-   "birth": "2024-08-20",
-   "last": "2026-12-12",
-   "activity": 311,
+   "id": "rhea-conversion.sputnik-dao.near",
+   "birth": "2025-08-03",
+   "last": "2026-10-24",
+   "activity": 9,
    "proposers": 2,
-   "approved": 288
+   "approved": 9
   },
   {
-   "id": "test-publicai-dao.sputnik-dao.near",
-   "birth": "2025-08-09",
-   "last": "2025-11-06",
-   "activity": 10,
-   "proposers": 2,
-   "approved": 5
+   "id": "publicai-team.sputnik-dao.near",
+   "birth": "2025-08-07",
+   "last": "2025-08-13",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "publicaifoundation.sputnik-dao.near",
@@ -7649,7 +7745,15 @@
    "approved": 5
   },
   {
-   "id": "publicai-team.sputnik-dao.near",
+   "id": "publicai-investors.sputnik-dao.near",
+   "birth": "2025-08-07",
+   "last": "2026-07-03",
+   "activity": 6,
+   "proposers": 2,
+   "approved": 5
+  },
+  {
+   "id": "publicai-rewards.sputnik-dao.near",
    "birth": "2025-08-07",
    "last": "2025-08-13",
    "activity": 4,
@@ -7665,20 +7769,20 @@
    "approved": 4
   },
   {
-   "id": "publicai-rewards.sputnik-dao.near",
-   "birth": "2025-08-07",
-   "last": "2025-08-13",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
-  },
-  {
-   "id": "publicai-investors.sputnik-dao.near",
-   "birth": "2025-08-07",
-   "last": "2026-07-03",
-   "activity": 6,
+   "id": "test-publicai-dao.sputnik-dao.near",
+   "birth": "2025-08-09",
+   "last": "2025-11-06",
+   "activity": 10,
    "proposers": 2,
    "approved": 5
+  },
+  {
+   "id": "observant-machine.sputnik-dao.near",
+   "birth": "2025-08-15",
+   "last": "2026-09-30",
+   "activity": 33,
+   "proposers": 2,
+   "approved": 27
   },
   {
    "id": "hos-root.sputnik-dao.near",
@@ -7689,28 +7793,12 @@
    "approved": 34
   },
   {
-   "id": "rainy-deer.sputnik-dao.near",
-   "birth": "2025-08-15",
-   "last": "2026-09-21",
-   "activity": 6,
-   "proposers": 2,
-   "approved": 6
-  },
-  {
-   "id": "coast-cow.sputnik-dao.near",
-   "birth": "2025-08-15",
-   "last": "2026-09-21",
-   "activity": 6,
-   "proposers": 2,
-   "approved": 5
-  },
-  {
-   "id": "yet-another-test-dao.sputnik-dao.near",
-   "birth": "2025-09-25",
-   "last": "2025-09-30",
-   "activity": 9,
-   "proposers": 2,
-   "approved": 3
+   "id": "mgoyal.sputnik-dao.near",
+   "birth": "2025-10-27",
+   "last": "2026-04-02",
+   "activity": 12,
+   "proposers": 1,
+   "approved": 9
   },
   {
    "id": "tour-salt.sputnik-dao.near",
@@ -7721,20 +7809,28 @@
    "approved": 6
   },
   {
-   "id": "mgoyal.sputnik-dao.near",
-   "birth": "2025-10-27",
-   "last": "2026-04-02",
-   "activity": 12,
-   "proposers": 1,
-   "approved": 9
+   "id": "rainy-deer.sputnik-dao.near",
+   "birth": "2025-08-15",
+   "last": "2026-09-21",
+   "activity": 6,
+   "proposers": 2,
+   "approved": 6
   },
   {
-   "id": "observant-machine.sputnik-dao.near",
-   "birth": "2025-08-15",
-   "last": "2026-09-30",
-   "activity": 33,
+   "id": "yet-another-test-dao.sputnik-dao.near",
+   "birth": "2025-09-25",
+   "last": "2025-09-30",
+   "activity": 9,
    "proposers": 2,
-   "approved": 27
+   "approved": 3
+  },
+  {
+   "id": "coast-cow.sputnik-dao.near",
+   "birth": "2025-08-15",
+   "last": "2026-09-21",
+   "activity": 6,
+   "proposers": 2,
+   "approved": 5
   },
   {
    "id": "subdued-snow.sputnik-dao.near",
@@ -7753,12 +7849,12 @@
    "approved": 5
   },
   {
-   "id": "publicai-buyback.sputnik-dao.near",
-   "birth": "2025-09-02",
-   "last": "2026-09-30",
-   "activity": 5,
+   "id": "nearlegiontreasury.sputnik-dao.near",
+   "birth": "2025-08-29",
+   "last": "2026-02-17",
+   "activity": 12,
    "proposers": 2,
-   "approved": 4
+   "approved": 12
   },
   {
    "id": "phala-team.sputnik-dao.near",
@@ -7777,14 +7873,6 @@
    "approved": 6
   },
   {
-   "id": "nearlegiontreasury.sputnik-dao.near",
-   "birth": "2025-08-29",
-   "last": "2026-02-17",
-   "activity": 12,
-   "proposers": 2,
-   "approved": 12
-  },
-  {
    "id": "yalaops.sputnik-dao.near",
    "birth": "2025-09-11",
    "last": "2025-09-12",
@@ -7801,12 +7889,12 @@
    "approved": 117
   },
   {
-   "id": "lesik_o.sputnik-dao.near",
-   "birth": "2025-09-16",
-   "last": "2026-06-22",
-   "activity": 85,
+   "id": "publicai-buyback.sputnik-dao.near",
+   "birth": "2025-09-02",
+   "last": "2026-09-30",
+   "activity": 5,
    "proposers": 2,
-   "approved": 52
+   "approved": 4
   },
   {
    "id": "cityhall.sputnik-dao.near",
@@ -7817,20 +7905,20 @@
    "approved": 3
   },
   {
+   "id": "lesik_o.sputnik-dao.near",
+   "birth": "2025-09-16",
+   "last": "2026-06-22",
+   "activity": 85,
+   "proposers": 2,
+   "approved": 52
+  },
+  {
    "id": "fefundsadmin.sputnik-dao.near",
    "birth": "2025-11-07",
    "last": "2026-03-27",
    "activity": 17,
    "proposers": 2,
    "approved": 16
-  },
-  {
-   "id": "1csfundsadmin.sputnik-dao.near",
-   "birth": "2026-04-22",
-   "last": "2026-09-09",
-   "activity": 11,
-   "proposers": 2,
-   "approved": 8
   },
   {
    "id": "fast-auth-admin.sputnik-dao.near",
@@ -7841,6 +7929,14 @@
    "approved": 6
   },
   {
+   "id": "1csfundsadmin.sputnik-dao.near",
+   "birth": "2026-04-22",
+   "last": "2026-09-09",
+   "activity": 11,
+   "proposers": 2,
+   "approved": 8
+  },
+  {
    "id": "fast-auth-maintainer.sputnik-dao.near",
    "birth": "2025-10-06",
    "last": "2026-05-08",
@@ -7849,20 +7945,20 @@
    "approved": 5
   },
   {
-   "id": "linear-gov.sputnik-dao.near",
-   "birth": "2025-10-29",
-   "last": "2026-09-18",
-   "activity": 24,
-   "proposers": 4,
-   "approved": 21
-  },
-  {
    "id": "hos-root-staging.sputnik-dao.near",
    "birth": "2025-10-30",
    "last": "2025-10-30",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "linear-gov.sputnik-dao.near",
+   "birth": "2025-10-29",
+   "last": "2026-09-18",
+   "activity": 24,
+   "proposers": 4,
+   "approved": 21
   },
   {
    "id": "romakqatesting.sputnik-dao.near",
@@ -7881,14 +7977,6 @@
    "approved": 5
   },
   {
-   "id": "npro-treasury.sputnik-dao.near",
-   "birth": "2026-05-13",
-   "last": "2026-09-18",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "builder-ops.sputnik-dao.near",
    "birth": "2025-11-17",
    "last": "2026-05-26",
@@ -7905,28 +7993,20 @@
    "approved": 9
   },
   {
+   "id": "npro-treasury.sputnik-dao.near",
+   "birth": "2026-05-13",
+   "last": "2026-09-18",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "npro-team.sputnik-dao.near",
    "birth": "2025-12-16",
    "last": "2026-10-02",
    "activity": 5,
    "proposers": 2,
    "approved": 5
-  },
-  {
-   "id": "npro-liquidity.sputnik-dao.near",
-   "birth": "2025-12-03",
-   "last": "2025-12-15",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 4
-  },
-  {
-   "id": "npro-staking.sputnik-dao.near",
-   "birth": "2025-12-15",
-   "last": "2026-12-03",
-   "activity": 8,
-   "proposers": 2,
-   "approved": 8
   },
   {
    "id": "npro-marketing.sputnik-dao.near",
@@ -7937,6 +8017,14 @@
    "approved": 6
   },
   {
+   "id": "npro-staking.sputnik-dao.near",
+   "birth": "2025-12-15",
+   "last": "2026-12-03",
+   "activity": 8,
+   "proposers": 2,
+   "approved": 8
+  },
+  {
    "id": "npro-admin.sputnik-dao.near",
    "birth": "2025-12-03",
    "last": "2026-10-20",
@@ -7945,20 +8033,12 @@
    "approved": 7
   },
   {
-   "id": "rewards-claims2.sputnik-dao.near",
-   "birth": "2026-01-02",
-   "last": "2026-03-20",
+   "id": "npro-liquidity.sputnik-dao.near",
+   "birth": "2025-12-03",
+   "last": "2025-12-15",
    "activity": 7,
-   "proposers": 2,
-   "approved": 6
-  },
-  {
-   "id": "sodax.sputnik-dao.near",
-   "birth": "2025-12-16",
-   "last": "2026-10-16",
-   "activity": 33,
-   "proposers": 3,
-   "approved": 31
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "rewards-claims.sputnik-dao.near",
@@ -7975,6 +8055,14 @@
    "activity": 3,
    "proposers": 2,
    "approved": 3
+  },
+  {
+   "id": "sodax.sputnik-dao.near",
+   "birth": "2025-12-16",
+   "last": "2026-10-16",
+   "activity": 33,
+   "proposers": 3,
+   "approved": 31
   },
   {
    "id": "auroradao2.sputnik-dao.near",
@@ -8001,6 +8089,14 @@
    "approved": 0
   },
   {
+   "id": "rewards-claims2.sputnik-dao.near",
+   "birth": "2026-01-02",
+   "last": "2026-03-20",
+   "activity": 7,
+   "proposers": 2,
+   "approved": 6
+  },
+  {
    "id": "nearmerchstore.sputnik-dao.near",
    "birth": "2026-01-15",
    "last": "2026-10-12",
@@ -8017,20 +8113,20 @@
    "approved": 11
   },
   {
-   "id": "peerfolio.sputnik-dao.near",
-   "birth": "2026-01-20",
-   "last": "2026-10-29",
-   "activity": 13,
-   "proposers": 3,
-   "approved": 12
-  },
-  {
    "id": "ggg.sputnik-dao.near",
    "birth": "2026-01-28",
    "last": "2026-09-08",
    "activity": 5,
    "proposers": 1,
    "approved": 4
+  },
+  {
+   "id": "peerfolio.sputnik-dao.near",
+   "birth": "2026-01-20",
+   "last": "2026-10-29",
+   "activity": 13,
+   "proposers": 3,
+   "approved": 12
   },
   {
    "id": "azaxdsa.sputnik-dao.near",
@@ -8041,20 +8137,20 @@
    "approved": 1
   },
   {
-   "id": "ori.sputnik-dao.near",
-   "birth": "2026-01-24",
-   "last": "2026-01-24",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "number35.sputnik-dao.near",
    "birth": "2026-01-28",
    "last": "2026-08-13",
    "activity": 4,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "ori.sputnik-dao.near",
+   "birth": "2026-01-24",
+   "last": "2026-01-24",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "widget_collect.sputnik-dao.near",
@@ -8065,14 +8161,6 @@
    "approved": 101
   },
   {
-   "id": "bootstrap.sputnik-dao.near",
-   "birth": "2026-01-31",
-   "last": "2026-02-12",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "mic.sputnik-dao.near",
    "birth": "2026-01-28",
    "last": "2026-02-17",
@@ -8081,10 +8169,10 @@
    "approved": 26
   },
   {
-   "id": "your-treasury.sputnik-dao.near",
+   "id": "bootstrap.sputnik-dao.near",
    "birth": "2026-01-31",
-   "last": "2026-01-31",
-   "activity": 1,
+   "last": "2026-02-12",
+   "activity": 2,
    "proposers": 1,
    "approved": 1
   },
@@ -8095,6 +8183,14 @@
    "activity": 62,
    "proposers": 2,
    "approved": 58
+  },
+  {
+   "id": "your-treasury.sputnik-dao.near",
+   "birth": "2026-01-31",
+   "last": "2026-01-31",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "das-willies.sputnik-dao.near",
@@ -8137,20 +8233,20 @@
    "approved": 3
   },
   {
-   "id": "elabarbiubiu.sputnik-dao.near",
-   "birth": "2026-02-25",
-   "last": "2026-02-25",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "trezu-demo.sputnik-dao.near",
    "birth": "2026-02-24",
    "last": "2026-08-28",
    "activity": 55,
    "proposers": 4,
    "approved": 22
+  },
+  {
+   "id": "elabarbiubiu.sputnik-dao.near",
+   "birth": "2026-02-25",
+   "last": "2026-02-25",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "bob.sputnik-dao.near",
@@ -8249,6 +8345,14 @@
    "approved": 1
   },
   {
+   "id": "huggies.sputnik-dao.near",
+   "birth": "2026-03-15",
+   "last": "2026-10-15",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "elabartest.sputnik-dao.near",
    "birth": "2026-03-06",
    "last": "2026-03-06",
@@ -8271,14 +8375,6 @@
    "activity": 3,
    "proposers": 1,
    "approved": 1
-  },
-  {
-   "id": "huggies.sputnik-dao.near",
-   "birth": "2026-03-15",
-   "last": "2026-10-15",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
   },
   {
    "id": "testing-factory.sputnik-dao.near",
@@ -8321,20 +8417,20 @@
    "approved": 2
   },
   {
-   "id": "ledgertest.sputnik-dao.near",
-   "birth": "2026-03-17",
-   "last": "2026-03-17",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "olskik-test.sputnik-dao.near",
    "birth": "2026-03-19",
    "last": "2026-05-16",
    "activity": 18,
    "proposers": 1,
    "approved": 11
+  },
+  {
+   "id": "ledgertest.sputnik-dao.near",
+   "birth": "2026-03-17",
+   "last": "2026-03-17",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "roundvest5367.sputnik-dao.near",
@@ -8361,14 +8457,6 @@
    "approved": 6
   },
   {
-   "id": "jau.sputnik-dao.near",
-   "birth": "2026-03-21",
-   "last": "2026-03-21",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "petersalomonsendev.sputnik-dao.near",
    "birth": "2026-03-21",
    "last": "2026-04-06",
@@ -8377,12 +8465,12 @@
    "approved": 78
   },
   {
-   "id": "mh.sputnik-dao.near",
-   "birth": "2026-03-31",
-   "last": "2026-06-08",
-   "activity": 7,
+   "id": "jau.sputnik-dao.near",
+   "birth": "2026-03-21",
+   "last": "2026-03-21",
+   "activity": 2,
    "proposers": 1,
-   "approved": 1
+   "approved": 2
   },
   {
    "id": "cross-chain-deposit.sputnik-dao.near",
@@ -8391,6 +8479,14 @@
    "activity": 8,
    "proposers": 1,
    "approved": 8
+  },
+  {
+   "id": "mh.sputnik-dao.near",
+   "birth": "2026-03-31",
+   "last": "2026-06-08",
+   "activity": 7,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "sarreya.sputnik-dao.near",
@@ -8425,7 +8521,7 @@
    "approved": 1
   },
   {
-   "id": "flyff.sputnik-dao.near",
+   "id": "asas.sputnik-dao.near",
    "birth": "2026-04-06",
    "last": "2026-04-06",
    "activity": 1,
@@ -8433,7 +8529,7 @@
    "approved": 1
   },
   {
-   "id": "asas.sputnik-dao.near",
+   "id": "flyff.sputnik-dao.near",
    "birth": "2026-04-06",
    "last": "2026-04-06",
    "activity": 1,
@@ -8465,15 +8561,7 @@
    "approved": 2
   },
   {
-   "id": "test-please-work.sputnik-dao.near",
-   "birth": "2026-04-07",
-   "last": "2026-04-13",
-   "activity": 21,
-   "proposers": 2,
-   "approved": 17
-  },
-  {
-   "id": "test-faster-creation.sputnik-dao.near",
+   "id": "asdas.sputnik-dao.near",
    "birth": "2026-04-07",
    "last": "2026-04-07",
    "activity": 3,
@@ -8481,7 +8569,7 @@
    "approved": 3
   },
   {
-   "id": "asdas.sputnik-dao.near",
+   "id": "test-faster-creation.sputnik-dao.near",
    "birth": "2026-04-07",
    "last": "2026-04-07",
    "activity": 3,
@@ -8513,12 +8601,12 @@
    "approved": 5
   },
   {
-   "id": "confidential-treasury-test.sputnik-dao.near",
-   "birth": "2026-04-10",
-   "last": "2026-04-10",
-   "activity": 8,
-   "proposers": 1,
-   "approved": 3
+   "id": "test-please-work.sputnik-dao.near",
+   "birth": "2026-04-07",
+   "last": "2026-04-13",
+   "activity": 21,
+   "proposers": 2,
+   "approved": 17
   },
   {
    "id": "works-or-not.sputnik-dao.near",
@@ -8527,6 +8615,14 @@
    "activity": 3,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "confidential-treasury-test.sputnik-dao.near",
+   "birth": "2026-04-10",
+   "last": "2026-04-10",
+   "activity": 8,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "confidential-yuriik.sputnik-dao.near",
@@ -8585,20 +8681,12 @@
    "approved": 1
   },
   {
-   "id": "tarun-test-1.sputnik-dao.near",
-   "birth": "2026-04-20",
-   "last": "2026-05-28",
-   "activity": 12,
-   "proposers": 1,
-   "approved": 8
-  },
-  {
-   "id": "elabartest1.sputnik-dao.near",
-   "birth": "2026-04-22",
-   "last": "2026-04-22",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
+   "id": "trezu-confidential.sputnik-dao.near",
+   "birth": "2026-04-13",
+   "last": "2026-12-09",
+   "activity": 69,
+   "proposers": 6,
+   "approved": 59
   },
   {
    "id": "confidential-staging.sputnik-dao.near",
@@ -8609,12 +8697,20 @@
    "approved": 143
   },
   {
-   "id": "ergo-public.sputnik-dao.near",
-   "birth": "2026-05-04",
-   "last": "2026-08-12",
-   "activity": 18,
+   "id": "elabartest1.sputnik-dao.near",
+   "birth": "2026-04-22",
+   "last": "2026-04-22",
+   "activity": 1,
    "proposers": 1,
-   "approved": 14
+   "approved": 0
+  },
+  {
+   "id": "tarun-test-1.sputnik-dao.near",
+   "birth": "2026-04-20",
+   "last": "2026-05-28",
+   "activity": 12,
+   "proposers": 1,
+   "approved": 8
   },
   {
    "id": "staging-qa.sputnik-dao.near",
@@ -8625,20 +8721,20 @@
    "approved": 197
   },
   {
-   "id": "trezu-confidential.sputnik-dao.near",
-   "birth": "2026-04-13",
-   "last": "2026-12-09",
-   "activity": 69,
-   "proposers": 6,
-   "approved": 59
-  },
-  {
    "id": "ergosum-private.sputnik-dao.near",
    "birth": "2026-05-13",
    "last": "2026-12-01",
    "activity": 164,
    "proposers": 4,
    "approved": 135
+  },
+  {
+   "id": "ergo-public.sputnik-dao.near",
+   "birth": "2026-05-04",
+   "last": "2026-08-12",
+   "activity": 18,
+   "proposers": 1,
+   "approved": 14
   },
   {
    "id": "cabtc.sputnik-dao.near",
@@ -8657,20 +8753,20 @@
    "approved": 2
   },
   {
-   "id": "test-bulk-conf-yurtur.sputnik-dao.near",
-   "birth": "2026-04-29",
-   "last": "2026-04-29",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "multiagency.sputnik-dao.near",
    "birth": "2026-06-15",
    "last": "2026-12-07",
    "activity": 88,
    "proposers": 2,
    "approved": 84
+  },
+  {
+   "id": "test-bulk-conf-yurtur.sputnik-dao.near",
+   "birth": "2026-04-29",
+   "last": "2026-04-29",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "throw-away-account.sputnik-dao.near",
@@ -8689,12 +8785,12 @@
    "approved": 24
   },
   {
-   "id": "bulk-works-test.sputnik-dao.near",
-   "birth": "2026-04-30",
-   "last": "2026-04-30",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
+   "id": "trezu-confidential-staging.sputnik-dao.near",
+   "birth": "2026-04-29",
+   "last": "2026-12-08",
+   "activity": 46,
+   "proposers": 6,
+   "approved": 40
   },
   {
    "id": "das-private-willies.sputnik-dao.near",
@@ -8705,12 +8801,12 @@
    "approved": 3
   },
   {
-   "id": "trezu-confidential-staging.sputnik-dao.near",
-   "birth": "2026-04-29",
-   "last": "2026-12-08",
-   "activity": 46,
-   "proposers": 6,
-   "approved": 40
+   "id": "bulk-works-test.sputnik-dao.near",
+   "birth": "2026-04-30",
+   "last": "2026-04-30",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "sdasd.sputnik-dao.near",
@@ -8721,20 +8817,20 @@
    "approved": 15
   },
   {
-   "id": "fondationdo.sputnik-dao.near",
-   "birth": "2026-05-23",
-   "last": "2026-08-30",
-   "activity": 8,
-   "proposers": 1,
-   "approved": 8
-  },
-  {
    "id": "testing123.sputnik-dao.near",
    "birth": "2026-09-01",
    "last": "2026-10-25",
    "activity": 17,
    "proposers": 2,
    "approved": 10
+  },
+  {
+   "id": "fondationdo.sputnik-dao.near",
+   "birth": "2026-05-23",
+   "last": "2026-08-30",
+   "activity": 8,
+   "proposers": 1,
+   "approved": 8
   },
   {
    "id": "bwid.sputnik-dao.near",
@@ -8753,11 +8849,27 @@
    "approved": 26
   },
   {
+   "id": "0xsash.sputnik-dao.near",
+   "birth": "2026-05-05",
+   "last": "2026-05-05",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
    "id": "confidential-pers.sputnik-dao.near",
    "birth": "2026-06-02",
    "last": "2026-12-08",
    "activity": 34,
    "proposers": 3,
+   "approved": 33
+  },
+  {
+   "id": "olskik-confidential.sputnik-dao.near",
+   "birth": "2026-05-06",
+   "last": "2026-09-19",
+   "activity": 42,
+   "proposers": 1,
    "approved": 33
   },
   {
@@ -8769,22 +8881,6 @@
    "approved": 6
   },
   {
-   "id": "maiye.sputnik-dao.near",
-   "birth": "2026-10-28",
-   "last": "2026-10-28",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
-   "id": "0xsash.sputnik-dao.near",
-   "birth": "2026-05-05",
-   "last": "2026-05-05",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "test00000.sputnik-dao.near",
    "birth": "2026-05-08",
    "last": "2026-05-08",
@@ -8793,12 +8889,20 @@
    "approved": 1
   },
   {
-   "id": "olskik-confidential.sputnik-dao.near",
+   "id": "testing-confidential.sputnik-dao.near",
    "birth": "2026-05-06",
-   "last": "2026-09-19",
-   "activity": 42,
+   "last": "2026-11-24",
+   "activity": 78,
    "proposers": 1,
-   "approved": 33
+   "approved": 44
+  },
+  {
+   "id": "tobi.sputnik-dao.near",
+   "birth": "2026-05-07",
+   "last": "2026-08-27",
+   "activity": 99,
+   "proposers": 2,
+   "approved": 88
   },
   {
    "id": "leo10.sputnik-dao.near",
@@ -8807,14 +8911,6 @@
    "activity": 16,
    "proposers": 1,
    "approved": 8
-  },
-  {
-   "id": "new-conf.sputnik-dao.near",
-   "birth": "2026-05-24",
-   "last": "2026-05-24",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
   },
   {
    "id": "nccabbb.sputnik-dao.near",
@@ -8857,20 +8953,20 @@
    "approved": 48
   },
   {
-   "id": "hos-deposits.sputnik-dao.near",
-   "birth": "2026-06-02",
-   "last": "2026-10-13",
-   "activity": 19,
-   "proposers": 2,
-   "approved": 19
-  },
-  {
    "id": "al.sputnik-dao.near",
    "birth": "2026-06-02",
    "last": "2026-06-02",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "hos-deposits.sputnik-dao.near",
+   "birth": "2026-06-02",
+   "last": "2026-10-13",
+   "activity": 19,
+   "proposers": 2,
+   "approved": 19
   },
   {
    "id": "fgl2.sputnik-dao.near",
@@ -8921,20 +9017,20 @@
    "approved": 6
   },
   {
-   "id": "my-new-tre.sputnik-dao.near",
-   "birth": "2026-06-09",
-   "last": "2026-06-11",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 3
-  },
-  {
    "id": "good-trese.sputnik-dao.near",
    "birth": "2026-06-09",
    "last": "2026-06-09",
    "activity": 4,
    "proposers": 2,
    "approved": 4
+  },
+  {
+   "id": "my-new-tre.sputnik-dao.near",
+   "birth": "2026-06-09",
+   "last": "2026-06-11",
+   "activity": 5,
+   "proposers": 2,
+   "approved": 3
   },
   {
    "id": "roma3.sputnik-dao.near",
@@ -9049,14 +9145,6 @@
    "approved": 23
   },
   {
-   "id": "treasury-test.sputnik-dao.near",
-   "birth": "2026-06-16",
-   "last": "2026-06-17",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 5
-  },
-  {
    "id": "roma20.sputnik-dao.near",
    "birth": "2026-07-15",
    "last": "2026-07-15",
@@ -9081,18 +9169,26 @@
    "approved": 13
   },
   {
-   "id": "o-lskiktest1.sputnik-dao.near",
-   "birth": "2026-06-18",
-   "last": "2026-07-12",
-   "activity": 2,
+   "id": "treasury-test.sputnik-dao.near",
+   "birth": "2026-06-16",
+   "last": "2026-06-17",
+   "activity": 6,
    "proposers": 1,
-   "approved": 1
+   "approved": 5
   },
   {
    "id": "ttt.sputnik-dao.near",
    "birth": "2026-06-17",
    "last": "2026-06-17",
    "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "o-lskiktest1.sputnik-dao.near",
+   "birth": "2026-06-18",
+   "last": "2026-07-12",
+   "activity": 2,
    "proposers": 1,
    "approved": 1
   },
@@ -9129,6 +9225,14 @@
    "approved": 0
   },
   {
+   "id": "int-mnt-dao.sputnik-dao.near",
+   "birth": "2026-06-19",
+   "last": "2026-12-11",
+   "activity": 116,
+   "proposers": 1,
+   "approved": 95
+  },
+  {
    "id": "o-lskik.sputnik-dao.near",
    "birth": "2026-07-07",
    "last": "2026-07-07",
@@ -9151,14 +9255,6 @@
    "activity": 1,
    "proposers": 1,
    "approved": 0
-  },
-  {
-   "id": "int-mnt-dao.sputnik-dao.near",
-   "birth": "2026-06-19",
-   "last": "2026-12-11",
-   "activity": 116,
-   "proposers": 1,
-   "approved": 95
   },
   {
    "id": "clvtt.sputnik-dao.near",
@@ -9249,6 +9345,14 @@
    "approved": 14
   },
   {
+   "id": "testing-failure.sputnik-dao.near",
+   "birth": "2026-07-02",
+   "last": "2026-07-02",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "testing-treasury-megha.sputnik-dao.near",
    "birth": "2026-07-02",
    "last": "2026-07-02",
@@ -9257,12 +9361,12 @@
    "approved": 3
   },
   {
-   "id": "testing-failure.sputnik-dao.near",
-   "birth": "2026-07-02",
-   "last": "2026-07-02",
-   "activity": 3,
+   "id": "mywallettrezu.sputnik-dao.near",
+   "birth": "2026-07-03",
+   "last": "2026-10-13",
+   "activity": 40,
    "proposers": 1,
-   "approved": 3
+   "approved": 39
   },
   {
    "id": "nearukraine-test7.sputnik-dao.near",
@@ -9273,14 +9377,6 @@
    "approved": 2
   },
   {
-   "id": "nearukraine-test8.sputnik-dao.near",
-   "birth": "2026-07-02",
-   "last": "2026-07-02",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "nearukraine-test9.sputnik-dao.near",
    "birth": "2026-07-02",
    "last": "2026-07-02",
@@ -9289,12 +9385,12 @@
    "approved": 4
   },
   {
-   "id": "mywallettrezu.sputnik-dao.near",
-   "birth": "2026-07-03",
-   "last": "2026-10-13",
-   "activity": 40,
+   "id": "nearukraine-test8.sputnik-dao.near",
+   "birth": "2026-07-02",
+   "last": "2026-07-02",
+   "activity": 1,
    "proposers": 1,
-   "approved": 39
+   "approved": 0
   },
   {
    "id": "nearukraine-test10-guild.sputnik-dao.near",
@@ -9353,20 +9449,20 @@
    "approved": 4
   },
   {
-   "id": "testing-bug-1.sputnik-dao.near",
-   "birth": "2026-07-03",
-   "last": "2026-07-03",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "nearukraine-test13.sputnik-dao.near",
    "birth": "2026-07-03",
    "last": "2026-11-09",
    "activity": 41,
    "proposers": 1,
    "approved": 21
+  },
+  {
+   "id": "testing-bug-1.sputnik-dao.near",
+   "birth": "2026-07-03",
+   "last": "2026-07-03",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "testing-bug-2.sputnik-dao.near",
@@ -9401,6 +9497,14 @@
    "approved": 5
   },
   {
+   "id": "testing-someone.sputnik-dao.near",
+   "birth": "2026-07-08",
+   "last": "2026-08-03",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
    "id": "testing-bug-4.sputnik-dao.near",
    "birth": "2026-07-08",
    "last": "2026-07-08",
@@ -9413,14 +9517,6 @@
    "birth": "2026-07-08",
    "last": "2026-07-08",
    "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
-   "id": "testing-someone.sputnik-dao.near",
-   "birth": "2026-07-08",
-   "last": "2026-08-03",
-   "activity": 6,
    "proposers": 1,
    "approved": 3
   },
@@ -9449,20 +9545,20 @@
    "approved": 0
   },
   {
-   "id": "bulk-payment2.sputnik-dao.near",
-   "birth": "2026-07-09",
-   "last": "2026-09-28",
-   "activity": 27,
-   "proposers": 2,
-   "approved": 20
-  },
-  {
    "id": "buybacks-confidential-operations.sputnik-dao.near",
    "birth": "2026-07-09",
    "last": "2026-07-16",
    "activity": 6,
    "proposers": 1,
    "approved": 5
+  },
+  {
+   "id": "bulk-payment2.sputnik-dao.near",
+   "birth": "2026-07-09",
+   "last": "2026-09-28",
+   "activity": 27,
+   "proposers": 2,
+   "approved": 20
   },
   {
    "id": "newtestbyqa3.sputnik-dao.near",
@@ -9505,14 +9601,6 @@
    "approved": 10
   },
   {
-   "id": "swap2-xyz.sputnik-dao.near",
-   "birth": "2026-07-14",
-   "last": "2026-07-14",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "athletic.sputnik-dao.near",
    "birth": "2026-07-15",
    "last": "2026-07-15",
@@ -9521,7 +9609,7 @@
    "approved": 0
   },
   {
-   "id": "swap2.sputnik-dao.near",
+   "id": "swap2-xyz.sputnik-dao.near",
    "birth": "2026-07-14",
    "last": "2026-07-14",
    "activity": 1,
@@ -9535,6 +9623,14 @@
    "activity": 5,
    "proposers": 2,
    "approved": 5
+  },
+  {
+   "id": "swap2.sputnik-dao.near",
+   "birth": "2026-07-14",
+   "last": "2026-07-14",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "houseofstake-ops.sputnik-dao.near",
@@ -9561,12 +9657,12 @@
    "approved": 3
   },
   {
-   "id": "acme.sputnik-dao.near",
+   "id": "first-passkey-treasury-staging.sputnik-dao.near",
    "birth": "2026-07-17",
-   "last": "2026-07-17",
-   "activity": 1,
+   "last": "2026-08-11",
+   "activity": 9,
    "proposers": 1,
-   "approved": 1
+   "approved": 3
   },
   {
    "id": "l2.sputnik-dao.near",
@@ -9577,12 +9673,12 @@
    "approved": 6
   },
   {
-   "id": "first-passkey-treasury-staging.sputnik-dao.near",
+   "id": "acme.sputnik-dao.near",
    "birth": "2026-07-17",
-   "last": "2026-08-11",
-   "activity": 9,
+   "last": "2026-07-17",
+   "activity": 1,
    "proposers": 1,
-   "approved": 3
+   "approved": 1
   },
   {
    "id": "olskik-passkey.sputnik-dao.near",
@@ -9593,17 +9689,17 @@
    "approved": 0
   },
   {
-   "id": "ol.sputnik-dao.near",
-   "birth": "2026-07-23",
-   "last": "2026-07-23",
+   "id": "passkey-confidential-staging.sputnik-dao.near",
+   "birth": "2026-07-18",
+   "last": "2026-07-18",
    "activity": 1,
    "proposers": 1,
    "approved": 0
   },
   {
-   "id": "passkey-confidential-staging.sputnik-dao.near",
-   "birth": "2026-07-18",
-   "last": "2026-07-18",
+   "id": "ol.sputnik-dao.near",
+   "birth": "2026-07-23",
+   "last": "2026-07-23",
    "activity": 1,
    "proposers": 1,
    "approved": 0
@@ -9665,17 +9761,17 @@
    "approved": 34
   },
   {
-   "id": "solana.sputnik-dao.near",
-   "birth": "2026-07-23",
-   "last": "2026-07-23",
+   "id": "testyashpasskey.sputnik-dao.near",
+   "birth": "2026-07-24",
+   "last": "2026-07-24",
    "activity": 1,
    "proposers": 1,
    "approved": 0
   },
   {
-   "id": "testyashpasskey.sputnik-dao.near",
-   "birth": "2026-07-24",
-   "last": "2026-07-24",
+   "id": "solana.sputnik-dao.near",
+   "birth": "2026-07-23",
+   "last": "2026-07-23",
    "activity": 1,
    "proposers": 1,
    "approved": 0
@@ -9697,14 +9793,6 @@
    "approved": 6
   },
   {
-   "id": "taler.sputnik-dao.near",
-   "birth": "2026-08-13",
-   "last": "2026-11-04",
-   "activity": 9,
-   "proposers": 1,
-   "approved": 8
-  },
-  {
    "id": "unified-test-1.sputnik-dao.near",
    "birth": "2026-07-28",
    "last": "2026-11-26",
@@ -9719,6 +9807,14 @@
    "activity": 34,
    "proposers": 4,
    "approved": 28
+  },
+  {
+   "id": "taler.sputnik-dao.near",
+   "birth": "2026-08-13",
+   "last": "2026-11-04",
+   "activity": 9,
+   "proposers": 1,
+   "approved": 8
   },
   {
    "id": "fsdfsdfsdfsd.sputnik-dao.near",
@@ -9745,20 +9841,20 @@
    "approved": 8
   },
   {
-   "id": "zoroxbt.sputnik-dao.near",
-   "birth": "2026-08-01",
-   "last": "2026-08-01",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "alex.sputnik-dao.near",
    "birth": "2026-08-01",
    "last": "2026-10-10",
    "activity": 15,
    "proposers": 1,
    "approved": 15
+  },
+  {
+   "id": "zoroxbt.sputnik-dao.near",
+   "birth": "2026-08-01",
+   "last": "2026-08-01",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "tester-123.sputnik-dao.near",
@@ -9777,20 +9873,20 @@
    "approved": 16
   },
   {
-   "id": "family-fund.sputnik-dao.near",
-   "birth": "2026-08-07",
-   "last": "2026-08-19",
-   "activity": 5,
-   "proposers": 1,
-   "approved": 5
-  },
-  {
    "id": "public-fund.sputnik-dao.near",
    "birth": "2026-08-06",
    "last": "2026-08-06",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "family-fund.sputnik-dao.near",
+   "birth": "2026-08-07",
+   "last": "2026-08-19",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 5
   },
   {
    "id": "testing-1212.sputnik-dao.near",
@@ -9801,20 +9897,20 @@
    "approved": 3
   },
   {
-   "id": "gabanna-s-world.sputnik-dao.near",
-   "birth": "2026-08-14",
-   "last": "2026-08-14",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 5
-  },
-  {
    "id": "blockchain19.sputnik-dao.near",
    "birth": "2026-08-14",
    "last": "2026-08-21",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "gabanna-s-world.sputnik-dao.near",
+   "birth": "2026-08-14",
+   "last": "2026-08-14",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 5
   },
   {
    "id": "crtn-chck-conf.sputnik-dao.near",
@@ -9865,20 +9961,20 @@
    "approved": 4
   },
   {
-   "id": "onboardromaqa1.sputnik-dao.near",
-   "birth": "2026-08-24",
-   "last": "2026-08-24",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "riverside-guild.sputnik-dao.near",
    "birth": "2026-08-24",
    "last": "2026-09-03",
    "activity": 3,
    "proposers": 1,
    "approved": 3
+  },
+  {
+   "id": "onboardromaqa1.sputnik-dao.near",
+   "birth": "2026-08-24",
+   "last": "2026-08-24",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "1111.sputnik-dao.near",
@@ -9921,20 +10017,20 @@
    "approved": 4
   },
   {
-   "id": "defuse-ops.sputnik-dao.near",
-   "birth": "2026-08-26",
-   "last": "2026-09-10",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 3
-  },
-  {
    "id": "moving-test.sputnik-dao.near",
    "birth": "2026-08-27",
    "last": "2026-08-27",
    "activity": 9,
    "proposers": 2,
    "approved": 9
+  },
+  {
+   "id": "defuse-ops.sputnik-dao.near",
+   "birth": "2026-08-26",
+   "last": "2026-09-10",
+   "activity": 4,
+   "proposers": 2,
+   "approved": 3
   },
   {
    "id": "honolulu.sputnik-dao.near",
@@ -9977,20 +10073,20 @@
    "approved": 2
   },
   {
-   "id": "testing-new.sputnik-dao.near",
-   "birth": "2026-08-31",
-   "last": "2026-08-31",
-   "activity": 8,
-   "proposers": 1,
-   "approved": 7
-  },
-  {
    "id": "test-001.sputnik-dao.near",
    "birth": "2026-09-01",
    "last": "2026-09-01",
    "activity": 1,
    "proposers": 1,
    "approved": 0
+  },
+  {
+   "id": "testing-new.sputnik-dao.near",
+   "birth": "2026-08-31",
+   "last": "2026-08-31",
+   "activity": 8,
+   "proposers": 1,
+   "approved": 7
   },
   {
    "id": "my-confi-new.sputnik-dao.near",
@@ -10009,28 +10105,12 @@
    "approved": 4
   },
   {
-   "id": "india.sputnik-dao.near",
-   "birth": "2026-09-03",
-   "last": "2026-12-07",
-   "activity": 59,
-   "proposers": 2,
-   "approved": 44
-  },
-  {
    "id": "lesyk-business.sputnik-dao.near",
    "birth": "2026-09-01",
    "last": "2026-12-01",
    "activity": 75,
    "proposers": 1,
    "approved": 44
-  },
-  {
-   "id": "tarun-business-treasury.sputnik-dao.near",
-   "birth": "2026-09-02",
-   "last": "2026-11-20",
-   "activity": 10,
-   "proposers": 1,
-   "approved": 10
   },
   {
    "id": "foundation.sputnik-dao.near",
@@ -10041,12 +10121,12 @@
    "approved": 0
   },
   {
-   "id": "lesyk-olya.sputnik-dao.near",
-   "birth": "2026-09-22",
-   "last": "2026-11-23",
-   "activity": 4,
+   "id": "tarun-business-treasury.sputnik-dao.near",
+   "birth": "2026-09-02",
+   "last": "2026-11-20",
+   "activity": 10,
    "proposers": 1,
-   "approved": 1
+   "approved": 10
   },
   {
    "id": "malaysia.sputnik-dao.near",
@@ -10057,10 +10137,26 @@
    "approved": 40
   },
   {
-   "id": "seb3point0.sputnik-dao.near",
-   "birth": "2026-09-08",
-   "last": "2026-09-08",
+   "id": "india.sputnik-dao.near",
+   "birth": "2026-09-03",
+   "last": "2026-12-07",
+   "activity": 59,
+   "proposers": 2,
+   "approved": 44
+  },
+  {
+   "id": "aggregate-oracle-upgrade.sputnik-dao.near",
+   "birth": "2026-11-17",
+   "last": "2026-11-17",
    "activity": 2,
+   "proposers": 1,
+   "approved": 2
+  },
+  {
+   "id": "lesyk-olya.sputnik-dao.near",
+   "birth": "2026-09-22",
+   "last": "2026-11-23",
+   "activity": 4,
    "proposers": 1,
    "approved": 1
   },
@@ -10073,12 +10169,12 @@
    "approved": 212
   },
   {
-   "id": "aggregate-oracle-upgrade.sputnik-dao.near",
-   "birth": "2026-11-17",
-   "last": "2026-11-17",
+   "id": "seb3point0.sputnik-dao.near",
+   "birth": "2026-09-08",
+   "last": "2026-09-08",
    "activity": 2,
    "proposers": 1,
-   "approved": 2
+   "approved": 1
   },
   {
    "id": "qa-ledger.sputnik-dao.near",
@@ -10089,20 +10185,20 @@
    "approved": 0
   },
   {
+   "id": "megha-business.sputnik-dao.near",
+   "birth": "2026-09-21",
+   "last": "2026-11-24",
+   "activity": 13,
+   "proposers": 1,
+   "approved": 12
+  },
+  {
    "id": "keep.sputnik-dao.near",
    "birth": "2026-09-08",
    "last": "2026-09-08",
    "activity": 6,
    "proposers": 2,
    "approved": 6
-  },
-  {
-   "id": "qa-passkey.sputnik-dao.near",
-   "birth": "2026-09-08",
-   "last": "2026-09-09",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
   },
   {
    "id": "hjh.sputnik-dao.near",
@@ -10113,20 +10209,12 @@
    "approved": 3
   },
   {
-   "id": "megha-business.sputnik-dao.near",
-   "birth": "2026-09-21",
-   "last": "2026-11-24",
-   "activity": 13,
+   "id": "qa-passkey.sputnik-dao.near",
+   "birth": "2026-09-08",
+   "last": "2026-09-09",
+   "activity": 2,
    "proposers": 1,
-   "approved": 12
-  },
-  {
-   "id": "tarun-business.sputnik-dao.near",
-   "birth": "2026-09-07",
-   "last": "2026-10-12",
-   "activity": 12,
-   "proposers": 2,
-   "approved": 12
+   "approved": 1
   },
   {
    "id": "test-business.sputnik-dao.near",
@@ -10135,6 +10223,14 @@
    "activity": 2,
    "proposers": 1,
    "approved": 0
+  },
+  {
+   "id": "tarun-business.sputnik-dao.near",
+   "birth": "2026-09-07",
+   "last": "2026-10-12",
+   "activity": 12,
+   "proposers": 2,
+   "approved": 12
   },
   {
    "id": "cn4.sputnik-dao.near",
@@ -10185,12 +10281,12 @@
    "approved": 2
   },
   {
-   "id": "testr.sputnik-dao.near",
-   "birth": "2026-09-24",
-   "last": "2026-09-25",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 7
+   "id": "frol-business.sputnik-dao.near",
+   "birth": "2026-10-01",
+   "last": "2026-11-26",
+   "activity": 15,
+   "proposers": 4,
+   "approved": 11
   },
   {
    "id": "test-ukr-13.sputnik-dao.near",
@@ -10201,12 +10297,12 @@
    "approved": 1
   },
   {
-   "id": "frol-business.sputnik-dao.near",
-   "birth": "2026-10-01",
-   "last": "2026-11-26",
-   "activity": 15,
-   "proposers": 4,
-   "approved": 11
+   "id": "testr.sputnik-dao.near",
+   "birth": "2026-09-24",
+   "last": "2026-09-25",
+   "activity": 7,
+   "proposers": 1,
+   "approved": 7
   },
   {
    "id": "o-lskik1.sputnik-dao.near",
@@ -10225,20 +10321,20 @@
    "approved": 3
   },
   {
-   "id": "atoracle.sputnik-dao.near",
-   "birth": "2026-09-11",
-   "last": "2026-09-15",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "templar-testing.sputnik-dao.near",
    "birth": "2026-09-11",
    "last": "2026-09-18",
    "activity": 6,
    "proposers": 1,
    "approved": 5
+  },
+  {
+   "id": "atoracle.sputnik-dao.near",
+   "birth": "2026-09-11",
+   "last": "2026-09-15",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "new-york-city.sputnik-dao.near",
@@ -10249,36 +10345,12 @@
    "approved": 2
   },
   {
-   "id": "zakura.sputnik-dao.near",
-   "birth": "2026-09-13",
-   "last": "2026-10-03",
-   "activity": 17,
-   "proposers": 1,
-   "approved": 17
-  },
-  {
    "id": "atlasadmin.sputnik-dao.near",
    "birth": "2026-09-15",
    "last": "2026-09-15",
    "activity": 3,
    "proposers": 2,
    "approved": 3
-  },
-  {
-   "id": "atlasowner-upgrader.sputnik-dao.near",
-   "birth": "2026-09-15",
-   "last": "2026-10-12",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 5
-  },
-  {
-   "id": "testatlas.sputnik-dao.near",
-   "birth": "2026-09-16",
-   "last": "2026-09-21",
-   "activity": 9,
-   "proposers": 1,
-   "approved": 6
   },
   {
    "id": "tobi-biz.sputnik-dao.near",
@@ -10289,6 +10361,14 @@
    "approved": 9
   },
   {
+   "id": "atlasowner-upgrader.sputnik-dao.near",
+   "birth": "2026-09-15",
+   "last": "2026-10-12",
+   "activity": 5,
+   "proposers": 2,
+   "approved": 5
+  },
+  {
    "id": "atlas-operation.sputnik-dao.near",
    "birth": "2026-09-16",
    "last": "2026-10-12",
@@ -10297,28 +10377,12 @@
    "approved": 4
   },
   {
-   "id": "aaapeter.sputnik-dao.near",
-   "birth": "2026-09-17",
-   "last": "2026-09-21",
-   "activity": 10,
+   "id": "jimmygu.sputnik-dao.near",
+   "birth": "2026-09-16",
+   "last": "2026-09-16",
+   "activity": 6,
    "proposers": 1,
-   "approved": 7
-  },
-  {
-   "id": "stable.sputnik-dao.near",
-   "birth": "2026-09-17",
-   "last": "2026-10-23",
-   "activity": 49,
-   "proposers": 1,
-   "approved": 40
-  },
-  {
-   "id": "tla-income.sputnik-dao.near",
-   "birth": "2026-09-18",
-   "last": "2026-10-14",
-   "activity": 7,
-   "proposers": 3,
-   "approved": 7
+   "approved": 5
   },
   {
    "id": "defuse-labs.sputnik-dao.near",
@@ -10329,20 +10393,28 @@
    "approved": 50
   },
   {
-   "id": "mabe-treasury.sputnik-dao.near",
-   "birth": "2026-09-19",
-   "last": "2026-09-20",
-   "activity": 3,
+   "id": "fgops1.sputnik-dao.near",
+   "birth": "2026-09-21",
+   "last": "2026-09-21",
+   "activity": 2,
    "proposers": 1,
-   "approved": 3
+   "approved": 2
   },
   {
-   "id": "near-hq.sputnik-dao.near",
-   "birth": "2026-09-21",
-   "last": "2026-12-07",
-   "activity": 17,
-   "proposers": 3,
-   "approved": 8
+   "id": "mszhang.sputnik-dao.near",
+   "birth": "2026-09-22",
+   "last": "2026-09-22",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "bulk-testing-12.sputnik-dao.near",
+   "birth": "2026-10-27",
+   "last": "2026-10-27",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "megha-near.sputnik-dao.near",
@@ -10505,20 +10577,20 @@
    "approved": 5
   },
   {
-   "id": "myy-bizz.sputnik-dao.near",
-   "birth": "2026-10-09",
-   "last": "2026-12-11",
-   "activity": 20,
-   "proposers": 2,
-   "approved": 18
-  },
-  {
    "id": "my-biz.sputnik-dao.near",
    "birth": "2026-10-09",
    "last": "2026-10-09",
    "activity": 5,
    "proposers": 1,
    "approved": 4
+  },
+  {
+   "id": "myy-bizz.sputnik-dao.near",
+   "birth": "2026-10-09",
+   "last": "2026-12-11",
+   "activity": 20,
+   "proposers": 2,
+   "approved": 18
   },
   {
    "id": "interop-ventures-ltd.sputnik-dao.near",
@@ -10585,20 +10657,20 @@
    "approved": 7
   },
   {
-   "id": "trezor.sputnik-dao.near",
-   "birth": "2026-10-14",
-   "last": "2026-10-14",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "0xramp-zcg.sputnik-dao.near",
    "birth": "2026-10-13",
    "last": "2026-12-10",
    "activity": 33,
    "proposers": 1,
    "approved": 32
+  },
+  {
+   "id": "trezor.sputnik-dao.near",
+   "birth": "2026-10-14",
+   "last": "2026-10-14",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "8j5m9.sputnik-dao.near",
@@ -10753,14 +10825,6 @@
    "approved": 1
   },
   {
-   "id": "okx-research-20261023.sputnik-dao.near",
-   "birth": "2026-10-24",
-   "last": "2026-10-24",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
    "id": "agent-api-deployments.sputnik-dao.near",
    "birth": "2026-10-26",
    "last": "2026-12-09",
@@ -10769,12 +10833,12 @@
    "approved": 70
   },
   {
-   "id": "okx-isolated-20261025.sputnik-dao.near",
-   "birth": "2026-10-25",
-   "last": "2026-10-25",
+   "id": "okx-research-20261023.sputnik-dao.near",
+   "birth": "2026-10-24",
+   "last": "2026-10-24",
    "activity": 1,
    "proposers": 1,
-   "approved": 1
+   "approved": 0
   },
   {
    "id": "neardragons.sputnik-dao.near",
@@ -10785,12 +10849,12 @@
    "approved": 4
   },
   {
-   "id": "ruso-sol.sputnik-dao.near",
+   "id": "okx-isolated-20261025.sputnik-dao.near",
    "birth": "2026-10-25",
    "last": "2026-10-25",
    "activity": 1,
    "proposers": 1,
-   "approved": 0
+   "approved": 1
   },
   {
    "id": "aight.sputnik-dao.near",
@@ -10801,6 +10865,14 @@
    "approved": 16
   },
   {
+   "id": "ruso-sol.sputnik-dao.near",
+   "birth": "2026-10-25",
+   "last": "2026-10-25",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 0
+  },
+  {
    "id": "illumaheart.sputnik-dao.near",
    "birth": "2026-10-27",
    "last": "2026-10-29",
@@ -10809,20 +10881,20 @@
    "approved": 9
   },
   {
-   "id": "3339f.sputnik-dao.near",
-   "birth": "2026-10-28",
-   "last": "2026-11-23",
-   "activity": 7,
-   "proposers": 1,
-   "approved": 6
-  },
-  {
    "id": "zenith19.sputnik-dao.near",
    "birth": "2026-10-26",
    "last": "2026-12-01",
    "activity": 2,
    "proposers": 2,
    "approved": 1
+  },
+  {
+   "id": "3339f.sputnik-dao.near",
+   "birth": "2026-10-28",
+   "last": "2026-11-23",
+   "activity": 7,
+   "proposers": 1,
+   "approved": 6
   },
   {
    "id": "asclck281.sputnik-dao.near",
@@ -10875,10 +10947,10 @@
   {
    "id": "begooddogood.sputnik-dao.near",
    "birth": "2026-11-27",
-   "last": "2026-12-09",
-   "activity": 3,
+   "last": "2026-12-13",
+   "activity": 4,
    "proposers": 1,
-   "approved": 3
+   "approved": 4
   },
   {
    "id": "i1502test.sputnik-dao.near",
@@ -10921,20 +10993,20 @@
    "approved": 2
   },
   {
-   "id": "c8b26744.sputnik-dao.near",
-   "birth": "2026-10-30",
-   "last": "2026-10-31",
-   "activity": 18,
-   "proposers": 1,
-   "approved": 12
-  },
-  {
    "id": "c8seat11429.sputnik-dao.near",
    "birth": "2026-12-01",
    "last": "2026-12-01",
    "activity": 2,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "c8b26744.sputnik-dao.near",
+   "birth": "2026-10-30",
+   "last": "2026-10-31",
+   "activity": 18,
+   "proposers": 1,
+   "approved": 12
   },
   {
    "id": "aifinpay.sputnik-dao.near",
@@ -11025,20 +11097,20 @@
    "approved": 2
   },
   {
-   "id": "dya-trade-treasury.sputnik-dao.near",
-   "birth": "2026-11-04",
-   "last": "2026-11-05",
-   "activity": 5,
-   "proposers": 2,
-   "approved": 5
-  },
-  {
    "id": "46wgj.sputnik-dao.near",
    "birth": "2026-11-04",
    "last": "2026-12-10",
    "activity": 6,
    "proposers": 1,
    "approved": 6
+  },
+  {
+   "id": "mfxfc.sputnik-dao.near",
+   "birth": "2026-11-05",
+   "last": "2026-11-05",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "brqm8.sputnik-dao.near",
@@ -11049,12 +11121,12 @@
    "approved": 2
   },
   {
-   "id": "mfxfc.sputnik-dao.near",
-   "birth": "2026-11-05",
+   "id": "dya-trade-treasury.sputnik-dao.near",
+   "birth": "2026-11-04",
    "last": "2026-11-05",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
+   "activity": 5,
+   "proposers": 2,
+   "approved": 5
   },
   {
    "id": "docket-demo.sputnik-dao.near",
@@ -11177,6 +11249,14 @@
    "approved": 2
   },
   {
+   "id": "earmark.sputnik-dao.near",
+   "birth": "2026-11-09",
+   "last": "2026-11-13",
+   "activity": 8,
+   "proposers": 2,
+   "approved": 8
+  },
+  {
    "id": "maple-gecko-2846.sputnik-dao.near",
    "birth": "2026-11-08",
    "last": "2026-11-08",
@@ -11191,14 +11271,6 @@
    "activity": 1,
    "proposers": 1,
    "approved": 0
-  },
-  {
-   "id": "earmark.sputnik-dao.near",
-   "birth": "2026-11-09",
-   "last": "2026-11-13",
-   "activity": 8,
-   "proposers": 2,
-   "approved": 8
   },
   {
    "id": "test-community-2bmfc.sputnik-dao.near",
@@ -11217,20 +11289,20 @@
    "approved": 15
   },
   {
-   "id": "vn4s4.sputnik-dao.near",
-   "birth": "2026-11-09",
-   "last": "2026-12-08",
-   "activity": 26,
-   "proposers": 2,
-   "approved": 25
-  },
-  {
    "id": "snvhr.sputnik-dao.near",
    "birth": "2026-11-09",
    "last": "2026-11-10",
    "activity": 9,
    "proposers": 2,
    "approved": 8
+  },
+  {
+   "id": "vn4s4.sputnik-dao.near",
+   "birth": "2026-11-09",
+   "last": "2026-12-08",
+   "activity": 26,
+   "proposers": 2,
+   "approved": 25
   },
   {
    "id": "6s5b8.sputnik-dao.near",
@@ -11281,20 +11353,20 @@
    "approved": 1
   },
   {
-   "id": "x3zjb.sputnik-dao.near",
-   "birth": "2026-11-12",
-   "last": "2026-11-12",
-   "activity": 4,
-   "proposers": 3,
-   "approved": 4
-  },
-  {
    "id": "zqtest01.sputnik-dao.near",
    "birth": "2026-11-12",
    "last": "2026-11-12",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "x3zjb.sputnik-dao.near",
+   "birth": "2026-11-12",
+   "last": "2026-11-12",
+   "activity": 4,
+   "proposers": 3,
+   "approved": 4
   },
   {
    "id": "rvwe9hr5l4s.sputnik-dao.near",
@@ -11361,20 +11433,20 @@
    "approved": 1
   },
   {
-   "id": "i23248p2.sputnik-dao.near",
-   "birth": "2026-11-13",
-   "last": "2026-11-13",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "i23027poc1.sputnik-dao.near",
    "birth": "2026-11-13",
    "last": "2026-11-13",
    "activity": 11,
    "proposers": 1,
    "approved": 4
+  },
+  {
+   "id": "i23248p2.sputnik-dao.near",
+   "birth": "2026-11-13",
+   "last": "2026-11-13",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "i566ver1.sputnik-dao.near",
@@ -11497,18 +11569,18 @@
    "approved": 4
   },
   {
-   "id": "pt5487580e.sputnik-dao.near",
-   "birth": "2026-11-14",
-   "last": "2026-11-14",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "pt3fa2b82f.sputnik-dao.near",
    "birth": "2026-11-14",
    "last": "2026-11-14",
    "activity": 2,
+   "proposers": 1,
+   "approved": 2
+  },
+  {
+   "id": "pt5487580e.sputnik-dao.near",
+   "birth": "2026-11-14",
+   "last": "2026-11-14",
+   "activity": 3,
    "proposers": 1,
    "approved": 2
   },
@@ -11553,30 +11625,6 @@
    "approved": 7
   },
   {
-   "id": "7kntn.sputnik-dao.near",
-   "birth": "2026-11-18",
-   "last": "2026-11-23",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 0
-  },
-  {
-   "id": "hos-outlayer.sputnik-dao.near",
-   "birth": "2026-11-19",
-   "last": "2026-11-19",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
-   "id": "8h8tk.sputnik-dao.near",
-   "birth": "2026-11-19",
-   "last": "2026-11-19",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "rqvvv.sputnik-dao.near",
    "birth": "2026-11-19",
    "last": "2026-12-02",
@@ -11585,12 +11633,12 @@
    "approved": 9
   },
   {
-   "id": "ndckx.sputnik-dao.near",
-   "birth": "2026-11-19",
-   "last": "2026-11-20",
-   "activity": 4,
-   "proposers": 2,
-   "approved": 1
+   "id": "7kntn.sputnik-dao.near",
+   "birth": "2026-11-18",
+   "last": "2026-11-23",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 0
   },
   {
    "id": "pentest-202611211056.sputnik-dao.near",
@@ -11601,12 +11649,44 @@
    "approved": 3
   },
   {
-   "id": "hos-treasury-3.sputnik-dao.near",
+   "id": "x68x9.sputnik-dao.near",
+   "birth": "2026-11-23",
+   "last": "2026-11-29",
+   "activity": 7,
+   "proposers": 2,
+   "approved": 7
+  },
+  {
+   "id": "z7xfc.sputnik-dao.near",
    "birth": "2026-11-23",
    "last": "2026-11-23",
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "rhn6k.sputnik-dao.near",
+   "birth": "2026-11-25",
+   "last": "2026-11-25",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 3
+  },
+  {
+   "id": "hos-treasury-2.sputnik-dao.near",
+   "birth": "2026-11-23",
+   "last": "2026-11-23",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "5vsbf.sputnik-dao.near",
+   "birth": "2026-11-27",
+   "last": "2026-12-11",
+   "activity": 15,
+   "proposers": 1,
+   "approved": 15
   },
   {
    "id": "qa-pk-278.sputnik-dao.near",
@@ -11639,6 +11719,22 @@
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "hos-treasury-3.sputnik-dao.near",
+   "birth": "2026-11-23",
+   "last": "2026-11-23",
+   "activity": 1,
+   "proposers": 1,
+   "approved": 1
+  },
+  {
+   "id": "v5sgx.sputnik-dao.near",
+   "birth": "2026-11-27",
+   "last": "2026-11-27",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   },
   {
    "id": "73trw.sputnik-dao.near",
@@ -11761,18 +11857,18 @@
    "approved": 5
   },
   {
-   "id": "frol-near-bulk-2.sputnik-dao.near",
-   "birth": "2026-12-07",
-   "last": "2026-12-07",
-   "activity": 2,
-   "proposers": 1,
-   "approved": 2
-  },
-  {
    "id": "sectest1421.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 3,
+   "proposers": 1,
+   "approved": 2
+  },
+  {
+   "id": "frol-near-bulk-2.sputnik-dao.near",
+   "birth": "2026-12-07",
+   "last": "2026-12-07",
+   "activity": 2,
    "proposers": 1,
    "approved": 2
   },
@@ -11801,14 +11897,6 @@
    "approved": 8
   },
   {
-   "id": "drnmxefco70912.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 6,
-   "proposers": 1,
-   "approved": 6
-  },
-  {
    "id": "drnmxefd9qn654.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -11825,6 +11913,14 @@
    "approved": 6
   },
   {
+   "id": "drnmxefco70912.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 6,
+   "proposers": 1,
+   "approved": 6
+  },
+  {
    "id": "drnmxefek73374.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -11834,14 +11930,6 @@
   },
   {
    "id": "drnmxeff80y252.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 5,
-   "proposers": 1,
-   "approved": 5
-  },
-  {
-   "id": "drnmxeffv2u434.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 5,
@@ -11881,6 +11969,14 @@
    "approved": 4
   },
   {
+   "id": "drnmxeffv2u434.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 5,
+   "proposers": 1,
+   "approved": 5
+  },
+  {
    "id": "drnmxefixtj430.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -11905,7 +12001,7 @@
    "approved": 4
   },
   {
-   "id": "drnmxefkv8u712.sputnik-dao.near",
+   "id": "drnmxefli7x329.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
@@ -11913,7 +12009,7 @@
    "approved": 4
   },
   {
-   "id": "drnmxefli7x329.sputnik-dao.near",
+   "id": "drnmxefkv8u712.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
@@ -11953,20 +12049,20 @@
    "approved": 4
   },
   {
-   "id": "drnmxefoqz0669.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
-  },
-  {
    "id": "drnmxefpcob276.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
    "proposers": 1,
    "approved": 3
+  },
+  {
+   "id": "drnmxefoqz0669.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "drnmxefq0k8333.sputnik-dao.near",
@@ -11978,6 +12074,14 @@
   },
   {
    "id": "drnmxefqn9g943.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
+  },
+  {
+   "id": "drnmxefsl6w707.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
@@ -12001,14 +12105,6 @@
    "approved": 4
   },
   {
-   "id": "drnmxefsl6w707.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
-  },
-  {
    "id": "drnmxeft7hl43.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -12025,6 +12121,14 @@
    "approved": 4
   },
   {
+   "id": "drnmxefudkh895.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
+  },
+  {
    "id": "drnmxefuxkb549.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -12033,7 +12137,7 @@
    "approved": 4
   },
   {
-   "id": "drnmxefudkh895.sputnik-dao.near",
+   "id": "drnmxefw7gn855.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
@@ -12047,14 +12151,6 @@
    "activity": 4,
    "proposers": 1,
    "approved": 3
-  },
-  {
-   "id": "drnmxefw7gn855.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
   },
   {
    "id": "drnmxefwrfq757.sputnik-dao.near",
@@ -12105,6 +12201,14 @@
    "approved": 4
   },
   {
+   "id": "drnmxeg1smc989.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
+  },
+  {
    "id": "drnmxeg0iai87.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -12114,14 +12218,6 @@
   },
   {
    "id": "drnmxeg154x184.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
-  },
-  {
-   "id": "drnmxeg1smc989.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
@@ -12161,20 +12257,20 @@
    "approved": 4
   },
   {
-   "id": "drnmxeg5jhf166.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 4
-  },
-  {
    "id": "drnmxeg4wwh764.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
    "proposers": 1,
    "approved": 3
+  },
+  {
+   "id": "drnmxeg5jhf166.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 4
   },
   {
    "id": "drnmxeg66uj37.sputnik-dao.near",
@@ -12225,20 +12321,20 @@
    "approved": 4
   },
   {
-   "id": "drnmxeg9z0l587.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 3,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "drnmxegaljv571.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
    "proposers": 1,
    "approved": 4
+  },
+  {
+   "id": "drnmxeg9z0l587.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 3,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "drnmxegb8ml411.sputnik-dao.near",
@@ -12249,20 +12345,20 @@
    "approved": 4
   },
   {
-   "id": "drnmxegbwjk980.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 4,
-   "proposers": 1,
-   "approved": 3
-  },
-  {
    "id": "drnmxegci8t535.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 4,
    "proposers": 1,
    "approved": 2
+  },
+  {
+   "id": "drnmxegbwjk980.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 4,
+   "proposers": 1,
+   "approved": 3
   },
   {
    "id": "drnmxegd5se379.sputnik-dao.near",
@@ -12321,14 +12417,6 @@
    "approved": 5
   },
   {
-   "id": "test-steal-002.sputnik-dao.near",
-   "birth": "2026-12-08",
-   "last": "2026-12-08",
-   "activity": 1,
-   "proposers": 1,
-   "approved": 1
-  },
-  {
    "id": "test-steal-001.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
@@ -12337,7 +12425,7 @@
    "approved": 1
   },
   {
-   "id": "cmxey497293.sputnik-dao.near",
+   "id": "test-steal-002.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
    "activity": 1,
@@ -12353,10 +12441,10 @@
    "approved": 37
   },
   {
-   "id": "smxf1v83r92.sputnik-dao.near",
+   "id": "cmxey497293.sputnik-dao.near",
    "birth": "2026-12-08",
    "last": "2026-12-08",
-   "activity": 2,
+   "activity": 1,
    "proposers": 1,
    "approved": 1
   },
@@ -12367,6 +12455,14 @@
    "activity": 37,
    "proposers": 1,
    "approved": 34
+  },
+  {
+   "id": "smxf1v83r92.sputnik-dao.near",
+   "birth": "2026-12-08",
+   "last": "2026-12-08",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 1
   },
   {
    "id": "zmxf3atxp99.sputnik-dao.near",
@@ -12439,14 +12535,30 @@
    "activity": 1,
    "proposers": 1,
    "approved": 1
+  },
+  {
+   "id": "nbst125987.sputnik-dao.near",
+   "birth": "2026-12-13",
+   "last": "2026-12-13",
+   "activity": 2,
+   "proposers": 2,
+   "approved": 1
+  },
+  {
+   "id": "bumblebee.sputnik-dao.near",
+   "birth": "2026-12-13",
+   "last": "2026-12-13",
+   "activity": 2,
+   "proposers": 1,
+   "approved": 2
   }
  ],
  "census": {
-  "daos_created": 2407,
-  "stillborn": 485,
-  "unreadable": 105,
+  "daos_created": 2409,
+  "stillborn": 487,
+  "unreadable": 85,
   "below_threshold": 0,
-  "automated_only": 262,
+  "automated_only": 268,
   "automated_proposers": [
    "sponsor-staging.trezu.near",
    "sponsor.trezu.near"
@@ -12456,6 +12568,6 @@
  "source": {
   "factory": "sputnik-dao.near",
   "rpc": "https://near.drpc.org",
-  "fetched_at": "2026-12-12T18:34:00+00:00"
+  "fetched_at": "2026-12-13T18:02:38+00:00"
  }
 }
